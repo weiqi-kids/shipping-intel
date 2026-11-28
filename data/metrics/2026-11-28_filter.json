@@ -1,0 +1,16 @@
+{
+  "total_raw": 348,
+  "dup_title": 197,
+  "no_date": 0,
+  "too_old": 91,
+  "gate1_fail": 14,
+  "gate2_fail": 14,
+  "passed": 32,
+  "gate2_samples": [
+    "Shinyoung Securities Adjusts Samsung Heavy Industries' Price Target to 36,000 Won - www.marketscreen",
+    "Hanwha Ocean Signs HOA with Kanata to Advance Canadian FLNG Project - iMarine",
+    "Hanwha Ocean Discusses Mutual Growth With 58 Suppliers - THE ELEC, Korea Electronics Industry Media",
+    "Hanwha Ocean loses preferred bidder status as Thailand scraps frigate tender - The Korea Herald",
+    "Hanwha Ocean withdraws from OWP in South Korea - Ocean Energy Resources"
+  ]
+}

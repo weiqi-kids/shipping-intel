@@ -1,5 +1,97 @@
 [
   {
+    "id": "unknown-2026-11-28-001",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Wan Hai drops Hong Kong from Kanto Major service - Container News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPYXNVeGpYNGhSS29xWllpYThFV3Fha0pWMDVfV0xjWWcwSnN0dlNZZEtpWkt1b2FkXzJleDNJOVVxU0lOMS1OQ05Pdkg0b2xVcmd0QjJrakVJeHhoWmhSUmlhLWN6SE9uQ2JmUExtMj",
+    "sources": [
+      {
+        "name": "wan_hai",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYXNVeGpYNGhSS29xWllpYThFV3Fha0pWMDVfV0xjWWcwSnN0dlNZZEtpWkt1b2FkXzJleDNJOVVxU0lOMS1OQ05Pdkg0b2xVcmd0QjJrakVJeHhoWmhSUmlhLWN6SE9uQ2JmUExtMjdlNlJpN081X2dxWkhJSUkwemRR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-28-002",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Wan Hai announces order for more than 110,000 containers - Container News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV3Zxc08wcEFsUHl3Zl9ZZVFZWEJFTVpmV2JnSVlqajBHYTg5XzZiNmhpWDYwb3d1TEpfbkNLZmFOM01sSmoxb2Z6SGtlaUg0Ty1HMHUyb3BCcWhvbHcxOUtUblJfUFU5LTVNb2M0aT",
+    "sources": [
+      {
+        "name": "wan_hai",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV3Zxc08wcEFsUHl3Zl9ZZVFZWEJFTVpmV2JnSVlqajBHYTg5XzZiNmhpWDYwb3d1TEpfbkNLZmFOM01sSmoxb2Z6SGtlaUg0Ty1HMHUyb3BCcWhvbHcxOUtUblJfUFU5LTVNb2M0aTFMRkg3Vmk0QXp5Q0VreXBmdDc2ajNMOE1OZ2pR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cosco-2026-11-28-003",
+    "date": "2026-11-28",
+    "companies": [
+      "cosco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "COSCO SHIPPING Holdings (SEHK:1919) Stock Looks Undervalued On Cash Flow Estimates - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQVDFGYWFSd2xBMThtcDdLZ0pwV1JpbWJKZ1BlUWd0ay1tbHFGVTlrUFBSMXc4bGhtM0RZWVp0T2wyaDB0WVBIY25XWUp3QnBUZnJxaTZxU2trZlh0cVJ3b19VNlNBQkZLTDh4RHFOR3",
+    "sources": [
+      {
+        "name": "cosco",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVDFGYWFSd2xBMThtcDdLZ0pwV1JpbWJKZ1BlUWd0ay1tbHFGVTlrUFBSMXc4bGhtM0RZWVp0T2wyaDB0WVBIY25XWUp3QnBUZnJxaTZxU2trZlh0cVJ3b19VNlNBQkZLTDh4RHFOR3pVTnNaQm8zdW1iQ0RBTWY5S3hSd0RWRkFOaFJ4OVhhenNtNnhaZWVnVVBSODhfMzA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-28-004",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Armed Individuals Exit Ship Off Yemen With Crew Safe",
+    "summary": "Nov 28 (Reuters)&#160;&#8211;&#160;Armed individuals who boarded and took over a cargo ship off Yemen vacated the vessel and its crew are safe, a UK maritime monitoring agency said on Saturday.&#160;.",
+    "sources": [
+      {
+        "name": "gcaptain",
+        "url": "https://gcaptain.com/armed-individuals-exit-ship-off-yemen-with-crew-safe/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-28-005",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "US forces disable bulker day after it turned back from blockade",
+    "summary": "US Central Command said its forces disabled the Pacific Archer in the Gulf of Oman after it tried to run its blockade of Iranian ports",
+    "sources": [
+      {
+        "name": "seatrade_maritime",
+        "url": "https://www.seatrade-maritime.com/security/us-forces-disable-bulker-day-after-it-turned-back-from-blockade",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "hd_korea-2026-11-27-001",
     "date": "2026-11-27",
     "companies": [
@@ -324,6 +416,405 @@
       {
         "name": "seatrade_maritime",
         "url": "https://www.seatrade-maritime.com/ports-logistics/guangdong-plans-greater-bay-area-world-class-port-cluster-by-2030",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-019",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Elaine Chao Outlines Priorities for U.S. Maritime Future at Webb Institute",
+    "summary": "\n                Webb Institute welcomed the Honorable Elaine Chao, 18th U.S. Secretary of Transportation and 24th U.S. Secretary of Labor, on November 16, 2026, and c...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/elaine-chao-outlines-priorities-for-us-maritime-future-at-webb-institute",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-020",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Austal USA Completes First Drydocking Event, Wins LCS 30 DSRA Contract",
+    "summary": "\n                The first Navy ship at Austal USA's West Coast repair facility, onsite for repairs requiring a dry dock, successfully exited Dry Dock Independence rec...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/austal-usa-completes-first-drydocking-event-wins-lcs-30-dsra-contract",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-021",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Record Number of Entries for TT Club Innovation in Safety Awards",
+    "summary": "\n                A record 62 entries have been submitted for the TT Club Innovation in Safety Awards, demonstrating the cargo handling and logistics industry's growing...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/record-number-of-entries-for-tt-club-innovation-in-safety-awards",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-022",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Salvage Operation Pulls Final Section of MSC Baltic III Ashore in Canada",
+    "summary": "\n                The Canadian Coast Guard and Resolve Marine reported on November 27 that the final section of the wrecked containership MSC Baltic III has been pulled...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/salvage-operation-pulls-final-section-of-msc-baltic-iii-ashore-in-canada",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-023",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Multraship Christens Enforcer, Welcoming New Vessel to Dutch Partnership",
+    "summary": "\n                The whttp://ww.damen.com-built vessel will provide additional operational capacity for the Netherlands Coastguard as its responsibilities in the North...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/multraship-christens-enforcer-welcoming-new-vessel-to-dutch-partnership",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-024",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Spain Approves Salvage Plan to Tow Capsized Tanker",
+    "summary": "\n                Spanish officials confirmed that they have approved a plan by the salvage companies to tow the capsized product tanker Med Emre to the port of Cartage...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/spain-approves-salvage-plan-to-tow-capsized-tanker",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-025",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mein Schiff 3 Returns for Cruises After Five Weeks of Repairs",
+    "summary": "\n                The German cruise ship Mein Schiff 3 was transferred back to the passenger terminal in Bremerhaven to prepare for her first cruise after repairs. The...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/mein-schiff-3-returns-for-cruises-after-five-weeks-of-repairs",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-026",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "US Disables Chinese-Owned Bulker Running the Iran Blockade",
+    "summary": "\n                US Central Command is reporting that American forces disabled a Chinese-owned bulker on Thursday, November 26, which it is accusing of attempting to r...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/us-disables-chinese-owned-bulker-running-the-iran-blockade",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-027",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Dutch Court Auctions Bulkers for Crew Wages as Fraud Allegations Loom",
+    "summary": "\n                A Dutch court is moving forward with the sale of bulkers owned by a bankrupt shipping company, using the proceeds to settle the crews’ back-wage claim...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/dutch-court-auctions-bulkers-for-crew-wages-as-fraud-allegations-loom",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-028",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Iran Ponders How to Break the US Naval Blockade – and Concludes it Can’t",
+    "summary": "\n                In an extraordinary piece of journalism, considering how tightly the press is controlled in Iran, an editorial published on the WANA News Agency websi...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/iran-ponders-how-to-break-the-us-naval-blockade-and-concludes-it-can-t",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-029",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Cuba Runs SAR Op for Three Missing Seafarers After Containership Sinks",
+    "summary": "\n                Cuba’s Maritime Administration reported that a search and rescue operation had been launched after a small containership with a spotty record sank nor...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/cuba-runs-sar-op-for-three-missing-seafarers-after-containership-sinks",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-030",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Historic Great Lakes Bulker Departs for Boneyard",
+    "summary": "\n                Michipicoten, which until recently was the third- or fourth-oldest Great Lakes bulker still in service, departed on Friday, November 27, to be scrappe...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-031",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Been a long time: Expeditors meets analysts, discloses revenue shares",
+    "summary": "<p>The most shocking thing about the recent investors day presentation held by Expeditors International is that it was taking place at all. Daniel Wall, the president and CEO of the asset-light freigh",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/been-a-long-time-expeditors-meets-analysts-discloses-revenue-shares",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-032",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Precious Shipping lines up five-ship buying spree",
+    "summary": "<p>Thailand&#8217;s Precious Shipping is lining up the acquisition of five more vessels through a fresh series of joint ventures with Malaysia&#8217;s Emstraits Navigation and Singapore-based Lianson ",
+    "sources": [
+      {
+        "name": "splash247",
+        "url": "https://splash247.com/precious-shipping-lines-up-five-ship-buying-spree/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-033",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Marine Alliance snaps up German marine insurance broker Marincon",
+    "summary": "<p>Norwegian marine insurance group Marine Alliance has acquired Hamburg-based Marincon, adding a fourth specialist brokerage to its growing European network. The company has taken full ownership of M",
+    "sources": [
+      {
+        "name": "splash247",
+        "url": "https://splash247.com/marine-alliance-snaps-up-german-marine-insurance-broker-marincon/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-034",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Seamec lands fresh DSV charter offshore India",
+    "summary": "<p>Indian offshore vessel operator Seamec has secured a charter from compatriot oil and gas company Hindustan Oil Exploration Company (HOEC) for one of its diving support vessels (DSVs). The Mumbai-ba",
+    "sources": [
+      {
+        "name": "splash247",
+        "url": "https://splash247.com/seamec-lands-fresh-dsv-charter-offshore-india/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-035",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "shipbuilding_orders",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Navibulgar adds handymax pair to growing China orderbook",
+    "summary": "<p>Bulgarian dry bulk owner Navibulgar has returned to China&#8217;s Yangzijiang Shipbuilding for another pair of handymax bulk carriers, expanding its newbuilding programme to 13 vessels. The Varna-b",
+    "sources": [
+      {
+        "name": "splash247",
+        "url": "https://splash247.com/navibulgar-adds-handymax-pair-to-growing-china-orderbook/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-036",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "shipbuilding_orders",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "EDT Offshore kicks off fleet renewal with subsea newbuild",
+    "summary": "<p>Cyprus-based EDT Offshore has ordered a subsea construction vessel at China&#8217;s ZPMC, with an option for a second unit, kicking off a newbuilding programme aimed at expanding its offshore capab",
+    "sources": [
+      {
+        "name": "splash247",
+        "url": "https://splash247.com/edt-offshore-kicks-off-fleet-renewal-with-subsea-newbuild/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-037",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Sallaum Lines seals $60m US shipping deal",
+    "summary": "<p>Car carrier operator Sallaum Lines has secured a two-year extension to a shipping contract with an undisclosed American manufacturer in a deal worth $60m. The company said it would deploy vessels f",
+    "sources": [
+      {
+        "name": "splash247",
+        "url": "https://splash247.com/sallaum-lines-seals-60m-us-shipping-deal/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-038",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Japan turns to South Korea to revive LNG carrier construction",
+    "summary": "<p>Japan is seeking technological assistance from South Korea as it looks to re-establish itself in the lucrative LNG carrier construction market, marking a significant shift in relations between two ",
+    "sources": [
+      {
+        "name": "splash247",
+        "url": "https://splash247.com/japan-turns-to-south-korea-to-revive-lng-carrier-construction/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-039",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "container_freight",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "News Container spot rates set to rise as carriers launch peak season surcharges - The Loadstar",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNekp2Y2VqNXdiaW83eVBTYlZmX3R4SjRIMUdCSGQwd2phX2I2QXdMck80MF9TMXh2ckFwYzJKZU1ZYl82aTlHenJqWXpOS3paNUFLbmhKaUlWM2hxSE5IWl9OVXcyNGEtZDFsczYydF",
+    "sources": [
+      {
+        "name": "google_container_shipping",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNekp2Y2VqNXdiaW83eVBTYlZmX3R4SjRIMUdCSGQwd2phX2I2QXdMck80MF9TMXh2ckFwYzJKZU1ZYl82aTlHenJqWXpOS3paNUFLbmhKaUlWM2hxSE5IWl9OVXcyNGEtZDFsczYydFVFOHVodHhiblZOT3JoemxzaXlDOTAybk04Z0hhV0kxWTNGbHVFbXVFM0pVemJLR3pf?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-040",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Container fleet correction set for 2028",
+    "summary": "Shipbroker Braemar believes that the fleet correction is coming, but the major influx of capacity will be in 2028, the immediate future is less certain.",
+    "sources": [
+      {
+        "name": "seatrade_maritime",
+        "url": "https://www.seatrade-maritime.com/containers/container-fleet-correction-set-for-2028",
         "type": "rss"
       }
     ]
@@ -998,6 +1489,44 @@
       {
         "name": "seatrade_maritime",
         "url": "https://www.seatrade-maritime.com/security/hormuz-bound-ships-drive-rush-for-gps-resilience-technology",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-26-037",
+    "date": "2026-11-26",
+    "companies": [],
+    "topics": [
+      "container_freight",
+      "port_congestion",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "UK port congestion, empty-container restrictions add upward pressure to freight rates - S&P Global",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxQR2FLbW83N0dUSTZJUGNrdnVpV1BPV0RwMk1MUGFBQmlDdlZkZVF6cWRQdG8wRk45QmRDUzJROTFJNTlSOWZMNkRpX1IwN0U0U2lVSHFrOVNYUWsxWjB6VGJ5Q25rTXFkU0k2bk5pcH",
+    "sources": [
+      {
+        "name": "google_container_shipping",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQR2FLbW83N0dUSTZJUGNrdnVpV1BPV0RwMk1MUGFBQmlDdlZkZVF6cWRQdG8wRk45QmRDUzJROTFJNTlSOWZMNkRpX1IwN0U0U2lVSHFrOVNYUWsxWjB6VGJ5Q25rTXFkU0k2bk5pcHRuV0o3cndxV2VxV3VzWVhOOXJfNC1Hdm95ekJTRmZZdjNQOTVwR3VJSjc3U2MwYTdMNGktb1NGcU51M1ZpMG9SYnhPNXdTTkRwS1BxN3dnWm1MaWVVbTVOenltcUxzQ2NVVU5WRW15OVBkLXEwSGVULTFtenNUUFlhYXM3dGxONmtOanc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-26-038",
+    "date": "2026-11-26",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Major Container Shipping Lines Raise Operating Margin to 30.7%, the Highest in Two Years - El Estrecho Digital",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOOHVGdTV1YlM3YmhnN2dpSjFLaG9JWFVYaF9XYlRVMmxlOHlMdWFlNjhFbm1hSlllenZiQ1VDLWJnaDRiUldSSFFSaHZ3T1gzbWluaXh2cDV4SXptNExaSG5JX21TVi1fVWg2OFFhQ0",
+    "sources": [
+      {
+        "name": "google_container_shipping",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOHVGdTV1YlM3YmhnN2dpSjFLaG9JWFVYaF9XYlRVMmxlOHlMdWFlNjhFbm1hSlllenZiQ1VDLWJnaDRiUldSSFFSaHZ3T1gzbWluaXh2cDV4SXptNExaSG5JX21TVi1fVWg2OFFhQ09NNjRRQUxYR0RWdjgtVGlhZHoxQllWZlo2SU9LOVYxLVJpX21LT0toTDlTTGhXV19TSkpJU3lYeUFYQWEzS2FFSi1mU0hqRmpZYV9sODFoQldaUHUwMm8tSVV5WkdnQQ?oc=5",
         "type": "rss"
       }
     ]
@@ -2393,6 +2922,44 @@
       {
         "name": "cosco",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRkRxNHh2NENtUTB6OVBMb1pJbEczRlM3am8xbEJNLWRYSHlwWUdPYWxHQl9BRnVGZTk0VDk5d3dyeFljajBjWVRxUFZFb1NpQUo2SWJKYm9VYWx3SWI2eUJVQ19aM2JmUy1LNWNvR1ZTbFd0ZVdabUhldlIzVTBSNVV1eVBNMk9IMXFSVmtxd2FyRGdXWnp1cXg0Q3M0dEtySUQ2UmRJTEFuTGZCazRpNA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_heavy-2026-11-25-076",
+    "date": "2026-11-25",
+    "companies": [
+      "samsung_heavy"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung Heavy Industries promotes 10 executives in annual reshuffle - Chosunbiz",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOZWJZaV9zQnUySXROdU14VWs1U25NMlJwdXZQOE9oZG53MHk3aVAybzM0dG9ZOHdfNTFPdEN3OGNNckVFT0QzcUE2OTdRSnNsLTN1MmpoWDRROC1FLVU3Rl9ZNVpTRmVkUmZpNlc4Un",
+    "sources": [
+      {
+        "name": "samsung_heavy",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZWJZaV9zQnUySXROdU14VWs1U25NMlJwdXZQOE9oZG53MHk3aVAybzM0dG9ZOHdfNTFPdEN3OGNNckVFT0QzcUE2OTdRSnNsLTN1MmpoWDRROC1FLVU3Rl9ZNVpTRmVkUmZpNlc4UnpObTdZZllOSzQ5R3pfR3J6VmZn0gGWAUFVX3lxTE0zWFZwYUpwVjFpVWt4eTJXVzRJZmFBY0ZCM2NDa1dyWjZrNnZkYWpfWWdPdmNfYXFZMjFUWXpxT1pidVZEMUt6UG03amVRSHlnRnJtLU5pMFNDdWU1bElHd2tYb2FabjZ2cWdTSXdTUFFZWXFYRmVpSTdLaS1IZV9MTGxtcVZKVll1VkIycFZTMXgyMFVqUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "yang_ming-2026-11-25-077",
+    "date": "2026-11-25",
+    "companies": [
+      "yang_ming"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Yang Ming Marine Transport Corp. (2609) Stock News Today - TipRanks",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE56SHFYX3ZUSHBPTzlFZkJYWlZpbzBUS09HWkgwdjZ3N1JFckgzMzhVYUE1TGtJcXNkMUhZVDE0VGlmd3ZBM0VhTThsZ2x1RFVJOGR1QlBNMld0MDdBRUlB?oc=5\" target=\"_blank\"",
+    "sources": [
+      {
+        "name": "yang_ming",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56SHFYX3ZUSHBPTzlFZkJYWlZpbzBUS09HWkgwdjZ3N1JFckgzMzhVYUE1TGtJcXNkMUhZVDE0VGlmd3ZBM0VhTThsZ2x1RFVJOGR1QlBNMld0MDdBRUlB?oc=5",
         "type": "rss"
       }
     ]
@@ -5537,6 +6104,24 @@
       {
         "name": "samsung_heavy",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZHFzUE5aUHVLN2ZNdllUN2M5c2pnd3pjamVwT2JucFl6U2tPSENDc2IyRUs1U2RNZWhLZXpGSUlXNm5kYjdhWkJUMzZ6S0Joa3BTeWE5MWt3c1FURC1BMDVIUURWeEpHRWNwRTRobzh0cmxuMUdBTVhQRmphalQ2X1BB0gGWAUFVX3lxTE5TZFBvU1FLRXZXTDVMdDEyLS1ER2o5V1hvTE5TcTFmUHZtNk81R3I1Wk92UmlKa193eEg4dGw4cmpmN0lWS1B1MXEzYmI5aml5ZnJnYVVIdy1NVGhaeU9hS3BJVUI0WUFWLW83bkRlU2FUTWZaVkpwM2lydkZObFRJeGlkd1BJNy1fRFd5cHN4OUpfTmM2QQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "samsung_heavy-2026-11-23-088",
+    "date": "2026-11-23",
+    "companies": [
+      "samsung_heavy"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Samsung Heavy Industries Names Lee Wang-keun as New CEO - thelec.net",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92YUMzWGV2QnlPd3RJeEtLYkhnUkEzVXZMNnZ0RFczSTlNai1OQVpNTVRyMTlYLXdxRE13dmpnOUltOGlIeWwwTlpDMTFsajd3TmVQc1N3UHgxY21pZnhSMWZwOXY2Wms?oc=5\" targ",
+    "sources": [
+      {
+        "name": "samsung_heavy",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92YUMzWGV2QnlPd3RJeEtLYkhnUkEzVXZMNnZ0RFczSTlNai1OQVpNTVRyMTlYLXdxRE13dmpnOUltOGlIeWwwTlpDMTFsajd3TmVQc1N3UHgxY21pZnhSMWZwOXY2Wms?oc=5",
         "type": "rss"
       }
     ]

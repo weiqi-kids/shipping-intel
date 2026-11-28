@@ -1,0 +1,174 @@
+{
+  "date": "2026-11-28",
+  "generated_at": "2026-11-28T16:44:29.129885Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-11-28-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Wan Hai drops Hong Kong from Kanto Major service - Container News",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYXNVeGpYNGhSS29xWllpYThFV3Fha0pWMDVfV0xjWWcwSnN0dlNZZEtpWkt1b2FkXzJleDNJOVVxU0lOMS1OQ05Pdkg0b2xVcmd0QjJrakVJeHhoWmhSUmlhLWN6SE9uQ2JmUExtMjdlNlJpN081X2dxWkhJSUkwemRR?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-11-28-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Wan Hai announces order for more than 110,000 containers - Container News",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV3Zxc08wcEFsUHl3Zl9ZZVFZWEJFTVpmV2JnSVlqajBHYTg5XzZiNmhpWDYwb3d1TEpfbkNLZmFOM01sSmoxb2Z6SGtlaUg0Ty1HMHUyb3BCcWhvbHcxOUtUblJfUFU5LTVNb2M0aTFMRkg3Vmk0QXp5Q0VreXBmdDc2ajNMOE1OZ2pR?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "cosco-2026-11-28-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "COSCO SHIPPING Holdings (SEHK:1919) Stock Looks Undervalued On Cash Flow Estimates - Yahoo Finance",
+      "companies": [
+        "cosco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVDFGYWFSd2xBMThtcDdLZ0pwV1JpbWJKZ1BlUWd0ay1tbHFGVTlrUFBSMXc4bGhtM0RZWVp0T2wyaDB0WVBIY25XWUp3QnBUZnJxaTZxU2trZlh0cVJ3b19VNlNBQkZLTDh4RHFOR3pVTnNaQm8zdW1iQ0RBTWY5S3hSd0RWRkFOaFJ4OVhhenNtNnhaZWVnVVBSODhfMzA?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-11-28-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Armed Individuals Exit Ship Off Yemen With Crew Safe",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://gcaptain.com/armed-individuals-exit-ship-off-yemen-with-crew-safe/"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-11-28-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "US forces disable bulker day after it turned back from blockade",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.seatrade-maritime.com/security/us-forces-disable-bulker-day-after-it-turned-back-from-blockade"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 5,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 5,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "cosco",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 5
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 348,
+    "dup_title": 197,
+    "too_old": 91,
+    "gate1_blocked": 14,
+    "gate2_blocked": 14,
+    "passed": 32,
+    "pass_rate": "21.2%",
+    "gate2_block_rate": "9.3%",
+    "gate2_samples": [
+      "Shinyoung Securities Adjusts Samsung Heavy Industries' Price Target to 36,000 Won - www.marketscreen",
+      "Hanwha Ocean Signs HOA with Kanata to Advance Canadian FLNG Project - iMarine",
+      "Hanwha Ocean Discusses Mutual Growth With 58 Suppliers - THE ELEC, Korea Electronics Industry Media",
+      "Hanwha Ocean loses preferred bidder status as Thailand scraps frigate tender - The Korea Herald",
+      "Hanwha Ocean withdraws from OWP in South Korea - Ocean Energy Resources"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 5 則事件，焦點為中遠海控相關動態：「Wan Hai drops Hong Kong from Kanto Major service - Contai...」。主要關注主題為航運產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Wan Hai drops Hong Kong from Kanto Major service - Container News（航運產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Wan Hai announces order for more than 110,000 containers - Container News（航運產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
