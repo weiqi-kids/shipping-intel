@@ -1,0 +1,176 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T16:50:47.398287Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hanwha_ocean-2026-11-29-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "KRX Buybacks Weekly (Nov 27th): SK Hynix, SamsungE&A, KT&G, Hanwha Ocean - Smartkarma",
+      "companies": [
+        "hanwha_ocean"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdGFkbHU3ZURoMlhjb1UyNmlMZzNjMTdtUDluSG94M2FFM21acXZETlpVYTZtejVkZUNYY2c1NTFVM2c2VTZQcnVXSmh5c1U5TG9BTEVvajFJRjVDZC1xcE1NdjRWVF9lYWJxd2oxN2RPY1E4c3NPYkxXdjZ0b1pMc3dITjY3VE1lRHpERU54cTB1TnhaRUFVTGpTMktXelAtN3dhcA?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "evergreen-2026-11-29-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "TWSE Foreign Holding Weekly (Nov 27th): TSMC, MediaTek, Elite Material, Evergreen Marine - Smartkarma",
+      "companies": [
+        "evergreen"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObjc0MjVPeDdiNWh1OXZ3NlJXM2gzenlXc1lVbk1VOHBsOVE1UnBKZDd3dXkybUloaUdQQkFmUjhfc0d5blpnNHBaeVl0V1VRTkNmclRjXzRheVRySmE4TGpuRUo2SzREX2o3SzFaNmQ2bkVXY3hFQ2I4X1FYUU5RVmpiRjI1UXA3N1NaZUNSUEE0RDZUR21YVUlPcHN1WU9ERlBPVDlXVG5BV0ZaWHdsT1BVY3VPT3R6WC1jS1U1VTR2dFhKTUpkS3ZxUkN1UV94d1Bzd1FDMHFNVFZTZmE3X1BCUQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-11-29-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Houthis Threaten Saudi Red Sea Ports As Coalition Mounts ‘Military Response’",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://gcaptain.com/houthis-threaten-saudi-red-sea-ports-as-coalition-mounts-military-response/"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-11-29-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-11-29-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 6,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 6,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "hanwha_ocean",
+        "count": 1
+      },
+      {
+        "id": "evergreen",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 4
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 350,
+    "dup_title": 217,
+    "too_old": 91,
+    "gate1_blocked": 19,
+    "gate2_blocked": 13,
+    "passed": 10,
+    "pass_rate": "7.5%",
+    "gate2_block_rate": "9.8%",
+    "gate2_samples": [
+      "Hanwha Ocean Discusses Mutual Growth With 58 Suppliers - THE ELEC, Korea Electronics Industry Media",
+      "Hanwha Ocean loses preferred bidder status as Thailand scraps frigate tender - The Korea Herald",
+      "Hanwha Ocean Signs HOA with Kanata to Advance Canadian FLNG Project - iMarine",
+      "Hanwha Ocean withdraws from OWP in South Korea - Ocean Energy Resources",
+      "Hanwha Ocean Withdraws from 800 MW South Korean Offshore Wind Project - Offshore Wind"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 6 則事件，焦點為韓華海洋、長榮海運相關動態：「KRX Buybacks Weekly (Nov 27th): SK Hynix, SamsungE&A, KT&...」。主要關注主題為航運產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "KRX Buybacks Weekly (Nov 27th): SK Hynix, SamsungE&A, KT&G, Hanwha Ocean - Sm...",
+        "level": "green"
+      },
+      {
+        "text": "TWSE Foreign Holding Weekly (Nov 27th): TSMC, MediaTek, Elite Material, Everg...",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
