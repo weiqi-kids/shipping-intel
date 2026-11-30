@@ -1,0 +1,258 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T20:59:44.258712Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hapag-2026-11-30-038",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Port Saint John advances global gateway ambitions with biggest-ever container ship call",
+      "companies": [
+        "hapag",
+        "maersk"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.freightwaves.com/news/port-saint-john-advances-global-gateway-ambitions-with-biggest-ever-container-ship-call"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-11-30-035",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Hormuz crisis pushes container shipping spot rates up 300% to US West Coast",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "container_freight",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://www.freightwaves.com/news/hormuz-crisis-pushes-container-shipping-spot-rates-up-300-to-us-west-coast"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-11-30-048",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Readers Speak: Port congestion is masking container shipping’s overcapacity - Container News",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "port_congestion",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOXpQT2NZR1FWOHFVcUVrTmNwRG9Nc3JwZktDd0thbVI4ODRUMG5HU2hYMWVxUTRCUUxlcXdMZEJ2UnYwR1FxSktOa0lJZ0RFc1NLQ0k5b1d4QXEwajFwVUxxWGE2UFBPWXJSSG01OEFhbXphMFZtQjBraFc0X3I0eEJIU1pzRXVFQ1lMczNwYjJvdTM2WmNOSnpEUjhpNi1EbWgw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-11-30-049",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Liner schedule reliability – Gemini leads, but MSC closes in",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "port_congestion",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.75
+      },
+      "source_url": "https://theloadstar.com/schedule-reliability-figures-gemini-leads-but-msc-closes-in/"
+    },
+    {
+      "rank": 5,
+      "event_id": "samsung_heavy-2026-11-30-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "South Korea's Samsung Heavy Industries to Cancel All 970.3 Billion Won in Treasury Shares, Prepares to Resume Dividends After 10 Years - BigGo Finance",
+      "companies": [
+        "samsung_heavy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Kd3Z4OHBwTkJTMmd1MEtWcHJVMW9IQzhFR0N4YzAwUnkzX3JGaUMxamNmVFkxdEFrOHlsNTNmaU5UM0ZRQlRBYUpCa2VCbzFsMXRyRkd6WENOMUdNbjd2TXEwdnh4U1pianZDYmx0eHppal9qMnc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 60,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.02,
+      "sentiment_7d_avg": null
+    },
+    "container_freight": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.1,
+      "sentiment_7d_avg": null
+    },
+    "shipbuilding_orders": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    },
+    "dry_bulk_rate": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "port_congestion": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.75,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 62,
+    "sentiment_distribution": {
+      "positive": 7,
+      "neutral": 50,
+      "negative": 5
+    },
+    "top_companies": [
+      {
+        "id": "maersk",
+        "count": 4
+      },
+      {
+        "id": "samsung_heavy",
+        "count": 3
+      },
+      {
+        "id": "hanwha_ocean",
+        "count": 1
+      },
+      {
+        "id": "yang_ming",
+        "count": 1
+      },
+      {
+        "id": "cosco",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 60
+      },
+      {
+        "id": "container_freight",
+        "count": 5
+      },
+      {
+        "id": "port_congestion",
+        "count": 3
+      },
+      {
+        "id": "shipbuilding_orders",
+        "count": 2
+      },
+      {
+        "id": "dry_bulk_rate",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 348,
+    "dup_title": 157,
+    "too_old": 83,
+    "gate1_blocked": 19,
+    "gate2_blocked": 17,
+    "passed": 72,
+    "pass_rate": "37.7%",
+    "gate2_block_rate": "8.9%",
+    "gate2_samples": [
+      "Samsung Heavy Industries to Cancel 970.3 Billion Won in Treasury Shares - THE ELEC, Korea Electronic",
+      "Samsung Heavy Industries Co To Cancel 970 Billion Won Worht Of Own Shares - TradingView",
+      "Samsung Heavy Industries to cancel all treasury shares to boost shareholder value - Chosunbiz",
+      "Samsung Heavy Industries to cancel all 25.96 million treasury shares - 재경일보",
+      "Samsung Heavy Industries to Retire All Treasury Shares Worth 970.3 Billion Won - 파이낸셜뉴스"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 62 則事件，焦點為馬士基、三星重工、韓華海洋相關動態：「Port Saint John advances global gateway ambitions with bi...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Port Saint John advances global gateway ambitions with biggest-ever container...（航運產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Hormuz crisis pushes container shipping spot rates up 300% to US West Coast（貨櫃運價、航運產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

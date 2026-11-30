@@ -1,0 +1,172 @@
+{
+  "date": "2026-11-30",
+  "date_range": {
+    "start": "2026-11-24",
+    "end": "2026-11-30"
+  },
+  "generated_at": "2026-11-30T20:59:44.407037Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "hapag-2026-11-30-038",
+      "date": "2026-11-30",
+      "title": "Port Saint John advances global gateway ambitions with biggest-ever container ship call",
+      "importance_score": 0.7
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 218,
+      "last_week": 241,
+      "week_over_week_change": "-10%",
+      "sentiment_this_week": 0.01
+    },
+    "shipbuilding_orders": {
+      "this_week": 8,
+      "last_week": 8,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": -0.03
+    },
+    "container_freight": {
+      "this_week": 13,
+      "last_week": 19,
+      "week_over_week_change": "-32%",
+      "sentiment_this_week": -0.08
+    },
+    "dry_bulk_rate": {
+      "this_week": 3,
+      "last_week": 2,
+      "week_over_week_change": "+50%",
+      "sentiment_this_week": 0.17
+    },
+    "port_congestion": {
+      "this_week": 4,
+      "last_week": 1,
+      "week_over_week_change": "+300%",
+      "sentiment_this_week": -0.69
+    }
+  },
+  "company_7d_summary": {
+    "hd_korea": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "samsung_heavy": {
+      "event_count": 12,
+      "sentiment_avg": 0.04,
+      "rank": 3
+    },
+    "hanwha_ocean": {
+      "event_count": 16,
+      "sentiment_avg": 0.03,
+      "rank": 1
+    },
+    "wan_hai": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "cosco": {
+      "event_count": 13,
+      "sentiment_avg": -0.02,
+      "rank": 2
+    },
+    "star_bulk": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "maersk": {
+      "event_count": 8,
+      "sentiment_avg": -0.06,
+      "rank": 4
+    },
+    "cssc": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "evergreen": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
+    "yang_ming": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    },
+    "hapag": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 11
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 324,
+        "last": 453,
+        "change_pct": -28.5
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-11-24",
+      "event_count": 84,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-11-25",
+      "event_count": 77,
+      "sentiment_avg": 0.01
+    },
+    {
+      "date": "2026-11-26",
+      "event_count": 38,
+      "sentiment_avg": -0.01
+    },
+    {
+      "date": "2026-11-27",
+      "event_count": 41,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-11-28",
+      "event_count": 6,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-11-29",
+      "event_count": 16,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-11-30",
+      "event_count": 62,
+      "sentiment_avg": -0.01
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-11-24 ~ 2026-11-30）共 324 則事件，重點為「Port Saint John advances global gateway ambitio...」。航運產業通用、貨櫃運價、造船訂單為本週焦點話題。",
+    "watchlist": [
+      {
+        "company": "三星重工",
+        "reason": "本週出現 12 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "韓華海洋",
+        "reason": "本週出現 16 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "中遠海控",
+        "reason": "本週出現 13 則相關事件且情緒偏負面，需特別關注。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,16 @@
+{
+  "total_raw": 348,
+  "dup_title": 157,
+  "no_date": 0,
+  "too_old": 83,
+  "gate1_fail": 19,
+  "gate2_fail": 17,
+  "passed": 72,
+  "gate2_samples": [
+    "Samsung Heavy Industries to Cancel 970.3 Billion Won in Treasury Shares - THE ELEC, Korea Electronic",
+    "Samsung Heavy Industries Co To Cancel 970 Billion Won Worht Of Own Shares - TradingView",
+    "Samsung Heavy Industries to cancel all treasury shares to boost shareholder value - Chosunbiz",
+    "Samsung Heavy Industries to cancel all 25.96 million treasury shares - 재경일보",
+    "Samsung Heavy Industries to Retire All Treasury Shares Worth 970.3 Billion Won - 파이낸셜뉴스"
+  ]
+}
