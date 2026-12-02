@@ -1,0 +1,16 @@
+{
+  "total_raw": 349,
+  "dup_title": 128,
+  "no_date": 0,
+  "too_old": 93,
+  "gate1_fail": 23,
+  "gate2_fail": 16,
+  "passed": 89,
+  "gate2_samples": [
+    "Samsung Heavy eyes world’s first large floating data center in US in diversification push - KED Glob",
+    "Samsung Heavy Industries to Cancel 970.3 Billion Won in Treasury Shares - THE ELEC, Korea Electronic",
+    "South Korea's Samsung Heavy Industries Upgraded to 'A' as Net Debt Shrinks to approximately $1.9 Mil",
+    "Samsung Heavy Industries Says Basic Design Work for Large Floating Data Center Nearly Complete - www",
+    "Samsung Heavy Industries to cancel all treasury shares to boost shareholder value - Chosunbiz"
+  ]
+}

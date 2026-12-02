@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T05:34:27.762268Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-02-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Yang Ming Board Backs Plan for Six 24,000 TEU LNG Dual-Fuel Boxships - Ship & Bunker",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcmNZWUNZY3hMUVJ6Uk83OVlueGQ4YXlIUkcyVXdtclFXWGJhLW9OZ2lUbXBqU3Q3M3pWNTNSUHdQUXZSRm51aE5GQ3FSS1dmYUNMaldqTlpEVkR0MnFzZDEyMEUxUjZJRWdXdjBnWGRFelhIaGtPbEJpc0tyRXpRVWQzUzRmNGpuUjR4Yk9oYlpLbmZlUXFVVXNLazF2ZzlUZjh2STNCVmVtcWhkWGxR?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-02-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Yang Ming plans six new 24,000 TEU LNG dual-fuel boxships - Manifold Times",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNkhzRzJaTTJMZlVzMVFqUjRWUUk2MlhsdGczXzJBczVCa2V1TVpkZm95b1gtRlFoVXBkdkVjZkJyTEE2Y2dxUmNKd3hyQWxiR0RfQldWYzBWRVlzYkh5bmxiUW5LTHYtV3VIS0tlbGxtczhzSkVqLXE1OGttcHRja1d5X3NkWW0yTVBJdWM2UUxCUHItMXVN?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-02-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Dry Cargo Vessel News Roundup | December 2 – Focus on Asian yards: Chinese HLV launch, Taiwanese bulker orders and more - Baird Maritime",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVm4xbFBWZEM2N0N5MnQtNTRna2EwbHVXZFM0NW9aWlkzSGhqbUFkWXU5UTZ0a0dBMEtlbmd0dGxwcWFxMW9xaFZrU2Q3bEdmbktPTzBsYWJpNmFZRVNWUEUtVnkzVW5PN0gtell6YlNtSGd0SFp5YlBUdVl0Ry1CbWEyOVc3blFubm1pZlNwUi1ubHU2UG9wRV93MnROLTAySUZGbVltc2cxSF9qeU1NTTVwam13dENmSTY1NVZHY3hlQ0NmdDJNRzZnaGJublloNmRVWnB5NnZHQ2tEUXlnX0FHOFo0T05SbndMX0JFUWxWd3hS0gGCAkFVX3lxTE1FQWtpRDdvdENNeG9xVlkxUVVheE40RHNkZmNNMEFiVlVnUXN5eElmMGRnaWtvYXI4WHR2TFU1ZENncFpFX1Ayc01GR3c2UTFpbW14VU80ZVpEQ0VneG9XZ3VsVHpkdnpPZDBxWFpuOG8yYVlXaGxRbkZxUWYzdDNOSG1nZmRGS3BFZlBXNkwyOFpnOW1ZM1FuTzBJbUxxT3dDSC1Hem01WS1QdTE5TVF4SlZka3V6cHZYMUt2eFV5N1JwSE1tdEwzXy1iU1NjbjYtMkJGajluT2w5N3FMZFR2MGlhcUU5blJRQVEyX2dmR0lyUkxCVDhzYjNYdEwtYXBCUQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-02-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "How Warren Buffett’s $26 billion bet reshaped BNSF as the largest Class I railroad",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.freightwaves.com/news/how-warren-buffetts-26-billion-bet-reshaped-bnsf-as-the-largest-class-i-railroad"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 4
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 349,
+    "dup_title": 128,
+    "too_old": 93,
+    "gate1_blocked": 23,
+    "gate2_blocked": 16,
+    "passed": 89,
+    "pass_rate": "40.3%",
+    "gate2_block_rate": "7.2%",
+    "gate2_samples": [
+      "Samsung Heavy eyes world’s first large floating data center in US in diversification push - KED Glob",
+      "Samsung Heavy Industries to Cancel 970.3 Billion Won in Treasury Shares - THE ELEC, Korea Electronic",
+      "South Korea's Samsung Heavy Industries Upgraded to 'A' as Net Debt Shrinks to approximately $1.9 Mil",
+      "Samsung Heavy Industries Says Basic Design Work for Large Floating Data Center Nearly Complete - www",
+      "Samsung Heavy Industries to cancel all treasury shares to boost shareholder value - Chosunbiz"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為航運產業通用相關動態：「Yang Ming Board Backs Plan for Six 24,000 TEU LNG Dual-Fu...」。主要關注主題為航運產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Yang Ming Board Backs Plan for Six 24,000 TEU LNG Dual-Fuel Boxships - Ship &...（航運產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Yang Ming plans six new 24,000 TEU LNG dual-fuel boxships - Manifold Times（航運產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
