@@ -1,92 +1,92 @@
 {
   "hd_korea": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-02",
-    "count": 6727,
+    "latest": "2026-12-03",
+    "count": 6728,
     "history_complete": true
   },
   "samsung_heavy": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-02",
-    "count": 6727,
+    "latest": "2026-12-03",
+    "count": 6728,
     "history_complete": true
   },
   "hanwha_ocean": {
     "earliest": "2001-02-05",
-    "latest": "2026-12-02",
-    "count": 6443,
+    "latest": "2026-12-03",
+    "count": 6444,
     "history_complete": true
   },
   "cssc": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-02",
-    "count": 6646,
+    "latest": "2026-12-03",
+    "count": 6647,
     "history_complete": true
   },
   "evergreen": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-02",
-    "count": 6693,
+    "latest": "2026-12-03",
+    "count": 6694,
     "history_complete": true
   },
   "yang_ming": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-02",
-    "count": 6693,
+    "latest": "2026-12-03",
+    "count": 6694,
     "history_complete": true
   },
   "wan_hai": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-02",
-    "count": 6693,
+    "latest": "2026-12-03",
+    "count": 6694,
     "history_complete": true
   },
   "maersk": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-01",
-    "count": 6798,
+    "latest": "2026-12-03",
+    "count": 6800,
     "history_complete": true
   },
   "hapag": {
     "earliest": "2015-11-06",
-    "latest": "2026-12-01",
-    "count": 2814,
+    "latest": "2026-12-03",
+    "count": 2816,
     "history_complete": true
   },
   "zim": {
     "earliest": "2021-01-28",
-    "latest": "2026-12-01",
-    "count": 1468,
+    "latest": "2026-12-02",
+    "count": 1469,
     "history_complete": true
   },
   "cosco": {
     "earliest": "2005-06-30",
-    "latest": "2026-12-02",
-    "count": 5285,
+    "latest": "2026-12-03",
+    "count": 5286,
     "history_complete": true
   },
   "u_ming": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-02",
-    "count": 6693,
+    "latest": "2026-12-03",
+    "count": 6694,
     "history_complete": true
   },
   "wisdom": {
     "earliest": "2010-12-01",
-    "latest": "2026-12-02",
-    "count": 3910,
+    "latest": "2026-12-03",
+    "count": 3911,
     "history_complete": true
   },
   "star_bulk": {
     "earliest": "2007-12-03",
-    "latest": "2026-12-01",
-    "count": 4779,
+    "latest": "2026-12-02",
+    "count": 4780,
     "history_complete": true
   },
   "etf_sea": {
     "earliest": "2022-01-20",
-    "latest": "2026-12-01",
-    "count": 1221,
+    "latest": "2026-12-02",
+    "count": 1222,
     "history_complete": true
   }
 }

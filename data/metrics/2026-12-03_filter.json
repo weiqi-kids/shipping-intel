@@ -1,0 +1,16 @@
+{
+  "total_raw": 348,
+  "dup_title": 135,
+  "no_date": 0,
+  "too_old": 81,
+  "gate1_fail": 24,
+  "gate2_fail": 6,
+  "passed": 102,
+  "gate2_samples": [
+    "Samsung Heavy Industries to Return Wages to Retirees - 조선일보",
+    "Samsung Heavy Industries to Refund Retired Employees Who Returned Wages During Downturn - 재경일보",
+    "Samsung Heavy Industries to Cancel 970.3 Billion Won in Treasury Shares - thelec.net",
+    "Samsung Heavy Industries Co To Cancel 970 Billion Won Worht Of Own Shares - TradingView",
+    "Samsung Heavy Industries Says Basic Design Work for Large Floating Data Center Nearly Complete - www"
+  ]
+}
