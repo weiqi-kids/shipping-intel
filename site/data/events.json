@@ -1,5 +1,798 @@
 [
   {
+    "id": "unknown-2026-12-04-001",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rising steel costs, cheaper Chinese ships rock Korea's shipbuilding industry - Korea JoongAng Daily",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOWWlCT2tndGtGNjRPQ0lZQS1jQzhNOHJSMmN1N1JOSWJZUjdVZEdzX0RLbmdxdXA0VTYzMjBsdmw1RWpBZTNKdFpqLWhsVmM5M0RSV2N5LW9CajMwRXBxUXdYTkV4QUZfOTU3SS14b0",
+    "sources": [
+      {
+        "name": "hd_korea",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWWlCT2tndGtGNjRPQ0lZQS1jQzhNOHJSMmN1N1JOSWJZUjdVZEdzX0RLbmdxdXA0VTYzMjBsdmw1RWpBZTNKdFpqLWhsVmM5M0RSV2N5LW9CajMwRXBxUXdYTkV4QUZfOTU3SS14b0dxcGNXVFY4OGJ3UFAzd0tySkhxYVZFRWR1X01zeXpNRzFWeVJPOE9FeDlpT3NQLXA3SFZzeHNjMkNTNGh4TEpKM2VUZE9WM3lNaEFpblF2ZnpRQjQzSlE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-002",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "shipbuilding_orders",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung Heavy wins two high-value ship orders - Cyprus Shipping News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVFhLXl2MUNjVVAwMmRybVJSVlhTOUowVnF4ekhnYk1ZT1FnU1BJakFrdmg0VHItTkQtOUVKUUw3RG9vd09HUnJGOVFzSEhWcC0xd0NVdVhLZ2pCbWh5QW1hOXdmNXZtM0YxRWlpa2",
+    "sources": [
+      {
+        "name": "samsung_heavy",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVFhLXl2MUNjVVAwMmRybVJSVlhTOUowVnF4ekhnYk1ZT1FnU1BJakFrdmg0VHItTkQtOUVKUUw3RG9vd09HUnJGOVFzSEhWcC0xd0NVdVhLZ2pCbWh5QW1hOXdmNXZtM0YxRWlpa2VTQTBwLXNfalM0REdFWFY4X3lud1FyTTd4aFVKU0ZLd19hZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-003",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China delivers world's first Ro-Ro ship equipped with six rotor sails, filling gap in specialized shipbuilding - Global Times",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0WFQ2OVk2TUFUckI2bDY3WnFQdF85dklkYm8yaTBOcmdxZFBYWmVVZjNTXzI4cTVFdTBKdmhfOGM0a3g1ek95eGJLRDdzcEdDOGFwS2RsVVJ6SFZpQk0wQktn?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "cssc",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0WFQ2OVk2TUFUckI2bDY3WnFQdF85dklkYm8yaTBOcmdxZFBYWmVVZjNTXzI4cTVFdTBKdmhfOGM0a3g1ek95eGJLRDdzcEdDOGFwS2RsVVJ6SFZpQk0wQktn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "evergreen-2026-12-04-004",
+    "date": "2026-12-04",
+    "companies": [
+      "evergreen"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Evergreen Security Board Resolves Related-Party Right-of-Use Asset Acquisition - TipRanks",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQSUhHSE9NR01YRlBVRHhhZ05hbWRBazdmRXNGOG0tZVpaaXh2a3ZrcFlpZG1UMkZOMUl2NGlsb01CQVljN1ZsS0tGWk4wVUVFcUJEcXRtWWxKSlJxQWRoRzNMZUZMejFyUXc0Z2pDTX",
+    "sources": [
+      {
+        "name": "evergreen",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSUhHSE9NR01YRlBVRHhhZ05hbWRBazdmRXNGOG0tZVpaaXh2a3ZrcFlpZG1UMkZOMUl2NGlsb01CQVljN1ZsS0tGWk4wVUVFcUJEcXRtWWxKSlJxQWRoRzNMZUZMejFyUXc0Z2pDTXJpY29VY05WaTZ2NDFPRHloR1FCRHpoQllsQnlJc2RXU1BFUGZSODhoNHRJSkxJaUM1N1l3NXBDZDhaTXIwdFo4ek9kX1lfdlh1OUlYdEZ4Tlgzb0JBQlZTNFpR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cosco-2026-12-04-005",
+    "date": "2026-12-04",
+    "companies": [
+      "cosco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Cosco Shipping Ports plans investment in Chancay port upgrading - Seatrade Maritime News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQVExDUGQ4b3FhZkh4LTNLUE9zOUFlQ095aEtlbzU0a21aZUlCeUVKNXRwbnd2Z3U0OHBEcFJWYURVTkNrdnd0XzlkRmxCTDJkYVRjRUMyRGtYTElnQlRyMVlnU2pTNnpiTngyRWxFVz",
+    "sources": [
+      {
+        "name": "cosco",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVExDUGQ4b3FhZkh4LTNLUE9zOUFlQ095aEtlbzU0a21aZUlCeUVKNXRwbnd2Z3U0OHBEcFJWYURVTkNrdnd0XzlkRmxCTDJkYVRjRUMyRGtYTElnQlRyMVlnU2pTNnpiTngyRWxFVzhGTXM2aGg1WGMyMTloX1JRU0RnWDJuQ3BCcF91clF5aGpYUVk5ME1YaGNCeHJaUnMyYktHQlVnSERuVVNCM0tkU204TQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cosco-2026-12-04-006",
+    "date": "2026-12-04",
+    "companies": [
+      "cosco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Hong Kong Stocks in Focus | COSCO SHIPPING Energy (01138) falls over 5% in early trading as oil tanker rates retreat significantly from historical highs; VLCC owners show growing resolve to support prices - 富途牛牛",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNYVRHZmtmWEQ3ZVpsQ04tVGdhU3I5YUJTamt4MWZMR29jOTZXMmN5T1dCV0F2TWdIbl9VWUlJa2tzY1lyYldobWNnTzk0TVhzVGE2c2ZoaHgtQVRfZU82bTZGbFV3WlhieXZBUTVQMX",
+    "sources": [
+      {
+        "name": "cosco",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYVRHZmtmWEQ3ZVpsQ04tVGdhU3I5YUJTamt4MWZMR29jOTZXMmN5T1dCV0F2TWdIbl9VWUlJa2tzY1lyYldobWNnTzk0TVhzVGE2c2ZoaHgtQVRfZU82bTZGbFV3WlhieXZBUTVQMXAybjZPNHJ6VUxZeHJ5SnRoeU5BTm1rWmJEdHI2ZUs5d09pb3hzcUsxVUFOV2w1RFNyZDV3Zg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cosco-2026-12-04-007",
+    "date": "2026-12-04",
+    "companies": [
+      "cosco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "COSCO vehicle carrier achieves 5% fuel savings following engine upgrade - Container News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxObUQ2TTZfZWR4N291Z0E3QkQ2bUFyd05oY2w1NXJwRElkbGo0Q3Q5d1UwOVNYemlsTE0wYWtBdEUxLTdUMnlZcHQyUmlqenJ3anpROGZvdFVTYkxrOFktMHBBUlRFeUJrMUdRTncwTV",
+    "sources": [
+      {
+        "name": "cosco",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObUQ2TTZfZWR4N291Z0E3QkQ2bUFyd05oY2w1NXJwRElkbGo0Q3Q5d1UwOVNYemlsTE0wYWtBdEUxLTdUMnlZcHQyUmlqenJ3anpROGZvdFVTYkxrOFktMHBBUlRFeUJrMUdRTncwTVYtczBFTVdSclJZSXpOd0ItNHNpeUVnR2lLX0k0bE05VWJ2NGdaQlozaHN6ZXdlZm8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "star_bulk-2026-12-04-008",
+    "date": "2026-12-04",
+    "companies": [
+      "star_bulk"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Star Bulk Carriers (SBLK) Could Be 20% Below Fair Value As Earnings Recover - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNjBKbFV6Mk95ZC1rVFpBUVF3Y18tb0Z5WElqWUl4OE1Ka1FNeVpITmhUTGFidW51M1FEZ05Lb05Wel9UaFVfMWQyYlVvZ05ORlA1em5na0FlRGdheXRibE4xR0VhNU9OV2duLTlnMX",
+    "sources": [
+      {
+        "name": "star_bulk",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNjBKbFV6Mk95ZC1rVFpBUVF3Y18tb0Z5WElqWUl4OE1Ka1FNeVpITmhUTGFidW51M1FEZ05Lb05Wel9UaFVfMWQyYlVvZ05ORlA1em5na0FlRGdheXRibE4xR0VhNU9OV2duLTlnMXBGZnVKVjdtSEhaT2FQSWxmc3JMVC1kdHJBZGVMSk4zLU5LVFVwMzdUbEhPeWNVNXRzb0VIWHBNRDJXVVlrZUZCNU1MNl9wMFZLbE1JWnRDU0JOUW84RjNORzBKbUxoeGk4SzI4TDFPVmhzaXPSAeABQVVfeXFMUEFuNWlIbC0wWGZsRk1NY2FoZUFoZmlxeldnZXVSWTkzbmg4S0gzM1UtcmZBbXhFaEY0UWFQRVhIZGdwU0Q3bXB2WGo1ck5JbzV6VGNiTEFXQVJDdGJiVUM1d1VfOUdrM2hZT2xRbDR0TEIxd0lQOVFfeUN0TTB0cGVvSjhJNjQ5eDhrUk5GZ0JuUy1DV2haZ3ctTG4yVHJaWW4zZWF6bTIwMmpycGZBWUF5aW1INl9zV2dCTGJvMk9TTEpJNkE1eWJ3dzhkbE5iQlB0bVpuVkg4WF9lVGxCb3k?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-009",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Estonia Warns Russia Risks Losing Baltic Sea Access in War Time",
+    "summary": "Estonia’s prime minister warned Russia that it runs the risk of seeing the Gulf of Finland cut off in the event of war, stranding Moscow’s fleet of oil tankers in a manner reminiscent of the closing o",
+    "sources": [
+      {
+        "name": "gcaptain",
+        "url": "https://gcaptain.com/estonia-warns-russia-risks-losing-baltic-sea-access-in-war-time/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-010",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Iran’s Revolutionary Guards Say Three Oil Tankers Hit Naval Mines in Strait of Hormuz",
+    "summary": "Iran's Revolutionary Guards navy said on Friday that three oil tankers had struck naval mines in the Strait of Hormuz since Thursday night, causing explosions and fires that prevented them from contin",
+    "sources": [
+      {
+        "name": "gcaptain",
+        "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-011",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Syrian Naval Commander Killed in Saudi Arabia",
+    "summary": "\n                Commodore Mohammad al Saud, commander of Syria’s fledgling navy, has been killed in Saudi Arabia, alongside four Syrian fellow officers. Several other...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/syrian-naval-commander-killed-in-saudi-arabia",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-012",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Class 8 truck orders skyrocket 147% in November, hit four-year high",
+    "summary": "<p>North American Class 8 truck orders surged 240% from October and 147% year over year in November.</p>\n<p>The post <a href=\"https://www.freightwaves.com/news/class-8-truck-orders-skyrocket-147-in-no",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/class-8-truck-orders-skyrocket-147-in-november-hit-four-year-high",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-013",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Saia’s November tonnage result tempered by tough prior-year comp",
+    "summary": "<p>Saia’s November update pointed to a deceleration in tonnage growth from October, though the company faced a more challenging prior-year comparison.</p>\n<p>The post <a href=\"https://www.freightwaves",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/saias-november-tonnage-result-tempered-by-tough-prior-year-comp",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-014",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Truck transportation jobs again more than year ago, may stick this time",
+    "summary": "<p>Starting three years ago, the number of truck transportation jobs in the U.S. dropped every single month year-on-year when that comparison was made. It looked like the comparison two months ago had",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/truck-transportation-jobs-again-more-than-year-ago-may-stick-this-time",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-015",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Freightmate launches AI platform for freight forwarders",
+    "summary": "<p>Freightmate's new platform runs a forwarder's ocean, air, and ground shipments in one system, with AI agents doing the quoting, data entry, and tracking staff now handle by hand.</p>\n<p>The post <a",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/freightmate-launches-ai-forwarding-platform",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-016",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Feds want to redefine freight brokers as cargo theft losses hit $725 million",
+    "summary": "<p>A new federal report to Congress recommends changes to freight brokerage regulations, expanded criminal enforcement and nationwide identity verification training. Officials also propose a voluntary",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/feds-want-to-redefine-freight-brokers-as-cargo-theft-losses-hit-725-million",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-017",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Shipduo is building shipping into business software and AI workflows to save users time and money",
+    "summary": "<p>Shipduo on how AI and open connections are changing the way shippers quote, book and track parcel and LTL freight, and why the shipping platform of the future may not need a dashboard at all. </p>\n",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/shipduo-is-building-shipping-into-business-software-and-ai-workflows-to-save-users-time-and-money",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-018",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Low-cost parcel carrier Gofo raises 2027 shipping rates",
+    "summary": "<p>Rapidly expanding startup parcel carrier Gofo is hiking shipping prices for 2027 to offset cost inflation, but should still be very price competitive. </p>\n<p>The post <a href=\"https://www.freightw",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/low-cost-parcel-carrier-gofo-raises-2027-shipping-rates",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-019",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "XPO sees LTL tonnage growth accelerate in November",
+    "summary": "<p>With an 8.6% year-over-year increase in November tonnage, less-than-truckload carrier XPO remains on target to meet its fourth-quarter targets.</p>\n<p>The post <a href=\"https://www.freightwaves.com",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/xpo-sees-ltl-tonnage-growth-accelerate-in-november",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-020",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "ASCM’s Eshkenazi says AI built on bad processes and data won’t work",
+    "summary": "<p>As ASCM's maturity report finds most supply chains stalled at level 2, CEO Abe Eshkenazi says AI layered on unrefined processes and unharmonized data struggles to deliver.</p>\n<p>The post <a href=\"",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/ascm-eshkenazi-ai-supply-chain-maturity",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-021",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "port_congestion",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Seaborne trade to flatline in 2026 on geopolitics, port congestion, UNCTAD warns",
+    "summary": "<p>UNCTAD projects zero growth in global maritime trade in 2026 after a 1.9% gain in 2025, and blames chokepoint disruptions, higher costs and trade uncertainty.</p>\n<p>The post <a href=\"https://www.f",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/seaborne-trade-to-flatline-in-2026-on-geopolitics-port-congestion-unctad-warns",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-022",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Samsara touts large customer wins; beats FQ3 expectations",
+    "summary": "<p>Fleet telematics and safety technology company Samsara saw a record number of large account wins in its recent fiscal quarter.</p>\n<p>The post <a href=\"https://www.freightwaves.com/news/samsara-tou",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/samsara-touts-large-customer-wins-beats-fq3-expectations",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-023",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Splash Crew latest: Freezing seafarers, $3.35 hourly wages and a captain turned entrepreneur",
+    "summary": "<p>A desperate appeal sent directly to Splash Crew by seafarers stranded aboard an offshore vessel in Turkey provides a particularly grim illustration of the human cost of shipping’s growing abandonme",
+    "sources": [
+      {
+        "name": "splash247",
+        "url": "https://splash247.com/splash-crew-latest-freezing-seafarers-3-35-hourly-wages-and-a-captain-turned-entrepreneur/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-024",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "IMO climate talks go backwards as petrostates tighten their grip",
+    "summary": "<p>Two weeks of fractious negotiations at the International Maritime Organization’s (IMO) headquarters in London have left shipping’s decarbonisation ambitions in tatters, with the industry facing ano",
+    "sources": [
+      {
+        "name": "splash247",
+        "url": "https://splash247.com/imo-climate-talks-go-backwards-as-petrostates-tighten-their-grip/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-025",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "UN chief warns shipping insecurity risks fuelling further global conflict",
+    "summary": "<p>The growing threats to merchant shipping took centre stage at the United Nations Security Council yesterday, with UN secretary-general António Guterres warning that disruption to maritime trade ris",
+    "sources": [
+      {
+        "name": "splash247",
+        "url": "https://splash247.com/un-chief-warns-shipping-insecurity-risks-fuelling-further-global-conflict/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-026",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Splash Wrap: Another year of uncertainty beckons",
+    "summary": "<p>Shipping looks set to enter 2027 with precious little clarity over either its trading routes or its future fuels. Acrimony at the International Maritime Organization’s (IMO) headquarters in London ",
+    "sources": [
+      {
+        "name": "splash247",
+        "url": "https://splash247.com/splash-wrap-another-year-of-uncertainty-beckons/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-027",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Driest November on record forces Panama Canal to backtrack",
+    "summary": "<p>Less than a month after restoring its maximum allowable draught, the Panama Canal is reimposing restrictions on shipping following the driest November in the waterway’s recorded history, with meteo",
+    "sources": [
+      {
+        "name": "splash247",
+        "url": "https://splash247.com/driest-november-on-record-forces-panama-canal-to-backtrack/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-028",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Paris talks target shadow fleet as Russia fast-tracks reflagging",
+    "summary": "<p>Britain and France will host a major international conference in Paris today aimed at stepping up the fight against Russia’s shadow fleet, as Moscow moves to accelerate the registration of ships un",
+    "sources": [
+      {
+        "name": "splash247",
+        "url": "https://splash247.com/paris-talks-target-shadow-fleet-as-russia-fast-tracks-reflagging/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-029",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Open-hatch bulker capacity set to double",
+    "summary": "<p>China’s emergence as a major exporter of dry bulk and breakbulk cargoes is driving a revival of open-hatch bulkers, with the next generation of ships threatening to blur the boundaries between seve",
+    "sources": [
+      {
+        "name": "splash247",
+        "url": "https://splash247.com/open-hatch-bulker-capacity-set-to-double/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-030",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "dry_bulk_rate",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China’s limestone export boom opens new trade for panamaxes",
+    "summary": "<p>China’s emergence as a major limestone exporter is creating new employment opportunities for panamaxes and kamsarmaxes as the war in the Middle East redraws the map of another dry bulk trade. China",
+    "sources": [
+      {
+        "name": "splash247",
+        "url": "https://splash247.com/chinas-limestone-export-boom-opens-new-trade-for-panamaxes/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "zim-2026-12-04-031",
+    "date": "2026-12-04",
+    "companies": [
+      "zim"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "MSC and ZIM face US fines over undisclosed shipping pact",
+    "summary": "<p>Mediterranean Shipping Co (MSC) and Israel’s ZIM face potentially substantial fines in the US over allegations the two carriers operated under a far more extensive cooperation agreement than the on",
+    "sources": [
+      {
+        "name": "splash247",
+        "url": "https://splash247.com/msc-and-zim-face-us-fines-over-undisclosed-shipping-pact/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-032",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Weekly ocean freight market update: 4 December 2026 - Xeneta",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1kaFo5T3ZjWGhsY1BidHo5blYyNmRXOEtqbkhpYUZXOTlvbGp4OXB1b280UEpGVkozOUw5d2ZwX1RiMlByOHRnVDRDLW1ucU56a3MzaU0xdkM3QldaVkRfRVk3Zzh4ZFhFUE8zUUJDTE",
+    "sources": [
+      {
+        "name": "google_container_shipping",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kaFo5T3ZjWGhsY1BidHo5blYyNmRXOEtqbkhpYUZXOTlvbGp4OXB1b280UEpGVkozOUw5d2ZwX1RiMlByOHRnVDRDLW1ucU56a3MzaU0xdkM3QldaVkRfRVk3Zzh4ZFhFUE8zUUJDTEpPdHBu?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-033",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "container_freight",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Global container freight rates surge 7% as Asia-Europe shipping costs climb - Interior Daily",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNdm1mVUQzX0lwUFlHY0dSdW8wRVZiUk0zNHhDbldoM3dNS1EtUGtYZ2NXRmpsWjl6dXplOGJPTjZIVnBIMnE0bTBuV1ROWGFsZmFsbElvU2NLa3lpY084VE1JQ3cyaFE1Yy15UkpCaF",
+    "sources": [
+      {
+        "name": "google_container_shipping",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdm1mVUQzX0lwUFlHY0dSdW8wRVZiUk0zNHhDbldoM3dNS1EtUGtYZ2NXRmpsWjl6dXplOGJPTjZIVnBIMnE0bTBuV1ROWGFsZmFsbElvU2NLa3lpY084VE1JQ3cyaFE1Yy15UkpCaFppRU9OZ1V1azJqX0txWm5oM0t4dEFYUUpoVVFLcjV3emQxajFIWjJvWlQtaV9ibHozcmRvTzkwNER6TFZsWE1kYlFIZ0wxZE50Nl9pTFNB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-034",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "container_freight",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Shippers should brace for spot rate hikes and tighter space pre-Xmas",
+    "summary": "<p>Container spot freight rates on the Asia-Europe trades saw a sharp upward spike this week after new 1 December FAK price hikes from carriers largely stuck.<br />\nThis week’s World Container Index (",
+    "sources": [
+      {
+        "name": "loadstar",
+        "url": "https://theloadstar.com/shippers-should-brace-for-spot-rate-hikes-and-tighter-space-pre-xmas/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-035",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "container_freight",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Congestion bites, but early lunar new year boosts intra-Asia box rates",
+    "summary": "<p>Intra-Asia container rates have risen for a fourth consecutive week, as shippers stock up ahead of Chinese New Year on 6 February 2027.<br />\nWith vessel space tightening, carriers are adjusting se",
+    "sources": [
+      {
+        "name": "loadstar",
+        "url": "https://theloadstar.com/congestion-bites-but-early-lunar-new-year-boosts-intra-asia-box-rates/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-036",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "The flavour of the Chile-China cherry trade is changing",
+    "summary": "<p>Chile&#8217;s President José Antonio Kast handed the first box of cherries of the season to a family in Shenzhen, fresh from a meeting with Xi Jinping and a clutch of new cooperation agreements. la",
+    "sources": [
+      {
+        "name": "loadstar",
+        "url": "https://theloadstar.com/the-flavour-of-the-chile-china-cherry-trade-is-changing/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-037",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ocean freight reliability on major east-west trades worsens",
+    "summary": "<p>Ocean freight reliability is deteriorating across three major global tradelanes as Christmas approaches, with just 6% of shipments from Asia to Europe arriving on time.<br />\nAlmost half (47.6%) th",
+    "sources": [
+      {
+        "name": "loadstar",
+        "url": "https://theloadstar.com/ocean-freight-reliability-on-major-east-west-trades-worsens/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-038",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Scan Global Logistics: unsaleable at coveted PE return",
+    "summary": "<p>There&#8217;s a Danish transport and logistics (T&#38;L) company out there that isn&#8217;t shy calling it for what it is. Good for a change in our sector, where transparency is seldom the rule of ",
+    "sources": [
+      {
+        "name": "loadstar",
+        "url": "https://theloadstar.com/scan-global-logistics-unsaleable-at-coveted-pe-return/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-039",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Air freight’s new growth engine has a Washington problem",
+    "summary": "<p>AI hardware has overtaken ecommerce as air cargo’s main source of growth. With Nvidia reportedly halting server shipments to four South-east Asian markets and lenders putting data centre financing ",
+    "sources": [
+      {
+        "name": "loadstar",
+        "url": "https://theloadstar.com/air-freights-new-engine-has-a-washington-problem/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-040",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "shipbuilding_orders",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Alternative-fuel ship orders nosedive due to regulatory uncertainty",
+    "summary": "Regulatory uncertainty described as ‘decarbonisation killer’ as shipbuilders grapple with continued delay of the IMO Net Zero Framework",
+    "sources": [
+      {
+        "name": "seatrade_maritime",
+        "url": "https://www.seatrade-maritime.com/regulations/alternative-fuel-ship-orders-nosedive-due-to-regulatory-uncertainty",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cosco-2026-12-04-041",
+    "date": "2026-12-04",
+    "companies": [
+      "cosco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Cosco Shipping Ports plans investment in Chancay port upgrading",
+    "summary": "Expansion project broadens cargo handling scope, adds new port equipment",
+    "sources": [
+      {
+        "name": "seatrade_maritime",
+        "url": "https://www.seatrade-maritime.com/ports-logistics/cosco-shipping-ports-plans-investment-in-chancay-port-upgrading",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-042",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Carriers urged to log EU reefer delays amid FMC scrutiny",
+    "summary": "Law firm advises lines, exporters to document added costs and equipment shortages as US regulators scrutinize seafood import platform",
+    "sources": [
+      {
+        "name": "seatrade_maritime",
+        "url": "https://www.seatrade-maritime.com/containers/carriers-urged-to-log-eu-reefer-delays-amid-fmc-scrutiny",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-043",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Congress strikes down California’s $2.3bn at-berth emissions mandate",
+    "summary": "Repeal of CARB vessel rule awaits Trump’s signature following debate over diesel costs and foreign shipping",
+    "sources": [
+      {
+        "name": "seatrade_maritime",
+        "url": "https://www.seatrade-maritime.com/regulations/congress-strikes-down-california-s-2-3bn-at-berth-emissions-mandate",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "hd_korea-2026-12-03-001",
     "date": "2026-12-03",
     "companies": [
@@ -430,6 +1223,1012 @@
       {
         "name": "loadstar",
         "url": "https://theloadstar.com/freightmate-puts-freight-forwarding-on-autopilot-with-new-ai-native-platform/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hd_korea-2026-12-03-024",
+    "date": "2026-12-03",
+    "companies": [
+      "hd_korea"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "HD Korea Shipbuilding Wins 989.2 Billion Won Order for Three LNG Carriers - THE ELEC, Korea Electronics Industry Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xMEViZ21raDYwbkdaOENIOVdhalpuR19uR2FENW1RVjlUZEsxcUpvN3NDOVpOUXF4RUdhd2tYN2dCTnJJNFJhZ3NfRFd1bEgtY2dwSlFlVE9rNndkY0lmWFNJeHYwUGc?oc=5\" targ",
+    "sources": [
+      {
+        "name": "hd_korea",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xMEViZ21raDYwbkdaOENIOVdhalpuR19uR2FENW1RVjlUZEsxcUpvN3NDOVpOUXF4RUdhd2tYN2dCTnJJNFJhZ3NfRFd1bEgtY2dwSlFlVE9rNndkY0lmWFNJeHYwUGc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hd_korea-2026-12-03-025",
+    "date": "2026-12-03",
+    "companies": [
+      "hd_korea"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "South Korea's HD Korea Shipbuilding Wins 989.2 Billion Won Order for 3 LNG Carriers, Reaching 99.2% of Annual Target - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE50Uks2bGNfV1hOUjRHMFRWclpwZkVWMG9SRmppZnF1MlZodmdJNTdmUFhHSlNTbTgwREtaeWUzckVsWDBjVFppQVUwakZ6Xy05R0UxQmVVVXVka1haMWNGUUNhMnFJMlJ3emhDaXhySG",
+    "sources": [
+      {
+        "name": "hd_korea",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50Uks2bGNfV1hOUjRHMFRWclpwZkVWMG9SRmppZnF1MlZodmdJNTdmUFhHSlNTbTgwREtaeWUzckVsWDBjVFppQVUwakZ6Xy05R0UxQmVVVXVka1haMWNGUUNhMnFJMlJ3emhDaXhySGYtRGRMTkE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-026",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "HD KSOE wins $748 mn LNG carrier deal, nears full-year target amid Chinese competition - KED Global",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE9ENVVSYmlUQUtxMU9IcUt2WVJjdmlLSmlkR1F0RVlmNG1vM09xRk1yR3Yxb1VwVFhZMFJ2OVc0bGRmb1FhZzdIdzJFTEF1LXZjejBETE9vRFZQcFNXZHM2WmN4OUVxMzN5amYtWU4zNn",
+    "sources": [
+      {
+        "name": "hd_korea",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ENVVSYmlUQUtxMU9IcUt2WVJjdmlLSmlkR1F0RVlmNG1vM09xRk1yR3Yxb1VwVFhZMFJ2OVc0bGRmb1FhZzdIdzJFTEF1LXZjejBETE9vRFZQcFNXZHM2WmN4OUVxMzN5amYtWU4zNnQ5NEEtR2xTcWdJU0Q?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hd_korea-2026-12-03-027",
+    "date": "2026-12-03",
+    "companies": [
+      "hd_korea"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "HD Korea Shipbuilding secures 1 trillion won LNG carrier order, reaches 99 percent of annual target - 머니투데이",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5VcldhbTdXa1E1a3l0UWZYUi13bnctQl9sM2NfcEVRN2M5NXp5VGJ5TWw1OVN2czNvNjFIcHpSdXc2V3FLM2I0X0ZySzdzX0VPZ2gwMi1LR3B6OVJ6d1F1U1UxZGpNZU5YNTRrQlNoaF",
+    "sources": [
+      {
+        "name": "hd_korea",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VcldhbTdXa1E1a3l0UWZYUi13bnctQl9sM2NfcEVRN2M5NXp5VGJ5TWw1OVN2czNvNjFIcHpSdXc2V3FLM2I0X0ZySzdzX0VPZ2gwMi1LR3B6OVJ6d1F1U1UxZGpNZU5YNTRrQlNoaFk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-028",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "HD Hyundai Wins 2.2326 Trillion Won in Gas Carrier Orders in One Month …Proving Its Unmatched Edge in Eco-Friendly Ships - 더글로벌기빙뉴스",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FR1NrMWVDRjROM0xSd0IyazFXQ2tmc3B0YkpJMWlLY2NFOFVNeW1PRFV4SW5NNTNDVzNIQkNrRHM3RlR6NHhQWDlISThzTlY1VUZScQ?oc=5\" target=\"_blank\">HD Hyundai Wi",
+    "sources": [
+      {
+        "name": "hd_korea",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FR1NrMWVDRjROM0xSd0IyazFXQ2tmc3B0YkpJMWlLY2NFOFVNeW1PRFV4SW5NNTNDVzNIQkNrRHM3RlR6NHhQWDlISThzTlY1VUZScQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-029",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "HD KSOE wins 989.2 billion won order for three LNG carriers - Korea JoongAng Daily",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNWEJVR1poTHJtd04zbUtMZjRaT1JTZ1FOcW9pQnplM2I5d1hmUGt4YkdZWkRPOXRxVmxaSXdheWVwSVhGWlI3MVIyQ2ZnNHg1ZU05T1ZrVy1Md2hnVkhuYl85VEJuclNFUW9JNXpVdV",
+    "sources": [
+      {
+        "name": "hd_korea",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWEJVR1poTHJtd04zbUtMZjRaT1JTZ1FOcW9pQnplM2I5d1hmUGt4YkdZWkRPOXRxVmxaSXdheWVwSVhGWlI3MVIyQ2ZnNHg1ZU05T1ZrVy1Md2hnVkhuYl85VEJuclNFUW9JNXpVdVE4dGM1blpQdWxnbHlxaW10SXYzUjdGbjVkcFFkNVNjWm5UUVJyem9JZ2ZkbjRuQkZ5d2pZSWcybHZ0REtOcjBsSQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cssc-2026-12-03-030",
+    "date": "2026-12-03",
+    "companies": [
+      "cssc"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China’s Naval Shipbuilding Industry Explained: CSSC and Its Shipyards - Envanter Medya",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5HazRjREtTaGFhX2tvZjJOTTZ3Ym9meXpOQU1CazZ4allyNnQzTkpOY2xrY05MeXpqNEtRbTF5eTI5THk3S2NkLWJFeEgxNVB4cmI5bkpXUVkxVDVzWURxVjF3RWJWS0hRbzhMVi1WNl",
+    "sources": [
+      {
+        "name": "cssc",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HazRjREtTaGFhX2tvZjJOTTZ3Ym9meXpOQU1CazZ4allyNnQzTkpOY2xrY05MeXpqNEtRbTF5eTI5THk3S2NkLWJFeEgxNVB4cmI5bkpXUVkxVDVzWURxVjF3RWJWS0hRbzhMVi1WNlFsUW9q?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "yang_ming-2026-12-03-031",
+    "date": "2026-12-03",
+    "companies": [
+      "yang_ming"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Yang Ming Marine Transport Orders Containers Worth Up to $219 Million - www.marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNdHdnamxxa3RTUWFXSmwyTGV6QUdNd1l1aTBmYnNENDBYMFI0c2hETEluY0F3bHpxU0ZtUWtQQVF0bDdBcWMxS1JRZ3JQQ3FvUEVYWXNpczlmOHhSaUtoa2dCT3ppZlhvT0tHOFJMNy",
+    "sources": [
+      {
+        "name": "yang_ming",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdHdnamxxa3RTUWFXSmwyTGV6QUdNd1l1aTBmYnNENDBYMFI0c2hETEluY0F3bHpxU0ZtUWtQQVF0bDdBcWMxS1JRZ3JQQ3FvUEVYWXNpczlmOHhSaUtoa2dCT3ppZlhvT0tHOFJMNy15SjAxWmtEVDZaQ1pQWjk4aTFmZTllNWdaYmd5eE51RU1tMGhkcll5QTREZ2hpRHBnbDlWNEJiaVJDWmp1R1FzVC1fTDFuU2lPNy1qNy1R?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "wan_hai-2026-12-03-032",
+    "date": "2026-12-03",
+    "companies": [
+      "wan_hai"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Wan Hai Lines inaugurates new berths at the Port of Kaohsiung - Seatrade Maritime News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNbWVpSk9hTzNkSS1kUnBISmRuc0JUU1E3UWthdkhaTllRZnVJb1M5OTFId1l0Q0FrbERrSV9hb0hXSU5oYWlpdm1sSkFodDRuUl9ZV3ZsbmI4RVg5Sjh5eXlIY1hjSmhvWmdkSDRQSD",
+    "sources": [
+      {
+        "name": "wan_hai",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbWVpSk9hTzNkSS1kUnBISmRuc0JUU1E3UWthdkhaTllRZnVJb1M5OTFId1l0Q0FrbERrSV9hb0hXSU5oYWlpdm1sSkFodDRuUl9ZV3ZsbmI4RVg5Sjh5eXlIY1hjSmhvWmdkSDRQSDhBZTBuWGNMRWhSOXJsTjJZQmpqS0NndERHakQ2Qy1EcktkMmE0TzFRaVVoazFONS13UjQ1UFI3Y01DamNabHlybw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cosco-2026-12-03-033",
+    "date": "2026-12-03",
+    "companies": [
+      "cosco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "COSCO SHIPPING Ports plans $49m Chancay upgrade - Port Technology",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPTGtUNWFCSGhYQjJfVnduQUpJaGRNNUxPNEZIWWNGLUQtN0JZTmR0V3BlSWFRUGl6cUtXcG5vdkhrRWxYRmIwaXBtX2U1ejU3TGh1bF9kNlRUeE5MMm5MY185OUExZVZya3dpTUFQZE",
+    "sources": [
+      {
+        "name": "cosco",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTGtUNWFCSGhYQjJfVnduQUpJaGRNNUxPNEZIWWNGLUQtN0JZTmR0V3BlSWFRUGl6cUtXcG5vdkhrRWxYRmIwaXBtX2U1ejU3TGh1bF9kNlRUeE5MMm5MY185OUExZVZya3dpTUFQZEVFZUxWckdLRDd0N3RuOVdNMlBnYWFjY1JWX1RhbF9GVTJFaWp5UThGTEF3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cosco-2026-12-03-034",
+    "date": "2026-12-03",
+    "companies": [
+      "cosco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "COSCO SHIPPING (Qidong) Offshore Holds Naming Ceremony for N1166 FPSO - iMarine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NQkpydFE3TTJEQ0o5WmtoVnFyVG5GV25BcVlfdVVRY2dxdjlqZTFkNG8wemk0ZUJJX0NmMkxmSEZfSVJiLTdKQm9NbmRGQzQ?oc=5\" target=\"_blank\">COSCO SHIPPING (Qido",
+    "sources": [
+      {
+        "name": "cosco",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NQkpydFE3TTJEQ0o5WmtoVnFyVG5GV25BcVlfdVVRY2dxdjlqZTFkNG8wemk0ZUJJX0NmMkxmSEZfSVJiLTdKQm9NbmRGQzQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cosco-2026-12-03-035",
+    "date": "2026-12-03",
+    "companies": [
+      "cosco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Accelleron Reports 5% Fuel Savings From COSCO Vessel Engine Upgrade - Ship & Bunker",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNanFSRU80eERrMkprc1ZaVXFNbi1uRlB1RTlpei1nTlNOellmTjB4LUVObTBtdy1LODh5dEpJYzN4RFFMMlpqWTJORDRyREtORzE1eTVzNWdaVlBDeldnTmtjOG5aN3BqNXNnUHFfcz",
+    "sources": [
+      {
+        "name": "cosco",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNanFSRU80eERrMkprc1ZaVXFNbi1uRlB1RTlpei1nTlNOellmTjB4LUVObTBtdy1LODh5dEpJYzN4RFFMMlpqWTJORDRyREtORzE1eTVzNWdaVlBDeldnTmtjOG5aN3BqNXNnUHFfczNWQVVWMHB0c2JGWUFiSVE0bHZQUmpvRmZHV1Atbk9kY3BiVkhLVVdPbzRzNjY3Q0FSSTV5TnE3MmdYZFRrM0N3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cosco-2026-12-03-036",
+    "date": "2026-12-03",
+    "companies": [
+      "cosco"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "COSCO lines up $49m Chancay upgrade - Splash247",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xSzQtX2VLN3NZM1BCS3g3WmsxUHpCWFhzcUdCWnN6QXJtZjUxTTdwcmktRlN3ajZrdXpQS19HU2E4a253SUdZWjVLQVA1cGlCbnJOTXd2UFZQUUp0NlBCcTNyZ3BjZWxa?oc=5\" tar",
+    "sources": [
+      {
+        "name": "cosco",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xSzQtX2VLN3NZM1BCS3g3WmsxUHpCWFhzcUdCWnN6QXJtZjUxTTdwcmktRlN3ajZrdXpQS19HU2E4a253SUdZWjVLQVA1cGlCbnJOTXd2UFZQUUp0NlBCcTNyZ3BjZWxa?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cosco-2026-12-03-037",
+    "date": "2026-12-03",
+    "companies": [
+      "cosco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "COSCO vehicle carrier demonstrates EPLO fuel savings for Chinese shipowners — SMI DIGITAL - https://www.shipmanagementinternational.com/",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNXzBMNUN4Qkw2TnQ2ZEU3YUVzeUlGc0d1M25qZldwZUZ0X0NJd18wSWc4a3RYUi1IVnFTNHBTRHNVU2w5ZUpVMWhQWHNoWkxlLXdTaU5PTzU4c2swazNJMFJvbWRSa3BjdFpsRUZNOG",
+    "sources": [
+      {
+        "name": "cosco",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNXzBMNUN4Qkw2TnQ2ZEU3YUVzeUlGc0d1M25qZldwZUZ0X0NJd18wSWc4a3RYUi1IVnFTNHBTRHNVU2w5ZUpVMWhQWHNoWkxlLXdTaU5PTzU4c2swazNJMFJvbWRSa3BjdFpsRUZNOGdxd2Mzdm1kbWxwc3RfREU5RWFNV3JGMFdPVlNWaXhXWkhOSXhzc3YtMUpqeTR3MlRYa0hFYjdrLThqbkdBeWE3VVRUMklZUE5QMjdxUV9pMWNGNV9ad08zd1JoRF9LTlBGMEE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "wisdom-2026-12-03-038",
+    "date": "2026-12-03",
+    "companies": [
+      "wisdom"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Wisdom Marine Earns NT$11.49 Per Share Before Tax in First 11 Months; Spending $42 Million with Tsuneishi Shipbuilding to Add Two Fuel-Efficient Vessels - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1tOTBjamdmVDZOOVJIWE10NmhDU1FfSy11LVVaMGU2bHNoeXZLcWcxaVA1SlU1eHpOaHhtWlMyeHNZZ0F4N2Q1T2VxOVdEZHZkQmp4SWhOOW81QmNUR2w3bC1kVFBFOVZtU0R0OHNqWW",
+    "sources": [
+      {
+        "name": "wisdom",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tOTBjamdmVDZOOVJIWE10NmhDU1FfSy11LVVaMGU2bHNoeXZLcWcxaVA1SlU1eHpOaHhtWlMyeHNZZ0F4N2Q1T2VxOVdEZHZkQmp4SWhOOW81QmNUR2w3bC1kVFBFOVZtU0R0OHNqWWEtN1AyVUE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-039",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Global Shipping Carbon Tax in Jeopardy as London Talks Stall",
+    "summary": "Plans for a global carbon tax on shipping are looking increasingly fragile, with little sign the industry’s regulator is gearing up to adopt new rules as it meets to discuss greenhouse gas emissions.",
+    "sources": [
+      {
+        "name": "gcaptain",
+        "url": "https://gcaptain.com/global-shipping-carbon-tax-in-jeopardy-as-london-talks-stall/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-040",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Coast Guard Turns to Commercial Shipbuilding Model for 11 New Domestic Icebreakers",
+    "summary": "The U.S. Coast Guard plans to launch a competition in 2027 to build 11 new medium domestic icebreakers, adopting a commercial shipbuilding acquisition model similar to that used by the...",
+    "sources": [
+      {
+        "name": "gcaptain",
+        "url": "https://gcaptain.com/coast-guard-turns-to-commercial-shipbuilding-model-for-11-new-domestic-icebreakers/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-041",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "dry_bulk_rate",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Panama Canal Cuts Draft Limit After Record-Low November Rainfall",
+    "summary": "The Panama Canal Authority (ACP) is reinstating vessel draft restrictions less than a month after restoring full draft capacity at its Neopanamax locks, following exceptionally low rainfall that has r",
+    "sources": [
+      {
+        "name": "gcaptain",
+        "url": "https://gcaptain.com/panama-canal-cuts-draft-limit-after-record-low-november-rainfall/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-042",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "UK-Seized Shadow Fleet Tanker Still Laden With Russian Oil Five Months After Boarding",
+    "summary": "More than five months after British forces seized the sanctioned oil tanker&#160;Smyrtos&#160;in the English Channel, the vessel remains anchored off England’s southern coast with more than 113,000 me",
+    "sources": [
+      {
+        "name": "gcaptain",
+        "url": "https://gcaptain.com/uk-seized-shadow-fleet-tanker-still-laden-with-russian-oil-five-months-after-boarding/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-043",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Growing Ship Traffic Signals Acceptance of Iran’s Hormuz Toll Scheme",
+    "summary": "Growing traffic on the Iranian-controlled northern route through the Strait of Hormuz signals wider acceptance of Tehran's toll scheme, according to Lloyd's List Intelligence.",
+    "sources": [
+      {
+        "name": "gcaptain",
+        "url": "https://gcaptain.com/people-are-willing-to-accept-the-iranian-traffic-system-lloyds-list-intelligence/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-044",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Russia’s Putin Fast-tracks Ship Registrations to Expand Fleet",
+    "summary": "President Vladimir Putin has signed a decree simplifying the registration of Russian-flagged ships, citing what the document described as the \"unfriendly actions of a number of countries.\"",
+    "sources": [
+      {
+        "name": "gcaptain",
+        "url": "https://gcaptain.com/russias-putin-fast-tracks-ship-registrations-to-expand-fleet/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "zim-2026-12-03-045",
+    "date": "2026-12-03",
+    "companies": [
+      "zim"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "FMC Launches Enforcement Action Against MSC and ZIM Over Undisclosed Shipping Agreement",
+    "summary": "The Federal Maritime Commission (FMC) has launched enforcement proceedings against MSC Mediterranean Shipping Company and ZIM Integrated Shipping Services over an undisclosed cooperation agreement and",
+    "sources": [
+      {
+        "name": "gcaptain",
+        "url": "https://gcaptain.com/fmc-launches-enforcement-action-against-msc-and-zim-over-undisclosed-shipping-agreement/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-046",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Spain Prepares Major Salvage Operation to Bring Capsized Diesel Tanker Into Port",
+    "summary": "Spanish maritime authorities are mobilizing more than 150 personnel and 15 vessels for a complex operation Friday to bring the capsized product tanker&#160;Med Emre&#160;into the port of Cartagena, wh",
+    "sources": [
+      {
+        "name": "gcaptain",
+        "url": "https://gcaptain.com/spain-prepares-major-salvage-operation-to-bring-capsized-diesel-tanker-into-port/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-047",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Gulf Oil Exports Edge Down in November as Ship Attacks Stay Near Record High",
+    "summary": "Gulf oil exports stood at above 80% of pre-war levels in November, down slightly from October, during a second consecutive month of intense attacks on commercial shipping around the Strait of Hormuz, ",
+    "sources": [
+      {
+        "name": "gcaptain",
+        "url": "https://gcaptain.com/gulf-oil-exports-edge-down-in-november-as-ship-attacks-stay-near-record-high/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-048",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "CMP Opens the Container Terminal of the Future in Copenhagen",
+    "summary": "\n                Today, Copenhagen Malmö Port (CMP) brings its new container terminal in Ydre Nordhavn into operation. The modern, future-proof terminal strengthens Co...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/cmp-opens-the-container-terminal-of-the-future-in-copenhagen",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "zim-2026-12-03-049",
+    "date": "2026-12-03",
+    "companies": [
+      "zim"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "MSC and Zim Could Face FMC Civil Penalties Over Non-Disclosed Agreements",
+    "summary": "\n                The U.S. Federal Maritime Commission is again exerting its oversight authority over carriers by filing a case against MSC Mediterranean Shipping Compa...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/msc-and-zim-could-face-fmc-civil-penalties-over-non-disclosed-agreements",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-050",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "MAIB: Crew Removed Container Locks Causing Loss Of Boxes While Maneuvering",
+    "summary": "\n                Marine investigators in the United Kingdom blamed the crew of the reefer ship Baltic Klipper for causing the loss of 16 containers in the Solent in De...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/maib-crew-removed-container-locks-causing-lose-of-boxes-while-maneuvering",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-051",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Iran Tells IMO US Blockade Raises Risk and Delays Pollution Response",
+    "summary": "\n                Iran continues to use all levers at its disposal, including the International Maritime Organization (IMO), as it seeks ways to pressure the United Sta...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/iran-tells-imo-us-blockade-raises-risk-and-delays-pollution-response",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-052",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nationwide Tugboat Strike Starts in France to Defend Cabotage Regulation",
+    "summary": "\n                The operators of tugboats in 16 of France’s major ports began an indefinite strike on Wednesday, December 2, as they demand that the government take a...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/nationwide-tugboat-strike-starts-in-france-to-defend-cabotage-regulation",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-053",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Will the Power of Siberia 2 Gas Pipeline Impact LNG Tankering?",
+    "summary": "\n                Russia and China are regularly portrayed as the best of friends. The respective presidents of the two countries have met 44 times since 2012, their re...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/will-the-power-of-siberia-2-gas-pipeline-impact-lng-tankering",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-054",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Cubans Scour Beaches After Containership Sinks",
+    "summary": "\n                The impoverished residents of Cuba are reportedly scouring the beaches on the northern shore west of Havana after a containership sank last week. Desp...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/cubans-scour-beaches-after-containership-sinks",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-055",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Bulgaria Rescues Two Crew from Grounded Wreck of Sanctioned Tanker",
+    "summary": "\n                The Bulgarian Air Force, coordinating with other sections of the government, extracted the two remaining crewmembers from the grounded tanker Kairos,...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/bulgaria-rescues-two-crew-from-grounded-wreck-of-sanctioned-tanker",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-056",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Russia Asserts Ukraine Launched Drone Attack on Libyan Port from Albania",
+    "summary": "\n                The Russian Foreign Ministry issued a statement on Wednesday, December 2, addressing the attack on the Libyan port of Benghazi while asserting that Uk...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/russia-asserts-ukraine-launched-drone-attack-on-libyan-port-from-albania",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-057",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "dry_bulk_rate",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Panama Canal Cuts Neopanamax Draft After Driest November on Record",
+    "summary": "\n                The Panama Canal Authority is reversing its earlier trend of relaxing some of the restrictions on shipping and warning of potentially more significant...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/panama-canal-cuts-neopanamax-draft-after-driest-november-on-record",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "maersk-2026-12-03-058",
+    "date": "2026-12-03",
+    "companies": [
+      "maersk"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "APM Terminals to Take 40% Stake in New Nansha Terminal in Guangzhou",
+    "summary": "\n                Guangzhou Port Group and A. P. Moller – Maersk Group have reached a joint venture agreement for the Nansha International General Terminal project in G...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/apm-terminals-to-take-40-stake-in-new-nansha-terminal-in-guangzhou",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-059",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Permanent On-Site Pipe Repairs Around the World",
+    "summary": "\n                Damaged or corroded overboard pipes can pose a serious risk to a ship's operations. When these pipes deteriorate, water ingress can occur, potentially...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/permanent-on-site-pipe-repairs-around-the-world",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-060",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "ATSG wins contract for air freight charter service to Latin America",
+    "summary": "<p>Sunrise Air Cargo has hired Air Transport Services Group to provide outsourced air cargo service to Latin America.</p>\n<p>The post <a href=\"https://www.freightwaves.com/news/atsg-wins-contract-for-",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/atsg-wins-contract-for-air-freight-charter-service-to-latin-america",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-061",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Trump signs permitting reform bill backed by rail and intermodal groups",
+    "summary": "<p>Trucking, rail, intermodal and labor groups praised Congress for passing the Bipartisan American Affordability and Jobs Act. </p>\n<p>The post <a href=\"https://www.freightwaves.com/news/trucking-rai",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/trucking-rail-and-intermodal-groups-back-permitting-reform-bill-awaiting-trump-signature",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-062",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Feds link alleged tractor-trailer drug network to record New England meth seizure",
+    "summary": "<p>Federal agents also recovered approximately 148 pounds of suspected cocaine from an Ohio warehouse linked to the alleged operation.</p>\n<p>The post <a href=\"https://www.freightwaves.com/news/feds-l",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/feds-link-alleged-tractor-trailer-drug-network-to-record-new-england-meth-seizure",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-063",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "ATA brings Truck Parking Club’s 8,000 locations to fleets",
+    "summary": "<p>Drivers at 94 of the top 100 trucking companies already book through Truck Parking Club. A partnership ATA announced Dec. 1 aims to reach every member fleet.</p>\n<p>The post <a href=\"https://www.fr",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/ata-truck-parking-club-corporate-partnership",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-064",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Super El Niño Triggers 6.66 Inches Rain in SoCal",
+    "summary": "<p>Southern California just recorded 6.66 inches of rain in nine hours, triggering level-four flood risks and threatening key freight corridors. WeatherOptics Head Meteorologist Joshua Feldman breaks ",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/super-el-nino-triggers-6-66-inches-rain-in-socal",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-065",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "container_freight",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Why Trucking Capacity Is Breaking Right Now",
+    "summary": "<p>Tender rejections are settling after the Thanksgiving bump, but capacity shifts mean spot rates and van volumes are flashing warning signs for shippers. Dive into the latest SONAR data, tender tren",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/why-trucking-capacity-is-breaking-right-now",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-066",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "container_freight",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Why Freight Spot Rates Will Drop 30% by 2027",
+    "summary": "<p>Spot rates are projected to drop 30% by 2027 as fleet growth drastically outpaces demand. Bjorn Vang Jensen joins FreightWaves to break down the new 2027 outlook, capacity risks, and why traditiona",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/why-freight-spot-rates-will-drop-30-by-2027",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-067",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Uber Freight forecasts 12.5% jump in truckload contract rates in 2027",
+    "summary": "<p>Uber Freight’s fourth-quarter market outlook forecasts higher truckload rates in 2027 as shippers could see shrinking capacity and rising operating costs.</p>\n<p>The post <a href=\"https://www.freig",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/uber-freight-forecasts-12-5-jump-in-truckload-contract-rates-in-2027",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-068",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Kleinschmidt backs Tabi Connect with Series A investment, eyes 2027 rollout of quote-time capacity tool",
+    "summary": "<p>Kleinschmidt has invested in Tabi Connect as the companies work to connect freight pricing decisions with predictive truck-capacity data. The combined offering is currently in beta testing with app",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/kleinschmidt-backs-tabi-connect-with-series-a-investment-eyes-2027-rollout-of-quote-time-capacity-tool",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-069",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "MSC to raise container shipping rates from Asia to Black Sea ports - УкрАгроКонсалт",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNYktfUUItR1podTdYREV1WFNuQTdjVUJjMjZVMGVPdE1HRFJvb2hhMEVVS0ppRkFGX2pVZC16WE9TVHJ4bXZCMENMOERmdGhzMXQ0ZGVFTGtYVm13Y2FKbUlNczJoVWxhVFNXY0Z4QS",
+    "sources": [
+      {
+        "name": "google_container_shipping",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYktfUUItR1podTdYREV1WFNuQTdjVUJjMjZVMGVPdE1HRFJvb2hhMEVVS0ppRkFGX2pVZC16WE9TVHJ4bXZCMENMOERmdGhzMXQ0ZGVFTGtYVm13Y2FKbUlNczJoVWxhVFNXY0Z4QS1lNEt5WFg1TmtSd3BQdXBqVGdfSjNFTUlnV1U2M3N3eHozS0U1SVMwcWx6NlkxQ29mNEVROA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-070",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Reuters: Senator Warren calls Trump ownership of Nvidia stock ‘huge corruption scandal’",
+    "summary": "<p>REUTERS reports:<br />\nDemocratic Senator Elizabeth Warren said ​Thursday that President ‌Donald Trump&#8217;s and other administration officials&#8217; ownership ​of shares in ​Nvidia was a &#8220",
+    "sources": [
+      {
+        "name": "loadstar",
+        "url": "https://theloadstar.com/reuters-senator-warren-calls-trump-ownership-of-nvidia-stock-huge-corruption-scandal/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-071",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Liverpool wins ad hoc port calls as carriers seek to avoid congestion-hit gateways",
+    "summary": "<p>With congestion at the UK’s main container ports of Felixstowe, London Gateway and Southampton continuing to hit both quay and landside operations, the west coast port of Liverpool has seen a surge",
+    "sources": [
+      {
+        "name": "loadstar",
+        "url": "https://theloadstar.com/liverpool-wins-ad-hoc-port-calls-as-carriers-seek-alternatives-to-congestion-hit-gateways/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-072",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "‘Oh no, we’ve got to leave you (AI) f*cking geniuses alone…’",
+    "summary": "<p>CNBC reports that cryptocurrency prices fell today &#8220;as intelligence agencies and tech giants urged an upgrade of security infrastructure, unsettling investors in digital assets that are built",
+    "sources": [
+      {
+        "name": "loadstar",
+        "url": "https://theloadstar.com/oh-no-weve-got-to-leave-you-fcking-geniuses-alone/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-073",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "CMA CGM chooses Wärtsilä hybrids for 10 new boxships",
+    "summary": "Ultra-large containerships will have Wärtsilä systems that optimise engine loading and minimise methane emissions.",
+    "sources": [
+      {
+        "name": "seatrade_maritime",
+        "url": "https://www.seatrade-maritime.com/maritime-technology/cma-cgm-chooses-w-rtsil-hybrids-for-10-new-boxships",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-074",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Diana lands Glencore charter for Newcastlemax",
+    "summary": "New York-listed owner upgrades gross charter rate for Newport News as it leaves scheduled dry dock.",
+    "sources": [
+      {
+        "name": "seatrade_maritime",
+        "url": "https://www.seatrade-maritime.com/dry-bulk/diana-lands-glencore-charter-for-newcastlemax",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-075",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Proof that change is possible",
+    "summary": "Progress on inclusion in maritime is slow, and too many women still walk into rooms where they are overlooked. But some companies are getting it right, and their example carries lessons for the whole ",
+    "sources": [
+      {
+        "name": "seatrade_maritime",
+        "url": "https://www.seatrade-maritime.com/crewing/proof-that-change-is-possible",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "wan_hai-2026-12-03-076",
+    "date": "2026-12-03",
+    "companies": [
+      "wan_hai"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Wan Hai Lines inaugurates new berths at the Port of Kaohsiung",
+    "summary": "The new terminal doubles handling capacity to the 2 million teu",
+    "sources": [
+      {
+        "name": "seatrade_maritime",
+        "url": "https://www.seatrade-maritime.com/ports-logistics/wan-hai-lines-inaugurates-new-berths-at-the-port-of-kaohsiung",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-077",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China Merchants Energy Shipping orders seven bulk carriers",
+    "summary": "The company continues full-scale fleet expansion with a series of Newcastlemax bulkers",
+    "sources": [
+      {
+        "name": "seatrade_maritime",
+        "url": "https://www.seatrade-maritime.com/dry-bulk/china-merchants-energy-shipping-orders-seven-bulk-carriers",
         "type": "rss"
       }
     ]
@@ -1904,6 +3703,26 @@
     ]
   },
   {
+    "id": "cosco-2026-12-02-081",
+    "date": "2026-12-02",
+    "companies": [
+      "cosco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Cosco Shipping Ports Chancay Proposes USD 49.05 Million Investment - Data Portuaria",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOYV9NVjZ6LW9RQ1NiRzRtYUw1S1gtSlItdnNUbFJVeDNWdURaQ20xYVNEa05ZaHVOVGtuZ0gybFN1dmR1Wm9CWTBWSFV1RmpLSkxYRWpWQXlIS3prYlo2MVpWNEZqRk1QeFE1VVJIaH",
+    "sources": [
+      {
+        "name": "cosco",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYV9NVjZ6LW9RQ1NiRzRtYUw1S1gtSlItdnNUbFJVeDNWdURaQ20xYVNEa05ZaHVOVGtuZ0gybFN1dmR1Wm9CWTBWSFV1RmpLSkxYRWpWQXlIS3prYlo2MVpWNEZqRk1QeFE1VVJIaHotb2xDT2VWeXAzbkFpRGQzYTBJdGVkYm9ndDJLOFJ3WmlXZGNpSGluLWNlN2hicXlDTzYwWU5kMHowUWlaU3lfTTFXcw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-01-001",
     "date": "2026-12-01",
     "companies": [],
@@ -3351,6 +5170,24 @@
     ]
   },
   {
+    "id": "unknown-2026-12-01-080",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Yang Ming Unveils New Shipbuilding Plan for Six 24,000 TEU Boxships - imarinenews.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IY1B6b0NEa1N0dEp4WXRoWG1FcDFzSUl6ZEUzakt0RDZnaW5NbUN1VVZhZlFYbklUbFlIbUs2Rjh6c2xKbVZfZS1NR0RTN00?oc=5\" target=\"_blank\">Yang Ming Unveils Ne",
+    "sources": [
+      {
+        "name": "yang_ming",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IY1B6b0NEa1N0dEp4WXRoWG1FcDFzSUl6ZEUzakt0RDZnaW5NbUN1VVZhZlFYbklUbFlIbUs2Rjh6c2xKbVZfZS1NR0RTN00?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "samsung_heavy-2026-11-30-001",
     "date": "2026-11-30",
     "companies": [
@@ -4638,6 +6475,24 @@
       {
         "name": "cssc",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91UW42a25aYVM1Wi1XZ0dTN2pnazJkNE5wU0otX2p6anpwMWVqbV82NHB0ZTFLQUw0cnZBUVZYamp6QlZYM2ZxQm5lVktTQ28?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-071",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "STAR BULK Announces Inclusion in the FTSE/ATHEX Large Cap Index and the General Index of Euronext Athens - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFFhMjRoeFV5OFhKNmtfYVNZWGNibUZ1ZFhldjVsZVNzdFU4SG8wS0FIbjFNSEVZSkpfSW1scTZSRzN5VTdZRmJja18zNkNENW1HMFN4MUljeDFGNjM1YmJpWjI2NVNRZS1ETktMSk",
+    "sources": [
+      {
+        "name": "star_bulk",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFFhMjRoeFV5OFhKNmtfYVNZWGNibUZ1ZFhldjVsZVNzdFU4SG8wS0FIbjFNSEVZSkpfSW1scTZSRzN5VTdZRmJja18zNkNENW1HMFN4MUljeDFGNjM1YmJpWjI2NVNRZS1ETktMSkNhY3NKOEo5bDF3RFdvMWh4TjVXV0E1T2VEMmQtMkFSTE9IajZyNWY4cFpjSkdsZ295Q3dWcF81dlNkUQ?oc=5",
         "type": "rss"
       }
     ]
