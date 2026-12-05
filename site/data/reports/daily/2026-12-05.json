@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T16:55:53.097446Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-05-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Emirates Shipping Line and Wan Hai to launch India–Red Sea service - Container News",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTllGU2VQNFJUanUxQU5KUjRwNHJNWnRhR0Vhb2dFT3BxR09wZFFRODg4YmhyVFl3QVpJa3JmMlVCWXJTX1ZiclZsOVI2Y3FvWEFpZVpTRHpmR1ZXR2U5RWM2VVkyMUlTQm1TYkJ3ZFZEUHNadVlYNm0xdWc0N2NOQ09lVi0wWTJ2VnNBRFU4a0h0MVk0Q2dtYVN3?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-05-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Samsara adds autonomous trucks to its safety and ELD tools",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.freightwaves.com/news/samsara-autonomous-trucks-eld"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-05-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Nebraska troopers find $119K in stolen copper inside semi with fake plates",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.freightwaves.com/news/nebraska-troopers-find-119k-in-stolen-copper-inside-semi-with-fake-plates"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-05-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Broker transparency rule out of OMB review, heads toward release",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.freightwaves.com/news/broker-transparency-rule-out-of-omb-review-heads-toward-release"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 4
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 350,
+    "dup_title": 203,
+    "too_old": 77,
+    "gate1_blocked": 23,
+    "gate2_blocked": 7,
+    "passed": 40,
+    "pass_rate": "27.2%",
+    "gate2_block_rate": "4.8%",
+    "gate2_samples": [
+      "Samsung Heavy eyes world’s first large floating data center in US in diversification push - KED Glob",
+      "Samsung Heavy Industries to Return Wages to Retired Workers - 조선일보",
+      "Samsung Heavy Industries to repay former workers - 동아일보",
+      "Samsung Heavy Industries to Cancel 970.3 Billion Won in Treasury Shares - THE ELEC, Korea Electronic",
+      "Samsung Heavy Industries to return wages workers gave up a decade ago - 헤럴드경제"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為航運產業通用相關動態：「Emirates Shipping Line and Wan Hai to launch India–Red Se...」。主要關注主題為航運產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Emirates Shipping Line and Wan Hai to launch India–Red Sea service - Containe...（航運產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Samsara adds autonomous trucks to its safety and ELD tools（航運產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

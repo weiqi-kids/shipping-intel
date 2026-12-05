@@ -1,0 +1,16 @@
+{
+  "total_raw": 350,
+  "dup_title": 203,
+  "no_date": 0,
+  "too_old": 77,
+  "gate1_fail": 23,
+  "gate2_fail": 7,
+  "passed": 40,
+  "gate2_samples": [
+    "Samsung Heavy eyes world’s first large floating data center in US in diversification push - KED Glob",
+    "Samsung Heavy Industries to Return Wages to Retired Workers - 조선일보",
+    "Samsung Heavy Industries to repay former workers - 동아일보",
+    "Samsung Heavy Industries to Cancel 970.3 Billion Won in Treasury Shares - THE ELEC, Korea Electronic",
+    "Samsung Heavy Industries to return wages workers gave up a decade ago - 헤럴드경제"
+  ]
+}
