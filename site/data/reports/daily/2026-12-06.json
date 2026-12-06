@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T16:55:36.119512Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hanwha_ocean-2026-12-06-001",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "HD KSOE, Hanwha Ocean and Samsung Heavy Industries Run at Full Capacity in First Three Quarters of 2026 - iMarine",
+      "companies": [
+        "hanwha_ocean",
+        "samsung_heavy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42bHcwem1peVhXdElETDdsTlUxT2xEY0dCc09iSzZZQy1fWm8tYzkxajl6ZU9rVHMza2xONWxmc0tNblhGb29WZnBLN2hjVkk?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hd_korea-2026-12-06-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "HD Korea Shipbuilding & Offshore Engineering secures 989.2 billion won contract for 3 LNG carriers... 99% of annual goal achieved - 재경일보",
+      "companies": [
+        "hd_korea"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjQjZwT1JSTVk3dlVITGhuRURaU0YySG5BU0JCVTZzMEpsemh6SGlkVUx3QjVyd2lJeS0wejNTZ0dWVVhsT3VlTEVqY3RoZzV0TmFoLVh5NURRNU5ESHNRelZR?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-06-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "China launches the world’s first rotor sails powered sea vessel for aircraft component transport - The Tanzania Times",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONC1HSjVsaEl0clVLejJJaTNtM1VINUMySk15emFibzJXdlQ4V2VvZVdWMkRrS1piOVJqbDNCTmFFQnpRZi1raklhbmJSa2NsdlBpOXk5UkRtOFJwaC1kQTdZMFM4SDNZdEFqd1FQaEFlc0k3Zlg2aGF2b2JCQnVOTVVSMi1za20zc2tyYmNuaHFKd0ZLS1pJRHpVeFloWlpOTERERVppYlNSLXNBTzVEbDhmOXR6YVNLdG0zTUZDQQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "cosco-2026-12-06-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "COSCO SHIPPING Development Co., Ltd. (CITAF) Seasonal returns chart - Yahoo Finance UK",
+      "companies": [
+        "cosco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BYzh1U0dxT2dYTUxvRThGR1Q1bFV4V09PSENGN2F0VkFmaDhZRE5OQzhXS0FSNkxuUEpOMzdINDhPUlBEWXJ5bXY2TmRFaUZKaUIwaHF0LUdPTjhNWHpWSURDSQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-06-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.freightwaves.com/news/borderlands-mexico-breaking-the-borders-digital-wall-could-transform-trucking-gateways"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 6,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 6,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "hanwha_ocean",
+        "count": 1
+      },
+      {
+        "id": "samsung_heavy",
+        "count": 1
+      },
+      {
+        "id": "hd_korea",
+        "count": 1
+      },
+      {
+        "id": "cosco",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 5
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 347,
+    "dup_title": 220,
+    "too_old": 80,
+    "gate1_blocked": 25,
+    "gate2_blocked": 8,
+    "passed": 14,
+    "pass_rate": "11.0%",
+    "gate2_block_rate": "6.3%",
+    "gate2_samples": [
+      "Samsung Heavy Industries to Return Wages to Retired Workers - 조선일보",
+      "Samsung Heavy Industries to repay former workers - 동아일보",
+      "Samsung Heavy Industries to Cancel 970.3 Billion Won in Treasury Shares - THE ELEC, Korea Electronic",
+      "Samsung Heavy Industries to return wages workers gave up a decade ago - 헤럴드경제",
+      "Samsung Heavy Industries to Return Forfeited Wages to Retirees - 조선일보"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 6 則事件，焦點為韓華海洋、三星重工、韓國造船海洋相關動態：「HD KSOE, Hanwha Ocean and Samsung Heavy Industries Run at...」。主要關注主題為航運產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "HD KSOE, Hanwha Ocean and Samsung Heavy Industries Run at Full Capacity in Fi...",
+        "level": "yellow"
+      },
+      {
+        "text": "HD Korea Shipbuilding & Offshore Engineering secures 989.2 billion won contra...（航運產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
