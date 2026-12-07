@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T21:34:27.883122Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-07-050",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Global container volumes hit another new high in October",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.75
+      },
+      "source_url": "https://theloadstar.com/global-container-volumes-hit-another-new-high-in-october/"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-07-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "India courts Korean shipbuilders with incentives for new shipyards - Chosunbiz",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZFBpaTVWZFotX1ZGOXc4Qlp4TmJGVlZiS2xqOWF3UWI2UktyNXM4LTB2NzdRSFJBYVZLVWxCNVVNVVF4R1FwTkhvNWR0YXBrZE9wbnAzTjQ0RnVuT1F1RUFyVGNjTUQ3UkctQkpWNDhZR0lzNlhCVUk1RVJGeXZMTjBR0gGWAUFVX3lxTE5mUWJFZndnbl93d2FQVFljVHRPaXU3U0RXOUUyenpZN1pnYU1BOW5USU8wdjM1MW80YkgyVkp0SUtJb0IyS1FZa0NVZTZIOU5zTHdfZjloZVdGR2ZFZzljVktXOGZxcEJnamxWRkVZcWh6Z3NqSW5SSzdPNWQzZXU3d2pLelRob3lCVnpMaXd5eEY5VjNOdw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "hanwha_ocean-2026-12-07-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hanwha Ocean Unveils Chile Navy Solutions - Businesskorea",
+      "companies": [
+        "hanwha_ocean"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MTmFkZ0lsTVRYd2ljWUVmS3FPLVFOUmZlY3A3ZTJsYmVybE1iYmhmNTdDdkpUMjd5N09wMFpVeE1LdFpsLWM4WFFjMWE4cGxqcDRZNWlza1p2bm5Nd01XQVg4eXdGSk1UOVVVNnNsV3Z1ZVRR?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "hanwha_ocean-2026-12-07-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hanwha Ocean Goes All-In on Chile's Next Warship Race, Even Pulling Out Government Financing Support - BigGo Finance",
+      "companies": [
+        "hanwha_ocean"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zaXQ3OW1YOEJHRFZHWER1Y0hKaXNBZzl2c3ItaDBBdEEwaUZ2QWo3c1BScUJrbzBpZ1hta3N4alE3RFZKRzZDT2x0TVZYZUwydjdwSEFnODF0SnNQZ1YxU0dDVE1ndlEzb0x1Rk9xYk1rdm40Z2c?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "hanwha_ocean-2026-12-07-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hanwha Ocean Expands Its Naval Defense Footprint in South America with a ‘One Team’ of Industry, Government and Military …Courts Chile’s Top Officials at Latin America’s Largest Defense Expo - 더글로벌기빙뉴스",
+      "companies": [
+        "hanwha_ocean"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EdjV1M245bXBDODdmUnA5NGg3V3RSLUgxWVBFLVV4NXF4c1BBQll5enFrSUZoZkxYZ2FYQU0tSl9icnFZdVgxZV9pOVRnMTNLQ3JncQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 61,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.04,
+      "sentiment_7d_avg": null
+    },
+    "container_freight": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "shipbuilding_orders": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 62,
+    "sentiment_distribution": {
+      "positive": 7,
+      "neutral": 52,
+      "negative": 3
+    },
+    "top_companies": [
+      {
+        "id": "hanwha_ocean",
+        "count": 10
+      },
+      {
+        "id": "cosco",
+        "count": 3
+      },
+      {
+        "id": "zim",
+        "count": 2
+      },
+      {
+        "id": "cssc",
+        "count": 1
+      },
+      {
+        "id": "maersk",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 61
+      },
+      {
+        "id": "container_freight",
+        "count": 3
+      },
+      {
+        "id": "shipbuilding_orders",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 349,
+    "dup_title": 151,
+    "too_old": 84,
+    "gate1_blocked": 27,
+    "gate2_blocked": 11,
+    "passed": 76,
+    "pass_rate": "38.4%",
+    "gate2_block_rate": "5.6%",
+    "gate2_samples": [
+      "Samsung Heavy Industries to Return Forfeited Wages to Retirees - 조선일보",
+      "Samsung Heavy Industries to repay former workers - 동아일보",
+      "Samsung Heavy Industries to return wages workers gave up a decade ago - 헤럴드경제",
+      "Samsung Heavy Industries to Cancel 970.3 Billion Won in Treasury Shares - thelec.net",
+      "Samsung Heavy Industries to Return Wages to Retired Workers - 조선일보"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 62 則事件，焦點為韓華海洋、中遠海控、ZIM Integrated Shipping相關動態：「Global container volumes hit another new high in October」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Global container volumes hit another new high in October（航運產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "India courts Korean shipbuilders with incentives for new shipyards - Chosunbiz（航運產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
