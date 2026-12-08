@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T20:10:59.351661Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-08-001",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Routine Unlashing of Containers at Sea Led to Baltic Klipper Cargo Loss, MAIB Finds",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://gcaptain.com/routine-unlashing-of-containers-at-sea-led-to-baltic-klipper-cargo-loss-maib-finds/"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-08-031",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "DOF seals four-year Petrobras deals for pipelay trio",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://splash247.com/dof-seals-four-year-petrobras-deals-for-pipelay-trio/"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-08-042",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Industry hits back at US CBP dash to tighten rules for importers",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://theloadstar.com/industry-hits-back-at-us-cbp-dash-to-tighten-rules-for-importers/"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-08-045",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "What Uber Freight’s cargo-theft win does not settle",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://theloadstar.com/what-uber-freights-cargo-theft-win-does-not-settle/"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-08-052",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "FMC dishes out $24.6m in penalties as shipper disputes surge",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.seatrade-maritime.com/containers/fmc-dishes-out-24-6m-in-penalties-as-shipper-disputes-surge"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 52,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.04,
+      "sentiment_7d_avg": null
+    },
+    "container_freight": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "shipbuilding_orders": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "port_congestion": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 52,
+    "sentiment_distribution": {
+      "positive": 6,
+      "neutral": 43,
+      "negative": 3
+    },
+    "top_companies": [
+      {
+        "id": "cssc",
+        "count": 1
+      },
+      {
+        "id": "maersk",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 52
+      },
+      {
+        "id": "container_freight",
+        "count": 4
+      },
+      {
+        "id": "shipbuilding_orders",
+        "count": 1
+      },
+      {
+        "id": "port_congestion",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 91,
+    "dup_title": 14,
+    "too_old": 0,
+    "gate1_blocked": 12,
+    "gate2_blocked": 2,
+    "passed": 63,
+    "pass_rate": "81.8%",
+    "gate2_block_rate": "2.6%",
+    "gate2_samples": [
+      "Diesel prices continue to fall, Chevron’s Wirth doubts ‘new normal’",
+      "Fixing the Yard Management Bottleneck"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 52 則事件，焦點為中國船舶、馬士基相關動態：「Routine Unlashing of Containers at Sea Led to Baltic Klip...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Routine Unlashing of Containers at Sea Led to Baltic Klipper Cargo Loss, MAIB...（航運產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "DOF seals four-year Petrobras deals for pipelay trio（航運產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
