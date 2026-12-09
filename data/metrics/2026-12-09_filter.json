@@ -1,0 +1,16 @@
+{
+  "total_raw": 350,
+  "dup_title": 127,
+  "no_date": 0,
+  "too_old": 78,
+  "gate1_fail": 18,
+  "gate2_fail": 11,
+  "passed": 116,
+  "gate2_samples": [
+    "Samsung Heavy Industries to repay former workers - 동아일보",
+    "Samsung Heavy Industries to return wages workers gave up a decade ago - 헤럴드경제",
+    "Samsung Heavy Industries to Return Forfeited Wages to Retirees - 조선일보",
+    "Samsung Heavy Industries to Return Wages to Retired Workers - 조선일보",
+    "Evergreen Marine Corp. (Taiwan) Ltd. (2603) Stock News Today - TipRanks"
+  ]
+}

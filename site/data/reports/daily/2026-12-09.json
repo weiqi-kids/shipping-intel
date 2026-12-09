@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T23:15:23.513798Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hanwha_ocean-2026-12-09-004",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Hanwha Ocean wins record $2.4 bn order for 10 LNG carriers - KED Global",
+      "companies": [
+        "hanwha_ocean"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3WmEwc3Z1dUlPRVhJelJGemtNSHRPMXhJX1hCd2JsUUVFd1hrS0JiXy1nQnJhbVZpdmd1NlBRRF93NXc4Rkt6V3gyRjBlay1tMEFRS24zLW1hVlZERzVUWXhZYmF3VG9mYnpNbEtiZE1fOUhzZDcxV1dDblc?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hanwha_ocean-2026-12-09-006",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "South Korea’s Hanwha Ocean scores record LNG carrier order - LNG Prime",
+      "companies": [
+        "hanwha_ocean"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTkF4eUpyZWN0MzJFZnRlOUs0cXBEeHB1OHBDT1pKQ1FHZEVLdUlpZXZsdlFvOXRzY1gyR1JnLU94QXU0TGxkNDNSYVpwUjJqd0w0ZVdxQXlTc01taU05OVBfdjRoU1A0SXp2dmFxZk0xYUliWEQ4d2V5NHNfbVhVUXZhRkRRTDVEM2pMM3dHclVQY245M2NqSnl3?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "hanwha_ocean-2026-12-09-009",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Hanwha Ocean LNG Carriers: Record $2.45B Order for 10 Ships - Construction Review",
+      "companies": [
+        "hanwha_ocean"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTmZBNkJzRzJlRW1YOEJEVkVDVWtMcGhMSVRGazg1dGpSanNWZ0RmWHpBYVIyNFdNcVNZVFBVWmd1aFBEeVRRdHFUeS1GS3h1ZlRkU1VIX0Vnb2NSenlTakdOUklFaXBlUTg5S3h0X0xVcXpsdVlwTVUwWU8zVzBDNXlEekxFOFJ0bko1aF8zMXMycFd2RlNLRldwSQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "hanwha_ocean-2026-12-09-010",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Hanwha Ocean bags record $2.45bn LNG carrier deal - Splash247",
+      "companies": [
+        "hanwha_ocean"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCZ2JielRXOTdwRXRXMmlXd2NFR2hrc3ZLdmsyd1Y0aU00aFI0dnFWRzhBMlhsaVA5b1JaekFQUFM4cHZrQ01xRW1DWnNjcXRGVUVscmZxZXRFV2lTNDNMTVJYN1RiVHlaZElpeVFjNGdzaWl2UlVZNHFsZw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "hanwha_ocean-2026-12-09-011",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Hanwha Ocean Wins Record 3.2222 Trillion Won LNG Carrier Order - 조선일보",
+      "companies": [
+        "hanwha_ocean"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUU41eGpFeUdlcWtpWGY0MTVQcjlRMko5LWplYXgtbXJydlFicHJERVVTcjdiSjBJSWp2X0l4c3pvVU85dFdJdUJFNFMyendXXzVESm5JODN6UGRQazhSUXZCWUtVUWE2cVlNZ1czWnE1WGpOWXlVejQyR1pFc25LY0h5ZTBiM0Fk?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 89,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.12,
+      "sentiment_7d_avg": null
+    },
+    "container_freight": {
+      "today": 6,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.08,
+      "sentiment_7d_avg": null
+    },
+    "port_congestion": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "shipbuilding_orders": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    },
+    "dry_bulk_rate": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 91,
+    "sentiment_distribution": {
+      "positive": 15,
+      "neutral": 71,
+      "negative": 5
+    },
+    "top_companies": [
+      {
+        "id": "hanwha_ocean",
+        "count": 16
+      },
+      {
+        "id": "cosco",
+        "count": 7
+      },
+      {
+        "id": "wan_hai",
+        "count": 2
+      },
+      {
+        "id": "hd_korea",
+        "count": 1
+      },
+      {
+        "id": "evergreen",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 89
+      },
+      {
+        "id": "container_freight",
+        "count": 6
+      },
+      {
+        "id": "shipbuilding_orders",
+        "count": 4
+      },
+      {
+        "id": "port_congestion",
+        "count": 2
+      },
+      {
+        "id": "dry_bulk_rate",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 350,
+    "dup_title": 127,
+    "too_old": 78,
+    "gate1_blocked": 18,
+    "gate2_blocked": 11,
+    "passed": 116,
+    "pass_rate": "52.0%",
+    "gate2_block_rate": "4.9%",
+    "gate2_samples": [
+      "Samsung Heavy Industries to repay former workers - 동아일보",
+      "Samsung Heavy Industries to return wages workers gave up a decade ago - 헤럴드경제",
+      "Samsung Heavy Industries to Return Forfeited Wages to Retirees - 조선일보",
+      "Samsung Heavy Industries to Return Wages to Retired Workers - 조선일보",
+      "Evergreen Marine Corp. (Taiwan) Ltd. (2603) Stock News Today - TipRanks"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 91 則事件，焦點為韓華海洋、中遠海控、萬海航運相關動態：「Hanwha Ocean wins record $2.4 bn order for 10 LNG carrier...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Hanwha Ocean wins record $2.4 bn order for 10 LNG carriers - KED Global（航運產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "South Korea’s Hanwha Ocean scores record LNG carrier order - LNG Prime（航運產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
