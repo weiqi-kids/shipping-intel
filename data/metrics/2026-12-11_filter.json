@@ -1,0 +1,16 @@
+{
+  "total_raw": 330,
+  "dup_title": 143,
+  "no_date": 0,
+  "too_old": 75,
+  "gate1_fail": 9,
+  "gate2_fail": 7,
+  "passed": 96,
+  "gate2_samples": [
+    "Lockheed Martin, Hanwha Ocean and ONEX sign pact to help Greece build its future submarine force - D",
+    "Hanwha Ocean union votes on leaving metalworkers' union amid member discontent - Chosunbiz",
+    "Wan Hai Lines Ltd. (2615.TW) Analyst insights, Price targets and Recommendations - Yahoo Finance UK",
+    "Modec and Cosco agree to collaborate on future FPSOs - Upstream Online",
+    "Nuclear verdict for TQL; says it was hit by double-brokering"
+  ]
+}

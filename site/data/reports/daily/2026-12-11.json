@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T01:18:35.998778Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "cosco-2026-12-11-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "COSCO subsidiary OOCL firms up major order for 12 large box ships - Riviera Maritime Media",
+      "companies": [
+        "cosco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRnFfZTdyY2oxdTAtX2ZwOXJEY1d5T0ZSd2NSWGlMSk1qcm5vRzA3cjBXcUM1Y2V0eGV6ZHdmaGFyZWdNOTFNQ2h5TjBhM0NRYk5tcTh0NTJmRUZUSHBzb0FvNFd4RmlfSlFUR0NyazZja19SWGo1MUFRQ2lwNlI1Y0tIQ1hQeU8wQXQyeFl2M01vQU40eUMySl9jNjdHc1BsMTRidG9IcWFHcXlnTFhOd3ZGVm0?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "cosco",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 330,
+    "dup_title": 143,
+    "too_old": 75,
+    "gate1_blocked": 9,
+    "gate2_blocked": 7,
+    "passed": 96,
+    "pass_rate": "51.3%",
+    "gate2_block_rate": "3.7%",
+    "gate2_samples": [
+      "Lockheed Martin, Hanwha Ocean and ONEX sign pact to help Greece build its future submarine force - D",
+      "Hanwha Ocean union votes on leaving metalworkers' union amid member discontent - Chosunbiz",
+      "Wan Hai Lines Ltd. (2615.TW) Analyst insights, Price targets and Recommendations - Yahoo Finance UK",
+      "Modec and Cosco agree to collaborate on future FPSOs - Upstream Online",
+      "Nuclear verdict for TQL; says it was hit by double-brokering"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為中遠海控相關動態：「COSCO subsidiary OOCL firms up major order for 12 large b...」。主要關注主題為航運產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "COSCO subsidiary OOCL firms up major order for 12 large box ships - Riviera M...（航運產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "中遠海控為今日主要關注企業。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
