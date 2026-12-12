@@ -1,0 +1,16 @@
+{
+  "total_raw": 350,
+  "dup_title": 168,
+  "no_date": 0,
+  "too_old": 86,
+  "gate1_fail": 12,
+  "gate2_fail": 15,
+  "passed": 69,
+  "gate2_samples": [
+    "Samsung Heavy Industries to refund wages surrendered by former employees during downturn - HR Katha",
+    "Samsung Heavy Industries to Refund Wages Voluntarily Returned by Former Employees During Industry Do",
+    "Samsung Heavy Industries, HD Hyundai Heavy Industries Vie in Three-Way Race for approximately $3.8 B",
+    "Amogy Earns Korea Gas Safety Corporation Certification for Ammonia Cracking Module - Fuel Cells Work",
+    "Hanwha Ocean joins Greece submarine bid - Korea JoongAng Daily"
+  ]
+}
