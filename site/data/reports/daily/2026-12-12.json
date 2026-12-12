@@ -1,29 +1,185 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T01:18:44.225650Z",
-  "top_events": [],
+  "generated_at": "2026-12-12T23:52:11.726444Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hanwha_ocean-2026-12-12-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "DHT Orders Additional VLCC from Hanwha Ocean - Ships Monthly",
+      "companies": [
+        "hanwha_ocean"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTlJNWmRWS0NkMnVRbDZTOUd2Znd3RXcxMEIxNGtsOGd5b2hxUzBiaGY2Z29oS21LWkZYcUFUX3dfczZlazFaa05mZzc3YUJjd0U1aEcxWjE4MmJVRFc0Q2FzeDdjSlR5a1REMkpMeERSdWV3bXZ0X25BWkJMQ3RZWWYwbU50TDJ6SXZQSQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "yang_ming-2026-12-12-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Yang Ming Marine Transport Corp. Investor Conference – December 11, 2026 - finance.biggo.com",
+      "companies": [
+        "yang_ming"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYUFiVVI0RjliT01WR2JxUGFNdzBSNng3Wnd3WnFzUEdFNmFDUDAzNjNMOTBibWhjZXFDN05nMkpoQTdDWHZPbnhoQnl2T3ZlZHN0VGp5LTNlX2xRUDBLLURSLVJiczc1Q1BJMkJjSlJfTWRMVEFJcThsV19hZ09hRA?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "cosco-2026-12-12-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "COSCO Shipping Heavy Industry (Shanghai) Welcomes \"Xin Wu Tai Shan\" Floating Dock - iMarine",
+      "companies": [
+        "cosco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JVGZsMmN2WVlsOWFvU3RlcDN2VlVnZG0tWFBGRWlaV3hpck55ZG9fTGcweld2NFRyRy1BUndmS2cxX2ZXT1VrQk1CdTdDVFU?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "star_bulk-2026-12-12-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Is Star Bulk Carriers (SBLK) A Bargain After Strong Q3 Earnings And A $1 Dividend? - Simply Wall St",
+      "companies": [
+        "star_bulk"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQemlzazV4MmYyUlJFR3dCN1kyVnFaZms5R2kwR25JdEFBOEtKS2pQNUl3a0R4N1dRT1hPLTRYNEVNeE0xdEY3YjgwVEltMG5YdU5GNTh5aHlBVFBBVHFjYjRQUjhPblg1b0xQVHlEekkwaldVVWJyQXREeDRkUkhtWFRIUzFUMVhqLUNlZmkwR3dEMzJHMlB3VmFNWmJreTc2a2NyVXBxM21lakVBRlY5VzdteThGTkZ1QlY0UUQ5OVRBV3ZrRUJmR28tZjJxY3ExRTEzMXZtb0VIc3PSAeABQVVfeXFMT2JqZ3hSQkZFem9tNEFwZmdzeE4wNmt3U0M2LWFmUlE1ZGpUTV90SHotdXpUdDVGUzUyODUyekZwM1BpUnU3c05HbmVneW1ldnhXeF9zVGVlX1dmN0p3dWN6T01LNGxBbmYxYTZ1WVNHMWVGZjRjb1k1SHN0WkFZM1A0UEx3akp2MlFna041SVlrRTd2V3pGbzI2VUphRHBhVnJmSjI0Qy12WXJvekNLYWQwTEs0TURKdFhwUWVSanVIRWlSWHJjZ1VnTXNfNTFsRFhyUTNCM3dnZHQzS0twUmM?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-12-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Damen Signs Contract with CPT Towage for ASD Tug 2312",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://maritime-executive.com/article/damen-signs-contract-with-cpt-towage-for-asd-tug-2312"
+    }
+  ],
   "anomalies": [],
-  "topic_trends": {},
+  "topic_trends": {
+    "industry_general": {
+      "today": 8,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "container_freight": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 0,
+    "total_events": 8,
     "sentiment_distribution": {
       "positive": 0,
-      "neutral": 0,
+      "neutral": 8,
       "negative": 0
     },
-    "top_companies": [],
-    "top_topics": []
+    "top_companies": [
+      {
+        "id": "hanwha_ocean",
+        "count": 1
+      },
+      {
+        "id": "yang_ming",
+        "count": 1
+      },
+      {
+        "id": "cosco",
+        "count": 1
+      },
+      {
+        "id": "star_bulk",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 8
+      },
+      {
+        "id": "container_freight",
+        "count": 1
+      }
+    ]
   },
   "filter_audit": {
-    "total_raw": 350,
-    "dup_title": 168,
-    "too_old": 86,
-    "gate1_blocked": 12,
-    "gate2_blocked": 15,
-    "passed": 69,
-    "pass_rate": "37.9%",
-    "gate2_block_rate": "8.2%",
+    "total_raw": 701,
+    "dup_title": 389,
+    "too_old": 175,
+    "gate1_blocked": 24,
+    "gate2_blocked": 26,
+    "passed": 87,
+    "pass_rate": "27.9%",
+    "gate2_block_rate": "8.3%",
     "gate2_samples": [
       "Samsung Heavy Industries to refund wages surrendered by former employees during downturn - HR Katha",
       "Samsung Heavy Industries to Refund Wages Voluntarily Returned by Former Employees During Industry Do",
@@ -34,14 +190,14 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "2026-12-12 無航運產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "summary": "今日共 8 則事件，焦點為韓華海洋、陽明海運、中遠海控相關動態：「DHT Orders Additional VLCC from Hanwha Ocean - Ships Monthly」。主要關注主題為航運產業通用、貨櫃運價，市場情緒中性。",
     "signals": [
       {
-        "text": "今日無重大異常訊號，產業動態平穩。",
+        "text": "DHT Orders Additional VLCC from Hanwha Ocean - Ships Monthly（航運產業通用）",
         "level": "green"
       },
       {
-        "text": "建議持續監控後續發展動態。",
+        "text": "Yang Ming Marine Transport Corp. Investor Conference – December 11, 2026 - fi...（航運產業通用）",
         "level": "green"
       }
     ]

@@ -1,11 +1,11 @@
 {
-  "total_raw": 350,
-  "dup_title": 168,
+  "total_raw": 701,
+  "dup_title": 389,
   "no_date": 0,
-  "too_old": 86,
-  "gate1_fail": 12,
-  "gate2_fail": 15,
-  "passed": 69,
+  "too_old": 175,
+  "gate1_fail": 24,
+  "gate2_fail": 26,
+  "passed": 87,
   "gate2_samples": [
     "Samsung Heavy Industries to refund wages surrendered by former employees during downturn - HR Katha",
     "Samsung Heavy Industries to Refund Wages Voluntarily Returned by Former Employees During Industry Do",
