@@ -1,0 +1,14 @@
+{
+  "total_raw": 352,
+  "dup_title": 156,
+  "no_date": 0,
+  "too_old": 77,
+  "gate1_fail": 15,
+  "gate2_fail": 3,
+  "passed": 101,
+  "gate2_samples": [
+    "Samsung Heavy Industries to refund wages surrendered by former employees during downturn - HR Katha",
+    "Samsung Heavy Industries, HD Hyundai Heavy Industries Vie in Three-Way Race for approximately $3.8 B",
+    "Lockheed Martin, Hanwha Ocean and ONEX sign pact to help Greece build its future submarine force - D"
+  ]
+}

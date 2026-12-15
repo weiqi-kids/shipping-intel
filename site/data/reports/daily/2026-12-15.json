@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T04:44:04.097729Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "samsung_heavy-2026-12-15-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Samsung Heavy Industries Discloses KRW598 Billion Contract for Samsung Fab - marketscreener.com",
+      "companies": [
+        "samsung_heavy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeVVESVNtdXl3cW1qTU9pSXVmcVFkaDdNSi1fWWU5ZnQyQzAtZkt6c3BSZ2luUTEtVW5pRHRFdDlYTGxlRFNLeURnbDJUc2xQZXE4THdjWUdxYTVqVThPZ1U1Ry1lWDNlVmxrVFNBYXAwRDdSNTllM21LdHRVOUNOQUtCakl2UzNLQ0JVVkxCcjRpdFpQVHg0aVVEdHRKcnh4a2lESXFOcExNWGwwUVpzSnZjSWJELXFtajM5anpiRy1qV2RoY1E?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "samsung_heavy-2026-12-15-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Samsung Heavy Industries Co Ltd Wins 598 Billion Won Order - TradingView",
+      "companies": [
+        "samsung_heavy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNem54WGpaa0NiXzVBekZlb2RvSE9DOExNTW5sSzUyNWJyb2dlZFhoLXRRcUx5dV9rXzJmT0k3aUhnUFlEX3pWbmRQZEZCS1JIc1J2T0lmZ1N5SXdrMzdGT2ZRZEF5ZFNqNk15VkZUeFNRRmVRemRQMnB6NU5BNS1zZW8yejFEZVFRMVZPbnNveHZKNkwxSnRhdW5YLTJNNUM3dkR0YW5oUlF2UWhzS21rMEhjNXd4T0lIWjlTUGkwYTlKelExbG1F?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-15-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Samsung Heavy secures US Navy ship repair agreement - The Korea Herald",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtNExvOUpRTklDVThfSGttZGMzZ09SU0UxRGo1cWFFZDNwV2J5LXBjLTlWdTdxQWRCT2Rjb0FraG0tXzZ6Z01HaDYzRm1oalVtWGFMWHlzUQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "samsung_heavy-2026-12-15-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Samsung Heavy Industries Wins U.S. Navy Ship Maintenance Qualification, Sparking Full-Scale MRO Race Among South Korea's Big Three Shipbuilders - BigGo Finance",
+      "companies": [
+        "samsung_heavy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTMmdHZERab2FkQXhkV0ltYVh4dFVXTmNMWHNQVHp5aVRtZTRNZFdjYjh5cGNlVXU3Ql95Q2hmUHVFRWZLeUNEdmZBX1ltOEpGc21VNHhrQmk0UGpIc1BOZHNpOU9fa2JZX2ZUZHVtMWpIV3hETWc?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "samsung_heavy-2026-12-15-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Samsung Heavy Industries secures US Navy ship repair agreement - Aju Press",
+      "companies": [
+        "samsung_heavy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93eHNvN3REQkp2OUNaa3pwRjBvbS11OWZWdl9ZZEk3QUMzRlN5OUlVSFN2ZXNDejVTd0hfd3VtNUk2a0g4bTZHRVgxNFpJcWVfcWVuVG5Td3VhZVU?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 10,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.05,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 17,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 16,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "samsung_heavy",
+        "count": 8
+      },
+      {
+        "id": "hanwha_ocean",
+        "count": 5
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 10
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 352,
+    "dup_title": 156,
+    "too_old": 77,
+    "gate1_blocked": 15,
+    "gate2_blocked": 3,
+    "passed": 101,
+    "pass_rate": "51.5%",
+    "gate2_block_rate": "1.5%",
+    "gate2_samples": [
+      "Samsung Heavy Industries to refund wages surrendered by former employees during downturn - HR Katha",
+      "Samsung Heavy Industries, HD Hyundai Heavy Industries Vie in Three-Way Race for approximately $3.8 B",
+      "Lockheed Martin, Hanwha Ocean and ONEX sign pact to help Greece build its future submarine force - D"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 17 則事件，焦點為三星重工、韓華海洋相關動態：「Samsung Heavy Industries Discloses KRW598 Billion Contrac...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Samsung Heavy Industries Discloses KRW598 Billion Contract for Samsung Fab - ...",
+        "level": "green"
+      },
+      {
+        "text": "Samsung Heavy Industries Co Ltd Wins 598 Billion Won Order - TradingView",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
