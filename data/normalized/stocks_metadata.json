@@ -43,20 +43,20 @@
   },
   "maersk": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6808,
+    "latest": "2026-12-16",
+    "count": 6809,
     "history_complete": true
   },
   "hapag": {
     "earliest": "2015-11-06",
-    "latest": "2026-12-15",
-    "count": 2824,
+    "latest": "2026-12-16",
+    "count": 2825,
     "history_complete": true
   },
   "zim": {
     "earliest": "2021-01-28",
-    "latest": "2026-12-15",
-    "count": 1478,
+    "latest": "2026-12-16",
+    "count": 1479,
     "history_complete": true
   },
   "cosco": {
@@ -79,14 +79,14 @@
   },
   "star_bulk": {
     "earliest": "2007-12-03",
-    "latest": "2026-12-15",
-    "count": 4789,
+    "latest": "2026-12-16",
+    "count": 4790,
     "history_complete": true
   },
   "etf_sea": {
     "earliest": "2022-01-20",
-    "latest": "2026-12-15",
-    "count": 1231,
+    "latest": "2026-12-16",
+    "count": 1232,
     "history_complete": true
   }
 }

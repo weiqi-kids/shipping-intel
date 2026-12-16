@@ -1,35 +1,44 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T03:35:11.053538Z",
+  "generated_at": "2026-12-16T18:46:25.542819Z",
   "top_events": [
     {
       "rank": 1,
-      "event_id": "hanwha_ocean-2026-12-16-001",
-      "importance_score": 0.5,
-      "importance_reasons": [],
-      "title": "Hanwha Ocean (042660 KS) returns to the mid‑size gas carrier market with its first order in 22 years - Newsquawk",
+      "event_id": "maersk-2026-12-16-025",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Maersk and Hapag-Lloyd Revamp Gemini Network as Disruptions Test Reliability",
       "companies": [
-        "hanwha_ocean"
+        "maersk",
+        "hapag"
       ],
       "related": {
         "customers": [],
         "suppliers": []
       },
-      "topics": [],
+      "topics": [
+        "port_congestion",
+        "industry_general"
+      ],
       "sentiment": {
         "label": "neutral",
         "score": 0.0
       },
-      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV1VVR1lTUTJUM2s0RFNDU1A3b29xcHFVSEJKT3d2VktFZ1Z3bDhsMXE0TjdIYmo3REViUDE5SDhJMC1XTXVSeDJTcW5hejlBandSRWItbHphWkJWS0w0dHdQZTNQZlJBWkZMdXpMQmtLUE0wanlwUVN3aURiLWNobjBCSTZVeUxwcDZpSml4Z25HYURzREtNbGdfS0l5dG9FUkFQY2ppVVY1NzZNQXduOHd2SlJZWjVBMXFGb0FaQkVGLUhPeTE0ejFvWUo3Zw?oc=5"
+      "source_url": "https://gcaptain.com/maersk-and-hapag-lloyd-revamp-gemini-network-as-disruptions-test-reliability/"
     },
     {
       "rank": 2,
-      "event_id": "hanwha_ocean-2026-12-16-002",
-      "importance_score": 0.5,
-      "importance_reasons": [],
-      "title": "Fleet Nuclear, Hanwha Ocean target 2032 for shipyard-built nuclear plant - Dealroom",
+      "event_id": "maersk-2026-12-16-037",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Maersk and Hapag-Lloyd overhaul Gemini ocean network as on-time reliability collapses",
       "companies": [
-        "hanwha_ocean"
+        "maersk",
+        "hapag"
       ],
       "related": {
         "customers": [],
@@ -42,17 +51,43 @@
         "label": "neutral",
         "score": 0.0
       },
-      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN3IySmhKSVNOQXVFS3BXYVN6dUhDRUZoalBRZ0EtSWlCRXBHSEw3N1hWWjQtSm9JWXZJUkxyOHZROXpVQml3NFY4YXhRSzRUakhKeXZRYnI5MVkwYi1YbW1yWmV3TDBFdGRPZ09qS2ppbDlQSl81RWdUeERLcWpBcDFweC1lLTdHVnhvcGJQWlFzdVVFSVBEalNxQThQa1FMQ1FTY1Z1akM?oc=5"
+      "source_url": "https://www.freightwaves.com/news/maersk-and-hapag-lloyd-overhaul-gemini-ocean-network-as-on-time-reliability-collapses"
     },
     {
       "rank": 3,
-      "event_id": "hanwha_ocean-2026-12-16-003",
-      "importance_score": 0.5,
-      "importance_reasons": [],
-      "title": "Hanwha Ocean Expands Shipyard Facilities with New Floating Dock and Crane Worth $448 Million - www.imarinenews.com",
-      "companies": [
-        "hanwha_ocean"
+      "event_id": "maersk-2026-12-16-049",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
       ],
+      "title": "Gemini 2027 strategy cuts port calls to hit reliability target",
+      "companies": [
+        "maersk",
+        "hapag"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "port_congestion",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://theloadstar.com/gemini-2027-strategy-cuts-port-calls-to-hit-reliability-target/"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-16-045",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Global box volumes tipped to top 200m teu this year for first time",
+      "companies": [],
       "related": {
         "customers": [],
         "suppliers": []
@@ -62,114 +97,166 @@
       ],
       "sentiment": {
         "label": "positive",
-        "score": 0.5
+        "score": 0.83
       },
-      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtXzJBY3ZBUHBfVFNGRzJoOHNPVVFuUlFjenhabUh1Wlh0U2s1T05Hcjh0VFpZUk1wVkJyUm8zdDZUT0pNMkliYjhjWVNsa0k?oc=5"
-    },
-    {
-      "rank": 4,
-      "event_id": "hanwha_ocean-2026-12-16-004",
-      "importance_score": 0.5,
-      "importance_reasons": [],
-      "title": "Hanwha Ocean wins 1st midsized gas carrier order in 22 years - The Korea Times",
-      "companies": [
-        "hanwha_ocean"
-      ],
-      "related": {
-        "customers": [],
-        "suppliers": []
-      },
-      "topics": [],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.0
-      },
-      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdlpnbDMyaGdQYVQyQ3FDRTFKNkF2Y2JxYnJwOHo4SjZCZk5IRXA3OVlqZlN0X204am1zZ0JqU2JGcG02cDlTMkxoeUhSWDN1ZzJrMDJWbUdzZG1BZXN1QXBqT1NtWDYzUXpYaG5ZSFhCZ3dEa19WXzlHOHU3UjFXNlBBeE9aUTRDUVdfT2RhemxiVkM2VW5sSkQwSUkzVDNzZ1FKVE1hTmEtMjE3bV9NOTZzNXgyTDNT0gG-AUFVX3lxTE5DUTN3anlFRmstMGhkRlFpU1VsaEtGTTVfbjV2YndONmY5Z1ZraG5oNDYtRWY0TUpNVWxwRHNRZkY4X0p0NXJaV0V4RHZIN2FWMTdPV0RacjlwU0JfaThqaW1EYWRGZEIyYlREYThWblRYYkxDRmE1ZWVrYkFtcTJIZElXWlQ1eHN6dU9RVmgtSVlZMDAwOEJSYzhOY0pDeUpMcG9Tb3ZDdUdVbXFLQ2F2eGQ1VFB2aVlZUTFwRVE?oc=5"
+      "source_url": "https://splash247.com/global-box-volumes-tipped-to-top-200m-teu-this-year-for-first-time/"
     },
     {
       "rank": 5,
-      "event_id": "hanwha_ocean-2026-12-16-005",
-      "importance_score": 0.5,
-      "importance_reasons": [],
-      "title": "South Korea's Hanwha Ocean Returns to Mid-Size Gas Carrier Market After 22 Years, Diversifying Beyond Large LNG Orders - BigGo Finance",
-      "companies": [
-        "hanwha_ocean"
+      "event_id": "unknown-2026-12-16-046",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
       ],
+      "title": "Port Congestion Drives Asia–Europe Freight Rates Higher Despite Record Capacity - www.czapp.com",
+      "companies": [],
       "related": {
         "customers": [],
         "suppliers": []
       },
       "topics": [
+        "container_freight",
+        "port_congestion",
         "industry_general"
       ],
       "sentiment": {
-        "label": "neutral",
-        "score": 0.0
+        "label": "positive",
+        "score": 1.0
       },
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MSGlaUlJmSHpFZVFqd1AtZG9HR1B2RmhKNEM3UWxkYWItSmdiNUVJcnk3THE5V1o2QXdiTTltYS1UamU3eS1VSVdTMkdQVmdQdzhWQThGQk40Y2hreERXYWZMYlFzcG1OanR0ak5TeU5NZjREcFE?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNWVpRFB1UzhqemJ4WHlxT3FvQ2Zpb28wcGR1OTBGbGFjaWxCWVJXN0RvT3RvbkhXUjlSZlB0VV8wVHlhWEFCWFZCUVNXZFFxZ3g4T3lhUlpNVjAyNkJkX2owaS1MemhxYUxwZzFVTjdsNVdLa3hYUWNzLW5UR2drZHVUMU82dG5PN2ZHWjh4dWhiNmJmQW1SUGR0a01lUUNJWXNaOUZKVkVDZzYtZ1JNVllaZHhKa29WUllV?oc=5"
     }
   ],
   "anomalies": [],
   "topic_trends": {
     "industry_general": {
-      "today": 5,
+      "today": 52,
       "7d_avg": 0,
       "30d_avg": 0,
       "yoy_same_week": null,
       "trend": "new",
       "consecutive_weeks_rising": 0,
-      "sentiment_today": 0.1,
+      "sentiment_today": 0.04,
+      "sentiment_7d_avg": null
+    },
+    "shipbuilding_orders": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "port_congestion": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.17,
+      "sentiment_7d_avg": null
+    },
+    "container_freight": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 1.0,
       "sentiment_7d_avg": null
     }
   },
-  "supply_chain_activity": [],
+  "supply_chain_activity": [
+    {
+      "from": "hapag",
+      "to": "maersk",
+      "relation": "co_mention",
+      "co_mention_count": 3,
+      "topics": [
+        "port_congestion",
+        "industry_general"
+      ]
+    }
+  ],
   "stats": {
-    "total_events": 8,
+    "total_events": 59,
     "sentiment_distribution": {
-      "positive": 1,
-      "neutral": 7,
-      "negative": 0
+      "positive": 6,
+      "neutral": 50,
+      "negative": 3
     },
     "top_companies": [
       {
         "id": "hanwha_ocean",
-        "count": 7
+        "count": 14
+      },
+      {
+        "id": "cosco",
+        "count": 3
+      },
+      {
+        "id": "maersk",
+        "count": 3
+      },
+      {
+        "id": "hapag",
+        "count": 3
+      },
+      {
+        "id": "samsung_heavy",
+        "count": 1
       }
     ],
     "top_topics": [
       {
         "id": "industry_general",
-        "count": 5
+        "count": 52
+      },
+      {
+        "id": "port_congestion",
+        "count": 3
+      },
+      {
+        "id": "shipbuilding_orders",
+        "count": 2
+      },
+      {
+        "id": "container_freight",
+        "count": 1
       }
     ]
   },
   "filter_audit": {
-    "total_raw": 332,
-    "dup_title": 145,
-    "too_old": 76,
-    "gate1_blocked": 12,
-    "gate2_blocked": 4,
-    "passed": 95,
-    "pass_rate": "50.8%",
-    "gate2_block_rate": "2.1%",
+    "total_raw": 684,
+    "dup_title": 338,
+    "too_old": 152,
+    "gate1_blocked": 29,
+    "gate2_blocked": 8,
+    "passed": 157,
+    "pass_rate": "45.4%",
+    "gate2_block_rate": "2.3%",
     "gate2_samples": [
       "Hanwha Ocean Returns to Mid-Size Gas Carrier Market After 22 Years - Businesskorea",
       "Six weeks of double-digit declines in benchmark diesel price",
       "OTR Solutions’ new majority owner is TJC, which also owns Echo Global",
-      "One year with Kuehne + Nagel – looking forward to (AI-driven) 2027"
+      "One year with Kuehne + Nagel – looking forward to (AI-driven) 2027",
+      "Hanwha Ocean Returns to Mid-Size Gas Carrier Market After 22 Years - Businesskorea"
     ],
     "alert": false
   },
   "llm_analysis": {
-    "summary": "今日共 8 則事件，焦點為韓華海洋相關動態：「Hanwha Ocean (042660 KS) returns to the mid‑size gas carr...」。整體情緒偏正面，市場信心回溫。",
+    "summary": "今日共 59 則事件，焦點為韓華海洋、中遠海控、馬士基相關動態：「Maersk and Hapag-Lloyd Revamp Gemini Network as Disruptio...」。整體情緒偏正面，市場信心回溫。",
     "signals": [
       {
-        "text": "Hanwha Ocean (042660 KS) returns to the mid‑size gas carrier market with its ...",
-        "level": "green"
+        "text": "Maersk and Hapag-Lloyd Revamp Gemini Network as Disruptions Test Reliability（港口壅塞、航運產業通用）",
+        "level": "yellow"
       },
       {
-        "text": "Fleet Nuclear, Hanwha Ocean target 2032 for shipyard-built nuclear plant - De...（航運產業通用）",
-        "level": "green"
+        "text": "Maersk and Hapag-Lloyd overhaul Gemini ocean network as on-time reliability c...（航運產業通用）",
+        "level": "yellow"
       }
     ]
   },

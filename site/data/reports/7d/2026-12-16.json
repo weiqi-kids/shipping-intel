@@ -4,7 +4,7 @@
     "start": "2026-12-10",
     "end": "2026-12-16"
   },
-  "generated_at": "2026-12-16T03:35:11.175695Z",
+  "generated_at": "2026-12-16T18:46:25.736621Z",
   "highlights": [
     {
       "rank": 1,
@@ -20,56 +20,85 @@
       "company_b": "zim",
       "co_mention_count": 6,
       "rank": 2
+    },
+    {
+      "type": "emerging_relation",
+      "company_a": "hapag",
+      "company_b": "maersk",
+      "co_mention_count": 4,
+      "rank": 3
     }
   ],
   "anomalies_7d": [],
   "topic_7d_summary": {
     "industry_general": {
-      "this_week": 45,
+      "this_week": 92,
       "last_week": 275,
-      "week_over_week_change": "-84%",
-      "sentiment_this_week": -0.0
+      "week_over_week_change": "-67%",
+      "sentiment_this_week": 0.01
     },
     "container_freight": {
-      "this_week": 1,
+      "this_week": 2,
       "last_week": 16,
-      "week_over_week_change": "-94%",
+      "week_over_week_change": "-88%",
+      "sentiment_this_week": 0.5
+    },
+    "shipbuilding_orders": {
+      "this_week": 2,
+      "last_week": 9,
+      "week_over_week_change": "-78%",
       "sentiment_this_week": 0.0
+    },
+    "port_congestion": {
+      "this_week": 3,
+      "last_week": 4,
+      "week_over_week_change": "-25%",
+      "sentiment_this_week": 0.17
     }
   },
   "company_7d_summary": {
     "cosco": {
-      "event_count": 2,
+      "event_count": 5,
       "sentiment_avg": 0.0,
       "rank": 3
     },
     "hanwha_ocean": {
-      "event_count": 13,
-      "sentiment_avg": 0.04,
+      "event_count": 20,
+      "sentiment_avg": 0.05,
       "rank": 1
     },
     "yang_ming": {
       "event_count": 1,
       "sentiment_avg": 0.0,
-      "rank": 4
+      "rank": 6
     },
     "star_bulk": {
       "event_count": 1,
       "sentiment_avg": 0.0,
-      "rank": 5
+      "rank": 7
     },
     "samsung_heavy": {
-      "event_count": 8,
+      "event_count": 9,
       "sentiment_avg": 0.0,
       "rank": 2
+    },
+    "maersk": {
+      "event_count": 3,
+      "sentiment_avg": -0.17,
+      "rank": 4
+    },
+    "hapag": {
+      "event_count": 3,
+      "sentiment_avg": -0.17,
+      "rank": 5
     }
   },
   "comparisons": {
     "vs_last_week": {
       "event_count": {
-        "this": 389,
-        "last": 434,
-        "change_pct": -10.4
+        "this": 450,
+        "last": 435,
+        "change_pct": 3.4
       }
     }
   },
@@ -101,25 +130,29 @@
     },
     {
       "date": "2026-12-15",
-      "event_count": 100,
-      "sentiment_avg": 0.03
+      "event_count": 110,
+      "sentiment_avg": 0.02
     },
     {
       "date": "2026-12-16",
-      "event_count": 8,
-      "sentiment_avg": 0.06
+      "event_count": 59,
+      "sentiment_avg": 0.04
     }
   ],
   "llm_analysis": {
-    "summary": "本週（2026-12-10 ~ 2026-12-16）共 389 則事件，重點為「Wave of new tonnage hits the water as liners bo...」。航運產業通用、貨櫃運價為本週焦點話題。",
+    "summary": "本週（2026-12-10 ~ 2026-12-16）共 450 則事件，重點為「Wave of new tonnage hits the water as liners bo...」。航運產業通用、港口壅塞、貨櫃運價為本週焦點話題。",
     "watchlist": [
       {
+        "company": "中遠海控",
+        "reason": "本週出現 5 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
         "company": "韓華海洋",
-        "reason": "本週出現 13 則相關事件，為高關注企業，動態頻繁。"
+        "reason": "本週出現 20 則相關事件，為高關注企業，動態頻繁。"
       },
       {
         "company": "三星重工",
-        "reason": "本週出現 8 則相關事件，為高關注企業，動態頻繁。"
+        "reason": "本週出現 9 則相關事件，為高關注企業，動態頻繁。"
       }
     ]
   },

@@ -1,15 +1,16 @@
 {
-  "total_raw": 332,
-  "dup_title": 145,
+  "total_raw": 684,
+  "dup_title": 338,
   "no_date": 0,
-  "too_old": 76,
-  "gate1_fail": 12,
-  "gate2_fail": 4,
-  "passed": 95,
+  "too_old": 152,
+  "gate1_fail": 29,
+  "gate2_fail": 8,
+  "passed": 157,
   "gate2_samples": [
     "Hanwha Ocean Returns to Mid-Size Gas Carrier Market After 22 Years - Businesskorea",
     "Six weeks of double-digit declines in benchmark diesel price",
     "OTR Solutions’ new majority owner is TJC, which also owns Echo Global",
-    "One year with Kuehne + Nagel – looking forward to (AI-driven) 2027"
+    "One year with Kuehne + Nagel – looking forward to (AI-driven) 2027",
+    "Hanwha Ocean Returns to Mid-Size Gas Carrier Market After 22 Years - Businesskorea"
   ]
 }

@@ -1,21 +1,60 @@
 {
   "date": "2026-12-16",
-  "total_events": 8,
+  "total_events": 59,
   "by_company": {
     "hanwha_ocean": {
-      "count": 7,
+      "count": 14,
       "sentiment_avg": 0.07
+    },
+    "samsung_heavy": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "cosco": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "maersk": {
+      "count": 3,
+      "sentiment_avg": -0.17
+    },
+    "hapag": {
+      "count": 3,
+      "sentiment_avg": -0.17
     }
   },
   "by_topic": {
     "industry_general": {
-      "count": 5,
-      "sentiment_avg": 0.1
+      "count": 52,
+      "sentiment_avg": 0.04
+    },
+    "shipbuilding_orders": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "port_congestion": {
+      "count": 3,
+      "sentiment_avg": 0.17
+    },
+    "container_freight": {
+      "count": 1,
+      "sentiment_avg": 1.0
     }
   },
   "baselines_used": {
     "companies": {},
     "topics": {}
   },
-  "supply_chain_activity": []
+  "supply_chain_activity": [
+    {
+      "from": "hapag",
+      "to": "maersk",
+      "relation": "co_mention",
+      "co_mention_count": 3,
+      "topics": [
+        "port_congestion",
+        "industry_general"
+      ]
+    }
+  ]
 }
