@@ -1,0 +1,16 @@
+{
+  "total_raw": 342,
+  "dup_title": 185,
+  "no_date": 0,
+  "too_old": 74,
+  "gate1_fail": 9,
+  "gate2_fail": 7,
+  "passed": 67,
+  "gate2_samples": [
+    "Eastern Pacific brings Hanwha Ocean back into midsize gas carrier market - Splash247",
+    "Hanwha Ocean Returns to Mid-Size Gas Carrier Market After 22 Years - Businesskorea",
+    "Motive’s AI turns waste truck safety cameras into accurate billing tools",
+    "Schiff Blocks The Dalilah Law, A Bill To Pull Commercial Licenses From Drivers In The Country Illega",
+    "UniUni halts US parcel pickups as Christmas delivery deadline looms"
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T14:59:17.607408Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hanwha_ocean-2026-12-17-003",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Hanwha Ocean's Record 10-Vessel LNG Order Comes With a Partial-Cancellation Clause - BigGo Finance",
+      "companies": [
+        "hanwha_ocean"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oYW5KNl9hYXJ6Z0Q1VHBoaTlUUmtyTWUtTXRtMVFURjdLSk5NY3VqM0s5dTN6Y2dRSjVtbmItVHJjN0kwR3FPYzdiZExVdy1VOXhxTzNrVHR6a2dvamZiLXVWbzV0bTNFc1V0dzZfWW82MHZiZ3c?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-17-025",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Flurry of attacks may mark record day in Middle East conflict",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.seatrade-maritime.com/security/flurry-of-attacks-may-mark-record-day-in-middle-east-conflict"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-17-027",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Global container volumes on course to top 200m teu",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.seatrade-maritime.com/containers/global-container-volumes-on-course-to-top-200m-teu"
+    },
+    {
+      "rank": 4,
+      "event_id": "samsung_heavy-2026-12-17-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Samsung Heavy Industries' Construction Business Operating Margin Hits 21.3%, Tops Shipbuilding - 아시아경제",
+      "companies": [
+        "samsung_heavy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0a3pfa2xkUHBMNUMxMFJFZWs3d08wLThqZFJnNlF0SWZiZ29MR3NvaGplSVFtVUFUeGdyV2hCY0NYNGdVYXZWaGVBd1h6cUVTOUFIdUhvN1o3d2RLcUNEd3U5cE8?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "hanwha_ocean-2026-12-17-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hanwha Ocean to Build Two LPG Dual-Fuel Gas Carriers for Asian Owner at Geoje Shipyard - iMarine",
+      "companies": [
+        "hanwha_ocean"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CVkVaYTZWcmR4OFFmOE5rRWlkQ2lhMWFMb3lyVFpaSnlzYkZhb2NncGJwVjJyZkdIeTh6amIzNHYzaGVCR3QxN1pIWWdiRHc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 29,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.11,
+      "sentiment_7d_avg": null
+    },
+    "shipbuilding_orders": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "container_freight": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 29,
+    "sentiment_distribution": {
+      "positive": 5,
+      "neutral": 23,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "wan_hai",
+        "count": 3
+      },
+      {
+        "id": "hanwha_ocean",
+        "count": 2
+      },
+      {
+        "id": "samsung_heavy",
+        "count": 1
+      },
+      {
+        "id": "cosco",
+        "count": 1
+      },
+      {
+        "id": "cssc",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 29
+      },
+      {
+        "id": "shipbuilding_orders",
+        "count": 1
+      },
+      {
+        "id": "container_freight",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 342,
+    "dup_title": 185,
+    "too_old": 74,
+    "gate1_blocked": 9,
+    "gate2_blocked": 7,
+    "passed": 67,
+    "pass_rate": "42.7%",
+    "gate2_block_rate": "4.5%",
+    "gate2_samples": [
+      "Eastern Pacific brings Hanwha Ocean back into midsize gas carrier market - Splash247",
+      "Hanwha Ocean Returns to Mid-Size Gas Carrier Market After 22 Years - Businesskorea",
+      "Motive’s AI turns waste truck safety cameras into accurate billing tools",
+      "Schiff Blocks The Dalilah Law, A Bill To Pull Commercial Licenses From Drivers In The Country Illega",
+      "UniUni halts US parcel pickups as Christmas delivery deadline looms"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 29 則事件，焦點為萬海航運、韓華海洋、三星重工相關動態：「Hanwha Ocean's Record 10-Vessel LNG Order Comes With a Pa...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Hanwha Ocean's Record 10-Vessel LNG Order Comes With a Partial-Cancellation C...（航運產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Flurry of attacks may mark record day in Middle East conflict（航運產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
