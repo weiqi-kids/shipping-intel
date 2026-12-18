@@ -1,0 +1,16 @@
+{
+  "total_raw": 351,
+  "dup_title": 166,
+  "no_date": 0,
+  "too_old": 72,
+  "gate1_fail": 17,
+  "gate2_fail": 11,
+  "passed": 85,
+  "gate2_samples": [
+    "Samsung Heavy Industries Earns 'AA' Rating in KFTC CP Evaluation - 매일경제",
+    "Samsung Heavy Industries Earns 'AA' in FTC CP Assessment... Lee Wanggeun: \"Compliance Is a Company's",
+    "Hanwha Ocean Teams Up with Lockheed Martin and ONEX to Bid for Greece's Next-Generation Submarine Pr",
+    "Hanwha Ocean Returns to Mid-Size Gas Carrier Market After 22 Years - Businesskorea",
+    "Eastern Pacific brings Hanwha Ocean back into midsize gas carrier market - Splash247"
+  ]
+}
