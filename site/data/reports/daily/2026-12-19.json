@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T13:57:13.439825Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "samsung_heavy-2026-12-19-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Samsung Heavy Industries Certified for U.S. Navy Maintenance Work, Expanding MRO Business - iMarine",
+      "companies": [
+        "samsung_heavy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5za3BSbGlTNGprbVFrVlpmR2pZQ0ZqbHgtMUNlYXI5ZEc3ejVvRUYxMGFfOUl0OHhPMnBOdGprZU5nMV9GVGo4SFlfOFQyYkU?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "wan_hai-2026-12-19-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Wan Hai Lines Orders Six 2,500 TEU Boxships from Huangpu Wenchong Shipbuilding - iMarine",
+      "companies": [
+        "wan_hai"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HRG9ta0J4WDllNElfZFJqdXV3WGQ1bS15cmxybGRZbFRuV1gxSzE5Zll2V3JBb2gzRlN6UTZlaElHaURib0p5UzM4OGlxSGs?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "cosco-2026-12-19-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "COSCO Shipping Specialized Carriers to Build Nine 11,000-CEU PCTCs at GSI and XSI - iMarine",
+      "companies": [
+        "cosco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qcXJ0M1JGZXVQUFEwejFJVVFrVnlYMHFGV1dTcldJVFRIQVJjdVg5X1h6eV9rbVFtOVFmRGk0SWQ1X3FLR3A3VEZLUXJOWUk?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "cosco-2026-12-19-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "COSCO Shipping Heavy Industry (Guangdong) Delivers Fourth 7,999 DWT Methanol Bunkering Vessel Ahead of Schedule - iMarine",
+      "companies": [
+        "cosco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kUzk2bkh5RlI4WkNNVURoZ0Q2azVCcTZQRkxKLVJqRjlqRGNQTkxBZWpCQ2xGMDV2ZVg5T2tjLXBucjdDd2ZBTElOZHFLc1E?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 3,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "cosco",
+        "count": 2
+      },
+      {
+        "id": "samsung_heavy",
+        "count": 1
+      },
+      {
+        "id": "wan_hai",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 351,
+    "dup_title": 215,
+    "too_old": 68,
+    "gate1_blocked": 17,
+    "gate2_blocked": 8,
+    "passed": 43,
+    "pass_rate": "31.6%",
+    "gate2_block_rate": "5.9%",
+    "gate2_samples": [
+      "Samsung Heavy Industries Earns 'AA' Rating in KFTC CP Evaluation - 매일경제",
+      "Hanwha Ocean Teams Up with Lockheed Martin and ONEX to Bid for Greece's Next-Generation Submarine Pr",
+      "Eastern Pacific brings Hanwha Ocean back into midsize gas carrier market - Splash247",
+      "COSCO Approves Construction of Nine Giant Car Carriers - gCaptain",
+      "Changes in EPA ‘27 going through with earlier proposals"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為中遠海控、三星重工、萬海航運相關動態：「Samsung Heavy Industries Certified for U.S. Navy Maintena...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Samsung Heavy Industries Certified for U.S. Navy Maintenance Work, Expanding ...",
+        "level": "green"
+      },
+      {
+        "text": "Wan Hai Lines Orders Six 2,500 TEU Boxships from Huangpu Wenchong Shipbuildin...（航運產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
