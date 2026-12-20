@@ -1,0 +1,16 @@
+{
+  "total_raw": 331,
+  "dup_title": 219,
+  "no_date": 0,
+  "too_old": 67,
+  "gate1_fail": 18,
+  "gate2_fail": 9,
+  "passed": 18,
+  "gate2_samples": [
+    "Samsung Heavy Industries Earns 'AA' Rating in KFTC CP Evaluation - 매일경제",
+    "Hanwha Ocean Teams Up with Lockheed Martin and ONEX to Bid for Greece's Next-Generation Submarine Pr",
+    "Hanwha Ocean Returns to Mid-Size Gas Carrier Market After 22 Years - Businesskorea",
+    "COSCO Approves Construction of Nine Giant Car Carriers - gCaptain",
+    "EPA ’27 Promises Truckers Billions In Savings, But Does The Warranty Rollback Shift The Real Risk To"
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-20",
+  "date_range": {
+    "start": "2026-12-14",
+    "end": "2026-12-20"
+  },
+  "generated_at": "2026-12-20T14:11:46.460828Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "zim-2026-12-14-013",
+      "date": "2026-12-14",
+      "title": "Hapag-Lloyd Expands Israeli Fleet Pledge in Push to Secure ZIM Takeover",
+      "importance_score": 0.7
+    },
+    {
+      "type": "emerging_relation",
+      "company_a": "hapag",
+      "company_b": "zim",
+      "co_mention_count": 6,
+      "rank": 2
+    },
+    {
+      "type": "emerging_relation",
+      "company_a": "hapag",
+      "company_b": "maersk",
+      "co_mention_count": 4,
+      "rank": 3
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 138,
+      "last_week": 232,
+      "week_over_week_change": "-41%",
+      "sentiment_this_week": 0.04
+    },
+    "shipbuilding_orders": {
+      "this_week": 5,
+      "last_week": 6,
+      "week_over_week_change": "-17%",
+      "sentiment_this_week": 0.0
+    },
+    "port_congestion": {
+      "this_week": 4,
+      "last_week": 3,
+      "week_over_week_change": "+33%",
+      "sentiment_this_week": 0.17
+    },
+    "container_freight": {
+      "this_week": 9,
+      "last_week": 14,
+      "week_over_week_change": "-36%",
+      "sentiment_this_week": 0.16
+    }
+  },
+  "company_7d_summary": {
+    "samsung_heavy": {
+      "event_count": 13,
+      "sentiment_avg": 0.04,
+      "rank": 2
+    },
+    "hanwha_ocean": {
+      "event_count": 22,
+      "sentiment_avg": 0.09,
+      "rank": 1
+    },
+    "cosco": {
+      "event_count": 8,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "maersk": {
+      "event_count": 3,
+      "sentiment_avg": -0.17,
+      "rank": 6
+    },
+    "hapag": {
+      "event_count": 5,
+      "sentiment_avg": -0.1,
+      "rank": 5
+    },
+    "wan_hai": {
+      "event_count": 9,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "cssc": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "star_bulk": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 461,
+        "last": 456,
+        "change_pct": 1.1
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-14",
+      "event_count": 80,
+      "sentiment_avg": 0.08
+    },
+    {
+      "date": "2026-12-15",
+      "event_count": 116,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-16",
+      "event_count": 96,
+      "sentiment_avg": 0.04
+    },
+    {
+      "date": "2026-12-17",
+      "event_count": 74,
+      "sentiment_avg": 0.08
+    },
+    {
+      "date": "2026-12-18",
+      "event_count": 77,
+      "sentiment_avg": 0.09
+    },
+    {
+      "date": "2026-12-19",
+      "event_count": 12,
+      "sentiment_avg": 0.08
+    },
+    {
+      "date": "2026-12-20",
+      "event_count": 6,
+      "sentiment_avg": -0.17
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-14 ~ 2026-12-20）共 461 則事件，重點為「Hapag-Lloyd Expands Israeli Fleet Pledge in Pus...」。航運產業通用、貨櫃運價、造船訂單為本週焦點話題。",
+    "watchlist": [
+      {
+        "company": "三星重工",
+        "reason": "本週出現 13 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "韓華海洋",
+        "reason": "本週出現 22 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "中遠海控",
+        "reason": "本週出現 8 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
