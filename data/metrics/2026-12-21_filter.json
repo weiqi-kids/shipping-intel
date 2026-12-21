@@ -1,0 +1,16 @@
+{
+  "total_raw": 351,
+  "dup_title": 189,
+  "no_date": 0,
+  "too_old": 67,
+  "gate1_fail": 12,
+  "gate2_fail": 9,
+  "passed": 74,
+  "gate2_samples": [
+    "Samsung Heavy Industries Earns 'AA' Rating in KFTC CP Evaluation - 매일경제",
+    "Eastern Pacific brings Hanwha Ocean back into midsize gas carrier market - Splash247",
+    "COSCO Approves Construction of Nine Giant Car Carriers - gCaptain",
+    "Amazon enlists Zipline for drone delivery amid slow Prime Air rollout",
+    "EPA ’27 Promises Truckers Billions In Savings, But Does The Warranty Rollback Shift The Real Risk To"
+  ]
+}
