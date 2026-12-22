@@ -1,0 +1,16 @@
+{
+  "total_raw": 272,
+  "dup_title": 126,
+  "no_date": 0,
+  "too_old": 63,
+  "gate1_fail": 9,
+  "gate2_fail": 5,
+  "passed": 69,
+  "gate2_samples": [
+    "COSCO Approves Construction of Nine Giant Car Carriers - gCaptain",
+    "NLRB complaint, again, says Amazon is joint employer with its DSPs",
+    "Amazon enlists Zipline for drone delivery amid slow Prime Air rollout",
+    "Concern grows that low water on the Rhine is making barges unviable",
+    "PIMCO: 11 charts worth a thousand words"
+  ]
+}

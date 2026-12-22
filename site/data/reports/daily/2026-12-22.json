@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T15:41:22.567593Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-22-025",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "China exporting cheaper goods to the US as more tariffs loom",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://theloadstar.com/china-exporting-cheaper-goods-to-the-us-as-more-tariffs-loom/"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-22-033",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Marine insurers face billions in total loss claims for ships trapped inside Hormuz",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://www.seatrade-maritime.com/security/marine-insurers-face-billions-in-total-loss-claims-for-ships-trapped-inside-hormuz"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-22-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "South Korean shipbuilder seeks guaranteed orders from India ahead of $4b shipyard decision - Baird Maritime",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdDdPdjl6WExYdkFyUmhSQm1kSFMzZDRvUGhkXzFiaHh2dnRQY01LbWExSG1jSW5oYTF0YXRobnJWaHJVV2FKRHZlS3F1Y3ktVzF0NVZWYkRvRnBSdUM3a2lKX3BFdU9WVllienBzN2taSEJTRndIYnRkNXhoM0FsLXF2SEwzUdIBkwFBVV95cUxNRWQzbzJ5b0lCLUNGdFk1R3Z0MkpqaUd3cHJJLXhOWG9HMVhvLUY5OFJ4ZW1uTjFKdmNPOHdYdW5NWFBWUklLdkV4RUlac2lxX1dJc2x0TjQ3RUtCQk5CZXBmck9Xdk14T2RHMGJHUkNURE5LeU5EY1ZXcnJ0cTF0ZDJKSEczdGp6SHBpVXYyY3dEb0k?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "cosco-2026-12-22-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "COSCO SHIPPING Holdings Co., Ltd. Class A Market Cap – SSE:601919 - TradingView",
+      "companies": [
+        "cosco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3RTdKU1JYQkpyenRRRUlod0ItSmp5WnB3UWxEOERlU05ral9USjFGcndxa2hBeFU5X01MYXNJcWJRamNBbE1yVWFjMmpDdGVjYlNGYUdIV25VRGJBd3VhSUpfUllCOWRvQjY2aXUwallGb1hSWF9ROA?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-22-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "News Chinese EVs and car part exports will buck off-peak Asia-Europe trend - The Loadstar",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdFJIak9JYjdyd05uZXhFbzZjRElsbHc5MzFHNldxQjU2dWdaaEtOVmNsY2otNTRGd3JIWmpvVHVkOXNMUnJXemJ4Z3VmZkxSYm4tcjkxLVJBS0dsX3dGdjN6cnJzbVo4V1d5amZ6Um44ZEpWd1d2NVNlSlpGUU9yNDQ5VUdZel8wOGhoQ1hnSWNaclh3REdLNnAyYWs?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 33,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.03,
+      "sentiment_7d_avg": null
+    },
+    "shipbuilding_orders": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "container_freight": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 33,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 27,
+      "negative": 3
+    },
+    "top_companies": [
+      {
+        "id": "cosco",
+        "count": 4
+      },
+      {
+        "id": "star_bulk",
+        "count": 3
+      },
+      {
+        "id": "cssc",
+        "count": 1
+      },
+      {
+        "id": "maersk",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 33
+      },
+      {
+        "id": "shipbuilding_orders",
+        "count": 1
+      },
+      {
+        "id": "container_freight",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 272,
+    "dup_title": 126,
+    "too_old": 63,
+    "gate1_blocked": 9,
+    "gate2_blocked": 5,
+    "passed": 69,
+    "pass_rate": "47.3%",
+    "gate2_block_rate": "3.4%",
+    "gate2_samples": [
+      "COSCO Approves Construction of Nine Giant Car Carriers - gCaptain",
+      "NLRB complaint, again, says Amazon is joint employer with its DSPs",
+      "Amazon enlists Zipline for drone delivery amid slow Prime Air rollout",
+      "Concern grows that low water on the Rhine is making barges unviable",
+      "PIMCO: 11 charts worth a thousand words"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 33 則事件，焦點為中遠海控、Star Bulk Carriers、中國船舶相關動態：「China exporting cheaper goods to the US as more tariffs loom」。主要關注主題為航運產業通用、造船訂單、貨櫃運價，市場情緒中性。",
+    "signals": [
+      {
+        "text": "China exporting cheaper goods to the US as more tariffs loom（航運產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Marine insurers face billions in total loss claims for ships trapped inside H...（航運產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
