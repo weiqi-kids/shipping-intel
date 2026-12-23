@@ -1,0 +1,16 @@
+{
+  "total_raw": 346,
+  "dup_title": 164,
+  "no_date": 0,
+  "too_old": 68,
+  "gate1_fail": 16,
+  "gate2_fail": 13,
+  "passed": 85,
+  "gate2_samples": [
+    "HD Hyundai, Samsung Heavy Industries and MODEC-Led Teams Compete for Browse FPSO Build - iMarine",
+    "Hanwha Ocean denies receiving Samsung FLNG designs after raids - Splash247",
+    "Samsung Heavy Industries President Lee Wang-keun: \"Compliance is a Corporate Fundamental\" - 재경일보",
+    "South Korea's Samsung Heavy Industries FLNG Design Leak Probe: Corruption Investigation Office Raids",
+    "Hanwha Ocean Raided: 3 Staff, 1 FLNG Leak Probe - shattered.io"
+  ]
+}
