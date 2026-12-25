@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:35:04.659141Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "hanwha_ocean-2026-12-25-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hanwha Ocean Worker in 40s Dies After Falling at Geoje Shipyard - 조선일보",
+      "companies": [
+        "hanwha_ocean"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "container_freight",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZzFUNzluSTRuc2c0Ym1KSGtRLWJ6bC1YVF9wV1gtWDBnSzJkMk5jSmlNSGxMVFBXdEltLVF5ZGRIMEpqTGlxNDlTUnl2TUZsSUVzdktwY2tnbGZwSEVNcktISzNxaDAyd2RUaVcydUZ5cTYxR1NXZWFmMlFGUDVOZ2xNRjVyWUlB?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hanwha_ocean-2026-12-25-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "SCIA Launches Compulsory Investigation into Hanwha Ocean Over Suspected FLNG Design Drawings Leak - iMarine",
+      "companies": [
+        "hanwha_ocean"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iWDRhY05sTzVEaGtuZHJ4Z1IyY0c1X0hERTdYaUwxVEpwZXdsQTVtSUtqRGFqYzI4YzhMYUo0Y1NnNWV4NlRyR1B1MERrQXc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "hanwha_ocean-2026-12-25-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hanwha Ocean suddenly added 'national core technology protection' wording 41 days before raid over alleged technology leaks - 뉴스필드",
+      "companies": [
+        "hanwha_ocean"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wOW9oUUJNbGFySHFDb1F0S2dsbzFQMWpjMzhiQ1VWb0RJY2FSQW5McVpLbjNNX1ZaTEQ3NmZPbUcxWWZpaGxnbl83TVc?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "hanwha_ocean-2026-12-25-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Worker dies after fall at Hanwha Ocean's Geoje shipyard - Chosunbiz",
+      "companies": [
+        "hanwha_ocean"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYXBja0Jiekd1M3RrU25NUEJlcjBMaGdDQklDV0FBSVJYN2Q0OFhsTDhpOWtuTk1yNGRPYWIzaGUtQUpYdlJ6emlYby1IZXpMSG9MLXNkbFdfd3JEbGJUOWN3VnowVW9peUxNTDl6ZElRY2VpSEs3ZzVTTFBYd0gzdS1n0gGWAUFVX3lxTFBGaDJMS1pFMmxtVU5MeG9IQkFnVzh2WUx1d3VYR1QzQjFqU1p0aWxZWHkzbG9OSzN0eDRWdnpTWmxfZXVGcmxfSUc4R2tDWUZmNUE3TERDWGpFcFlqWWlEd2g3aTJHVHBId2pTSURvNzZteUpZU3BPaDhFdTI2THBLQzQ5eFg1WXlicnhiamMzTTRMUmpQZw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-25-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "World's First 114,000 DWT Methanol Dual-Fuel Aframax Crude Oil Tanker \"Fu Neng Bei Jing\" Embarks on Maiden Voyage - iMarine",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01ajRDNzlYUGtNZVVTTkZ6RjFJWlVGTUdxNnlhNmtia0tkRnFENWpQMElhMExNTWFEbC0xR0NiTGN1RXdfcGJucVJHaXlXRXc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "container_freight": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 6,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.08,
+      "sentiment_7d_avg": null
+    },
+    "port_congestion": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 8,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 7,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "hanwha_ocean",
+        "count": 4
+      },
+      {
+        "id": "star_bulk",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 6
+      },
+      {
+        "id": "container_freight",
+        "count": 2
+      },
+      {
+        "id": "port_congestion",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 316,
+    "dup_title": 193,
+    "too_old": 71,
+    "gate1_blocked": 9,
+    "gate2_blocked": 16,
+    "passed": 27,
+    "pass_rate": "22.0%",
+    "gate2_block_rate": "13.0%",
+    "gate2_samples": [
+      "Hanwha Ocean denies receiving Samsung FLNG designs after raids - Splash247",
+      "HD Hyundai, Samsung Heavy Industries and MODEC-Led Teams Compete for Browse FPSO Build - iMarine",
+      "Goyang City Teams Up with DeepX, Samsung Heavy Industries to Attract Global AI Hub - 아시아경제",
+      "Samsung Heavy Industries President Lee Wang-keun: \"Compliance is a Corporate Fundamental\" - 재경일보",
+      "South Korea's Samsung Heavy Industries FLNG Design Leak Probe: Corruption Investigation Office Raids"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 8 則事件，焦點為韓華海洋、Star Bulk Carriers相關動態：「Hanwha Ocean Worker in 40s Dies After Falling at Geoje Sh...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Hanwha Ocean Worker in 40s Dies After Falling at Geoje Shipyard - 조선일보（貨櫃運價、航運產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "SCIA Launches Compulsory Investigation into Hanwha Ocean Over Suspected FLNG ...",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

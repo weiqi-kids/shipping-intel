@@ -1,0 +1,16 @@
+{
+  "total_raw": 316,
+  "dup_title": 193,
+  "no_date": 0,
+  "too_old": 71,
+  "gate1_fail": 9,
+  "gate2_fail": 16,
+  "passed": 27,
+  "gate2_samples": [
+    "Hanwha Ocean denies receiving Samsung FLNG designs after raids - Splash247",
+    "HD Hyundai, Samsung Heavy Industries and MODEC-Led Teams Compete for Browse FPSO Build - iMarine",
+    "Goyang City Teams Up with DeepX, Samsung Heavy Industries to Attract Global AI Hub - 아시아경제",
+    "Samsung Heavy Industries President Lee Wang-keun: \"Compliance is a Corporate Fundamental\" - 재경일보",
+    "South Korea's Samsung Heavy Industries FLNG Design Leak Probe: Corruption Investigation Office Raids"
+  ]
+}
