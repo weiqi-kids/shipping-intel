@@ -1,0 +1,16 @@
+{
+  "total_raw": 347,
+  "dup_title": 231,
+  "no_date": 0,
+  "too_old": 75,
+  "gate1_fail": 13,
+  "gate2_fail": 14,
+  "passed": 14,
+  "gate2_samples": [
+    "Hanwha Ocean denies receiving Samsung FLNG designs after raids - Splash247",
+    "HD Hyundai, Samsung Heavy Industries and MODEC-Led Teams Compete for Browse FPSO Build - iMarine",
+    "South Korea's Samsung Heavy Industries FLNG Design Leak Probe: Corruption Investigation Office Raids",
+    "Hanwha Ocean Co., Ltd. Market Cap – KRX:042660 - TradingView",
+    "Prosecutors Probe Suspected Hanwha Ocean Tech Leak - Businesskorea"
+  ]
+}

@@ -1,5 +1,104 @@
 [
   {
+    "id": "unknown-2026-12-26-001",
+    "date": "2026-12-26",
+    "companies": [],
+    "topics": [
+      "shipbuilding_orders",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung Heavy poised to reclaim No. 2 in ship orders - Aju Press",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE03N01id0NqbmxvRGZmQ1Fibm5wWWgwRHlxY1RlVWIyRmNYOGNqN2ZTRm5BM0FlektLekdoU0RaZmtDeVVSMG1NeThJendpenlGRFp0MENNNkYyWXM?oc=5\" target=\"_blank\">Sams",
+    "sources": [
+      {
+        "name": "samsung_heavy",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03N01id0NqbmxvRGZmQ1Fibm5wWWgwRHlxY1RlVWIyRmNYOGNqN2ZTRm5BM0FlektLekdoU0RaZmtDeVVSMG1NeThJendpenlGRFp0MENNNkYyWXM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hanwha_ocean-2026-12-26-002",
+    "date": "2026-12-26",
+    "companies": [
+      "hanwha_ocean"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Worker Dies After Falling from Platform at Hanwha Ocean’s Geoje Shipyard - iMarine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LNVZFZkZJZUZURXRYRDZlV3ZZM284TFVfWDZwUWxEWkp4bTZSVEpFN2dkbWZIU3FfLTE3dG1XMG1ORHJKd2Q3blJSa2lra3M?oc=5\" target=\"_blank\">Worker Dies After Fa",
+    "sources": [
+      {
+        "name": "hanwha_ocean",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LNVZFZkZJZUZURXRYRDZlV3ZZM284TFVfWDZwUWxEWkp4bTZSVEpFN2dkbWZIU3FfLTE3dG1XMG1ORHJKd2Q3blJSa2lra3M?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cosco-2026-12-26-003",
+    "date": "2026-12-26",
+    "companies": [
+      "cosco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "COSCO SHIPPING Ports Limited Market Cap – HKEX:1199 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9zQ2V1dEM4NjRIQ1B1UHczVWl0dXEzRHppTl91LVJFUzNwd1AyQUpOV2JPUVYyNnp0dmI2M3FlSW5MSzBpdENsdU9NMjhWaV9JZS1PY1NzRG9NNnY0QkxKZTlpcjFYdHJILXhUYXJCdF",
+    "sources": [
+      {
+        "name": "cosco",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zQ2V1dEM4NjRIQ1B1UHczVWl0dXEzRHppTl91LVJFUzNwd1AyQUpOV2JPUVYyNnp0dmI2M3FlSW5MSzBpdENsdU9NMjhWaV9JZS1PY1NzRG9NNnY0QkxKZTlpcjFYdHJILXhUYXJCdFByS0lFTkdZ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cosco-2026-12-26-004",
+    "date": "2026-12-26",
+    "companies": [
+      "cosco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "COSCO Shipping Heavy Industry Launches 8.2 Billion Yuan Shipbuilding and Offshore Base Project in Tianjin - iMarine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NOTBaODhGZHE3U2xFUVN0VUxZVl9jWFA1ZU96ck14SFFMUFR5VGNhUXVJel8wUkhSUmVXVEl3SkNXazRaT25hNllvU0gtTVk?oc=5\" target=\"_blank\">COSCO Shipping Heavy",
+    "sources": [
+      {
+        "name": "cosco",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NOTBaODhGZHE3U2xFUVN0VUxZVl9jWFA1ZU96ck14SFFMUFR5VGNhUXVJel8wUkhSUmVXVEl3SkNXazRaT25hNllvU0gtTVk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-26-005",
+    "date": "2026-12-26",
+    "companies": [],
+    "topics": [
+      "container_freight",
+      "port_congestion",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Shanghai–Rotterdam freight rates surge 39% as port congestion and early bookings drive demand - Maritime Gateway",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNHBseTRNYzMyWDh3VjRHV1RzWGZoY3BaYkV0WVV5cGN6THRxNmZBVlR5Q3FhaWx1QWlXY1BxZldVTWlsSDhYa1pVc2pBQXZvVFA2U3FLM2t4RHJNYTJMaWMweEFzZkVaTDAyTlNUYU",
+    "sources": [
+      {
+        "name": "google_container_shipping",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNHBseTRNYzMyWDh3VjRHV1RzWGZoY3BaYkV0WVV5cGN6THRxNmZBVlR5Q3FhaWx1QWlXY1BxZldVTWlsSDhYa1pVc2pBQXZvVFA2U3FLM2t4RHJNYTJMaWMweEFzZkVaTDAyTlNUYUhCYWNPdzBRRWR0X0NySGY3NHhSczdsUWpvWU1pLUJveU9rd25nOTloM0RlY1hqck5zQ040dUtWeWM5UU5EMUlEUGRvU0Z0NWlSWU1BVWpfNkpvQUk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "hanwha_ocean-2026-12-25-001",
     "date": "2026-12-25",
     "companies": [
@@ -148,6 +247,134 @@
       {
         "name": "loadstar",
         "url": "https://theloadstar.com/scan-global-the-freight-market-paradox-heading-into-2027/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "u_ming-2026-12-25-009",
+    "date": "2026-12-25",
+    "companies": [
+      "u_ming"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "U-Ming Marine Transport Corp. Market Cap – TWSE:2606 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1JS2FENHp0eHFiMThBMmJlVjZzSzMwb3Rnel8yQmw3aFprRi1ScEFTMDhLdzAwMjB2YlFYVjQ5MG03VE5kbUk5WE1uOGZ6MlR1RWowTklzQVhWSUhKdmNEYk9fQV81MDVvUWtVTzNRX2",
+    "sources": [
+      {
+        "name": "u_ming",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JS2FENHp0eHFiMThBMmJlVjZzSzMwb3Rnel8yQmw3aFprRi1ScEFTMDhLdzAwMjB2YlFYVjQ5MG03VE5kbUk5WE1uOGZ6MlR1RWowTklzQVhWSUhKdmNEYk9fQV81MDVvUWtVTzNRX2FKUHhNVkR3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-25-010",
+    "date": "2026-12-25",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Smart Ship Hub on Its Way to 900 Contracted Vessels as Demand Grows",
+    "summary": "\n                Leading maritime intelligence platform Smart Ship Hub (SSH) technology is now on its way to being deployed to 900 vessels across shipowners, operators...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/smart-ship-hub-on-its-way-to-900-contracted-vessels-as-demand-grows",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-25-011",
+    "date": "2026-12-25",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "YILPORT Oslo Marks a Year of Cleaner Cargo Handling",
+    "summary": "\n                Electric equipment at Sjursøya and the first steps toward automation in 2027As Christmas approaches, YILPORT Oslo thanks its employees, customers, par...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/yilport-oslo-marks-a-year-of-cleaner-cargo-handling",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-25-012",
+    "date": "2026-12-25",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Beyond the Sea: -14% Fuel Use for a Chemical Tanker With a 1/4-Scale Kite",
+    "summary": "\n                The M/T Huemul chemical tanker (161.12 meters), operated by Ultranav off the west coast of South America, conducted another series of sea trials with...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/beyond-the-sea-14-fuel-use-for-a-chemical-tanker-with-a-1-4-scale-kite",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-25-013",
+    "date": "2026-12-25",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Crowley Supports Future Maritime Professionals With 2026 Scholarship Awards",
+    "summary": "\n                Crowley has named 17 students from seven U.S. maritime academies as recipients of its 2026 Thomas B. Crowley Sr. Memorial Scholarship, continuing the...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/crowley-supports-future-maritime-professionals-with-2026-scholarship-awards",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-25-014",
+    "date": "2026-12-25",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Panos G. Moraitis Acquires Greek Yacht Brokerage Aris Drivas Yachting",
+    "summary": "\n                Aris Drivas Yachting, one of the oldest yacht brokerages in the world, has a new owner 54 years after it was founded. Maritime entrepreneur Panos G. M...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/panos-g-moraitis-acquires-greek-yacht-brokerage-aris-drivas-yachting",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-25-015",
+    "date": "2026-12-25",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Fairbanks Morse Defense's Truflo Marine Signs MOU With Babcock",
+    "summary": "\n                The agreement marks the first phase of a broader strategic relationship, exploring opportunities across FMD’s wider naval technology portfolio and str...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/fairbanks-morse-defenses-truflo-marine-signs-mou-with-babcock",
         "type": "rss"
       }
     ]
@@ -812,6 +1039,24 @@
       {
         "name": "loadstar",
         "url": "https://theloadstar.com/dachser-to-acquire-chabas-in-france/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-037",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Can HD Hyundai Secure Orders Before It Builds Its Indian Shipyard? - Xinde Marine News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zbXlIV0pyN1Q0VGNvRnRpXzRIZ2Q2OWJyelZMNnA1WkxSU3dLejlaS3NYMnRmaTdNZGd4a296WEI2YWNZSWdveHZ0cHNnamgxRFhGNU9UcVBLT3lScGw3b2xSUmxSME0?oc=5\" targ",
+    "sources": [
+      {
+        "name": "hd_korea",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zbXlIV0pyN1Q0VGNvRnRpXzRIZ2Q2OWJyelZMNnA1WkxSU3dLejlaS3NYMnRmaTdNZGd4a296WEI2YWNZSWdveHZ0cHNnamgxRFhGNU9UcVBLT3lScGw3b2xSUmxSME0?oc=5",
         "type": "rss"
       }
     ]
@@ -2127,6 +2372,26 @@
       {
         "name": "cosco",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrQzhTMjd2Nl81VFNDQ2hCWEwzbVBxMXkzUzN4Q09FWUUtOC1PakkzQ21USktkMnJqV0w3Z0NGYnhhYUdhU3hXX0NoWmpaQ0xvUzI1R1Z6UGhSVndsQlFSRHdYMG41RlFYclJzcFFGS05POUxMS2c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cosco-2026-12-23-072",
+    "date": "2026-12-23",
+    "companies": [
+      "cosco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "COSCO SHIPPING Ports Ltd (CTH.SG) stock price, news, quote and history - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCUll0eEFaM3ZLeXg1RHg2YnFCYjZEWGRxc3owM0U2WHc5Q3NKNmtHNUZ3XzlDTHdRd20yM3V4U1JyVTNoZGdoNnhqTXBzWl9mNFlSNkNhMlZNOVJrNEpJOGtRano?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "cosco",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCUll0eEFaM3ZLeXg1RHg2YnFCYjZEWGRxc3owM0U2WHc5Q3NKNmtHNUZ3XzlDTHdRd20yM3V4U1JyVTNoZGdoNnhqTXBzWl9mNFlSNkNhMlZNOVJrNEpJOGtRano?oc=5",
         "type": "rss"
       }
     ]
