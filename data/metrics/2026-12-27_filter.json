@@ -1,0 +1,16 @@
+{
+  "total_raw": 346,
+  "dup_title": 233,
+  "no_date": 0,
+  "too_old": 80,
+  "gate1_fail": 12,
+  "gate2_fail": 15,
+  "passed": 6,
+  "gate2_samples": [
+    "HD Hyundai, Samsung Heavy Industries and MODEC-Led Teams Compete for Browse FPSO Build - iMarine",
+    "South Korea's Samsung Heavy Industries FLNG Design Leak Probe: Corruption Investigation Office Raids",
+    "Hanwha Ocean Co., Ltd. Market Cap – KRX:042660 - TradingView",
+    "Hanwha Ocean Board, Including Vice Chairman Kim Dong-kwan, Approves Kim Hee-cheul's Reappointment Th",
+    "Prosecutors Probe Suspected Hanwha Ocean Tech Leak - Businesskorea"
+  ]
+}

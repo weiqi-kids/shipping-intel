@@ -1,5 +1,41 @@
 [
   {
+    "id": "unknown-2026-12-27-001",
+    "date": "2026-12-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
+    "summary": "By&#160;Manuela Tobias Dec 26, 2026 (Bloomberg) &#8211;The Dominican Republic said it seized a shipment of diesel fuel heading to Cuba Saturday as the US ramps up pressure on Havana. Read...",
+    "sources": [
+      {
+        "name": "gcaptain",
+        "url": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-27-002",
+    "date": "2026-12-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Borderlands Mexico: US risks alienating key trade partners",
+    "summary": "<p>Former U.S. Ambassador Ken Salazar warned that Washington's trade policies are potentially weakening North America's competitive position in the global supply chain.</p>\n<p>The post <a href=\"https:",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/borderlands-mexico-us-risks-alienating-key-trade-partners",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-26-001",
     "date": "2026-12-26",
     "companies": [],
@@ -94,6 +130,78 @@
       {
         "name": "google_container_shipping",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNHBseTRNYzMyWDh3VjRHV1RzWGZoY3BaYkV0WVV5cGN6THRxNmZBVlR5Q3FhaWx1QWlXY1BxZldVTWlsSDhYa1pVc2pBQXZvVFA2U3FLM2t4RHJNYTJMaWMweEFzZkVaTDAyTlNUYUhCYWNPdzBRRWR0X0NySGY3NHhSczdsUWpvWU1pLUJveU9rd25nOTloM0RlY1hqck5zQ040dUtWeWM5UU5EMUlEUGRvU0Z0NWlSWU1BVWpfNkpvQUk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-26-006",
+    "date": "2026-12-26",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Shipbuilders ride high-priced orders to credit upgrades while petrochemical firms sink deeper into the red - 헤럴드경제",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RZERNZnhUN3JVZ21ubHo1RDlBUHJpRF9aaE5FX05WTkU0SnRnemMyaXhqZFNrS2lGV3RjZmdRM3VCS2otZi03MFlRZk9aTXRTTlNvbkFR?oc=5\" target=\"_blank\">Shipbuilder",
+    "sources": [
+      {
+        "name": "hd_korea",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RZERNZnhUN3JVZ21ubHo1RDlBUHJpRF9aaE5FX05WTkU0SnRnemMyaXhqZFNrS2lGV3RjZmdRM3VCS2otZi03MFlRZk9aTXRTTlNvbkFR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-26-007",
+    "date": "2026-12-26",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Russian LNG Rushes To Make It To EU Before Looming Import Ban",
+    "summary": "By Elena Mazneva Dec 26, 2026 (Bloomberg) &#8211;Tankers carrying Russian liquefied natural gas are rushing to make it to the European Union by New Year’s Eve, as the region’s ban on...",
+    "sources": [
+      {
+        "name": "gcaptain",
+        "url": "https://gcaptain.com/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-26-008",
+    "date": "2026-12-26",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "US Warship Spotted Off Cuba As Fears Of Military Strike Mount",
+    "summary": "By Alejandro Gael Montiel and Leila Miller BUENOS AIRES, Dec 25 (Reuters) &#8211; The US navy warship Hershel &#8220;Woody&#8221; Williams was spotted over the Christmas holiday off the coast of Cuba ",
+    "sources": [
+      {
+        "name": "gcaptain",
+        "url": "https://gcaptain.com/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-26-009",
+    "date": "2026-12-26",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Korea Coast Guard Responds After Tankers Collide Off Southern Coast",
+    "summary": "\n                Two small Korean-flagged product tankers maneuvering along South Korea’s southern coast collided early on Friday, December 25. The Korea Coast Guard w...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/korea-coast-guard-responds-after-tankers-collide-on-southern-coast",
         "type": "rss"
       }
     ]
