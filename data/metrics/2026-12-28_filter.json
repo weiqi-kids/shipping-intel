@@ -1,0 +1,16 @@
+{
+  "total_raw": 269,
+  "dup_title": 146,
+  "no_date": 0,
+  "too_old": 47,
+  "gate1_fail": 17,
+  "gate2_fail": 13,
+  "passed": 46,
+  "gate2_samples": [
+    "HD Hyundai, Samsung Heavy Industries and MODEC-Led Teams Compete for Browse FPSO Build - iMarine",
+    "Worker Dies in Hanwha Ocean Geoje Accident - Businesskorea",
+    "Hanwha Ocean Raided: 3 Staff, 1 FLNG Leak Probe - shattered.io",
+    "Hanwha Ocean Co., Ltd. Market Cap – KRX:042660 - TradingView",
+    "Evergreen Marine Board Resolves to Proceed With MEP Works Up to NTD 250 Million Excluding Tax - TipR"
+  ]
+}

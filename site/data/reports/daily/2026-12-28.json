@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T18:46:57.168466Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-28-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "China Closes Gap in LNG Carrier Orders as South Korea Faces Technology Royalty Burden - Businesskorea",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5URkJ1ZXpwcEZFQjI4YU1YaHV6cUpsaHVJOXVWRnZIb0FXc01mdnFfVF9IWnVWb1kzd09zVkhPbElkLVBmZzhtQWtuanNweDJReWxUSlFwcGl4ZkhXSTliZmxybkpuaHVqT0ZmajItODJOWUct?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "hanwha_ocean-2026-12-28-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Worker Falls to His Death During Block Transport at Hanwha Ocean Geoje - The Maritime Executive",
+      "companies": [
+        "hanwha_ocean"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONGQ3eEZISzVaYXBhenR4cVdiZ1lDUkg4MUZXZ1llT2tmZ1JYQ0I5TnBsSm12LXhGMDVVaDRTdklLczlTeWt4M0ZjNnVJSjBhY2M5aVpBN2R1UFFTTllDUUl4NXlOOHl6Q1o0ZHVYT2s2NG80YXJOSTZTNC1kLTVURzJqcnJEN05UT3B6YkJjZTdLczN2Tldsb3Q0WkdaMEtva0pKSnpZSFlad2R5WXc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "hanwha_ocean-2026-12-28-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Worker dies following collision at Hanwha Ocean shipyard - safety4sea",
+      "companies": [
+        "hanwha_ocean"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZTFuc0lVLWJoTkxlcXZnY1Z2T056aXZaOUNpYzZvZjRqS2JJVFNYWGc0YV9DeWhQRWFDMHlrc2Ftc3BrQVVQcWZBTkkwbTB2M0dKS0NZVElsemxKNExhdDAtaVNBaXpOemRzX1c1OU5BUE5hOTRjdkxqZkxCdk9jSlE5Rll4N3M?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "hanwha_ocean-2026-12-28-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Worker Killed in Fatal Accident at Hanwha Ocean Shipyard in South Korea - Howl.Link",
+      "companies": [
+        "hanwha_ocean"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8xMXZiY0h5TEpla0JLeGZEeHZGWjlnTERwbmtTLVo3X0xhTGJzTEdQLVlVNWNIX0FLbkI0?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "hanwha_ocean-2026-12-28-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hanwha Ocean Suspends Production at Geoje Shipyard to Conduct Risk Assessments - www.marketscreener.com",
+      "companies": [
+        "hanwha_ocean"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb0haQzFqcUVaOFBRWG9OelJ5bEN0c3RYTXVuVEdqbGRNYkxhbFpGaXFLbm82alpndXJjRmlnTE5yYVgyUnoxWFRlLWxvNlRWTXNyTE1aTUpMUDhaTUFqRmhvZlowenZIZkwxd3RWYkt6cW9NVjBsYjlBNHZqUEZsTmVjaHBxelB6NGpFdW9EVEpzMWk3dkVEOWlrY2NwU3N3UDNTMFVDQno0VXFUTmhYWFpJdlJfcmZyYXdBTG9PM2YtQ1hSTENxZnhicw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 30,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.03,
+      "sentiment_7d_avg": null
+    },
+    "shipbuilding_orders": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 32,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 28,
+      "negative": 3
+    },
+    "top_companies": [
+      {
+        "id": "hanwha_ocean",
+        "count": 6
+      },
+      {
+        "id": "evergreen",
+        "count": 3
+      },
+      {
+        "id": "cosco",
+        "count": 3
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 30
+      },
+      {
+        "id": "shipbuilding_orders",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 269,
+    "dup_title": 146,
+    "too_old": 47,
+    "gate1_blocked": 17,
+    "gate2_blocked": 13,
+    "passed": 46,
+    "pass_rate": "37.4%",
+    "gate2_block_rate": "10.6%",
+    "gate2_samples": [
+      "HD Hyundai, Samsung Heavy Industries and MODEC-Led Teams Compete for Browse FPSO Build - iMarine",
+      "Worker Dies in Hanwha Ocean Geoje Accident - Businesskorea",
+      "Hanwha Ocean Raided: 3 Staff, 1 FLNG Leak Probe - shattered.io",
+      "Hanwha Ocean Co., Ltd. Market Cap – KRX:042660 - TradingView",
+      "Evergreen Marine Board Resolves to Proceed With MEP Works Up to NTD 250 Million Excluding Tax - TipR"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 32 則事件，焦點為韓華海洋、長榮海運、中遠海控相關動態：「China Closes Gap in LNG Carrier Orders as South Korea Fac...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "China Closes Gap in LNG Carrier Orders as South Korea Faces Technology Royalt...（航運產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Worker Falls to His Death During Block Transport at Hanwha Ocean Geoje - The ...（航運產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
