@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T16:20:23.470060Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-29-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "South Korea holds LNG carrier lead, but China's challenge deepens - 헤럴드경제",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvcTlSMmtibllNaTZuVVVvWVdKS29NcTFTZmtjZ2k5eEw1dEpJT0NWbTBDNXM2bFowdnZMWUhHMGRpSmFxdi11OEJRTGY1SG9CbzlwNXdjWQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-29-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Japan's JERA to add Samsung-built LNG carrier to fleet - Aju Press",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Xei02U2ZwdTFfLTNLLWh1VU10akZSS2IyNDVQZU04SlE1R0pGTXhwNC1aY0ZfTVM4WkVKRFdvX2Fwc21nTWdUUE5HZjZ5YmZtbngyU3ZzRFNUQ0U?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "cosco-2026-12-29-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "COSCO Shipping Bulk names 82,000DWT newbuild - Baird Maritime",
+      "companies": [
+        "cosco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVnhiTGdjdUdpYTVra2VhTW13eGVSMFdUNHUxbGphbUZZZVpUMU9SNC1ULXppYjl1VHJZOFB2OGViZ1RrVDNWWThjZFJPWWNhSkFxanhVemN5cG10MTlzU1FGV3VNWXlRTHk3ZVdaSkRwSDNySWdBMmp1OW5NZWZBNEhzTHU5QdIBkwFBVV95cUxQYUJ5VUFhbWZ2LXY4MG9MdDlmQm1ub3ZIRXM5WFBjcXdoXzM0NGtRZFVFd0dUN0FsS3FtQVZZSTY4RWp4VThBcEIxcFdpUmpfa1BURlhvMnlxdlV4UF9DVnptVDhpQndxZVZDRTJhWTBLcWZtM25ROUFVak85VGxPQnduMF9uRlFlZ3VYVmFwQl9pMVU?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "cosco-2026-12-29-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "COSCO Shipping Heavy Industry (Yangzhou) Delivers 18 Vessels in 2026 - iMarine",
+      "companies": [
+        "cosco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "container_freight",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXWXBoZUFvdnduRHRHaHFWTjB3eVZVWGNJbUdIRjZZakFBb2oxV3BSRm52d0VtekpWSGhrVWFvdnJPYzR2Q2g5d0tuaUVmWUE?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "star_bulk-2026-12-29-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Star Bulk Carriers: ~14% Forward Yield, Wall Street Is Reading It Backward - Seeking Alpha",
+      "companies": [
+        "star_bulk"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObTNIYWJDV1A2bkdDTjVLckExU3hZbnBVU0c3UmpSM043TXRXS2gwbnh5dlAtX3Y5aFpmbTliZ0N4bTZrUTluMEUyRm54UThPa3FvUUQ4dlhESDhTOVc4enlvaXFQSGotRlY1ZnZCeFZ2MHZHUVliMlJ3cUphZGdmWXRLLTFlcjZUSHhWaHNHMjlwSFA5b1lYdW13cFFGUHZOYV9ILVR3LThXMFVTaWU1Rl9YdHg2bXVyS2dv?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 19,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "container_freight": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 19,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 17,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "cosco",
+        "count": 2
+      },
+      {
+        "id": "star_bulk",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 19
+      },
+      {
+        "id": "container_freight",
+        "count": 4
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 301,
+    "dup_title": 179,
+    "too_old": 61,
+    "gate1_blocked": 8,
+    "gate2_blocked": 7,
+    "passed": 46,
+    "pass_rate": "37.7%",
+    "gate2_block_rate": "5.7%",
+    "gate2_samples": [
+      "Samsung Heavy Industries shares rise 4.61% to close at 15,870 won - 재경일보",
+      "HD Hyundai, Samsung Heavy Industries and MODEC-Led Teams Compete for Browse FPSO Build - iMarine",
+      "Wan Hai Lines Ltd. Market Cap – TWSE:2615 - TradingView",
+      "Wisdom Marine Lines Co., Limited. Market Cap – TWSE:2637 - TradingView",
+      "Failed parcel carrier UniUni schemed with Gofo to curb competition, suit claims"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 19 則事件，焦點為中遠海控、Star Bulk Carriers相關動態：「South Korea holds LNG carrier lead, but China's challenge...」。主要關注主題為航運產業通用、貨櫃運價，市場情緒中性。",
+    "signals": [
+      {
+        "text": "South Korea holds LNG carrier lead, but China's challenge deepens - 헤럴드경제（航運產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Japan's JERA to add Samsung-built LNG carrier to fleet - Aju Press（航運產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

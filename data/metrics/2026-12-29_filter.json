@@ -1,0 +1,16 @@
+{
+  "total_raw": 301,
+  "dup_title": 179,
+  "no_date": 0,
+  "too_old": 61,
+  "gate1_fail": 8,
+  "gate2_fail": 7,
+  "passed": 46,
+  "gate2_samples": [
+    "Samsung Heavy Industries shares rise 4.61% to close at 15,870 won - 재경일보",
+    "HD Hyundai, Samsung Heavy Industries and MODEC-Led Teams Compete for Browse FPSO Build - iMarine",
+    "Wan Hai Lines Ltd. Market Cap – TWSE:2615 - TradingView",
+    "Wisdom Marine Lines Co., Limited. Market Cap – TWSE:2637 - TradingView",
+    "Failed parcel carrier UniUni schemed with Gofo to curb competition, suit claims"
+  ]
+}
