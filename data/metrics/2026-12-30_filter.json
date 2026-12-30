@@ -1,0 +1,16 @@
+{
+  "total_raw": 329,
+  "dup_title": 182,
+  "no_date": 0,
+  "too_old": 67,
+  "gate1_fail": 16,
+  "gate2_fail": 12,
+  "passed": 52,
+  "gate2_samples": [
+    "Samsung Heavy Industries shares rise 4.61% to close at 15,870 won - 재경일보",
+    "Hanwha Ocean Raided: 3 Staff, 1 FLNG Leak Probe - shattered.io",
+    "Worker Dies in Hanwha Ocean Geoje Accident - Businesskorea",
+    "Korea to fast-track nuclear sub design, construction, pick Hanwha Ocean or HD Hyundai - The Korea Ti",
+    "Hanwha Ocean Co., Ltd. Market Cap – KRX:042660 - TradingView"
+  ]
+}
