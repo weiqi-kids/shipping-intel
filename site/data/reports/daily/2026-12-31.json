@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T16:08:29.440993Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "cssc-2026-12-31-007",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "COSCO Shipping Holdings Orders 12 6,000 TEU Containerships from CSSC Huangpu Wenchong for $1.00788 Billion - iMarine",
+      "companies": [
+        "cssc",
+        "cosco"
+      ],
+      "related": {
+        "customers": [
+          "cosco"
+        ],
+        "suppliers": [
+          "cssc"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kM1lxRTZlSlVCNmNqaVFfQS16NzJVNHZ0TWZ1T3ROaXRWU0JkUVlKWHNwMDNEWFUwenFJSmVfdTNkQ082VldyNEFvcFU1QTQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "cssc-2026-12-31-022",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "COSCO rounds off year with $1bn boxship order",
+      "companies": [
+        "cssc",
+        "cosco"
+      ],
+      "related": {
+        "customers": [
+          "cosco"
+        ],
+        "suppliers": [
+          "cssc"
+        ]
+      },
+      "topics": [
+        "shipbuilding_orders",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://splash247.com/cosco-rounds-off-year-with-1bn-boxship-order/"
+    },
+    {
+      "rank": 3,
+      "event_id": "maersk-2026-12-31-023",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Maersk and Hapag-Lloyd: The hidden cost of Rhine container transport - Container News",
+      "companies": [
+        "maersk",
+        "hapag"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVks2Smh2S21mWWpPakVFRUFsZ1dBWDJBT3pLd0NjSGxWT0NWVFhuYzRHRkJfdU1TRjRPVHNFTnRLVFFpX1AzYms2bk1hTmxDLXNyTmJGelI2OWIxOUJ1M2JDeUFtUzhUMWhtM1cyN2t6RHNudG5PNWNUZE01VFFCMUV5YnNSSzExVlFyWEdQZVEtTFN1ZU1uRE9XUQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-31-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "HD Hyundai Heavy Industries Signs Shipbuilding Industry’s First AI And Robotics Transition Pact - Businesskorea",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FX3EtT0lPS3ljbW9FTlpEaVI3dURFXzJsTVpuNHVKa1NuZ01qNWtsTFg2YlJSNFFSM3JLejdHc2hfVkpLUWpUV2xGbVNqZXUyaXdrS2VTbGU4d2FuTjNPUkFfWVRxb3RKVWlWNG5sX09Odk1a?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "hanwha_ocean-2026-12-31-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Hanwha Ocean Resumes Production at Geoje Shipyard After Two-Day Halt - THE ELEC, Korea Electronics Industry Media",
+      "companies": [
+        "hanwha_ocean"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oVHR4T3RiMWJoYXU3U1JHbFhyNXp6M2JaTjZ6XzdxYnNoOUtOY2syNURoUmlDcDgtTGVIcWNVUDc0TVFBSTNjYXE5dHpQWjF2dlNMRG1RcXB1UmlwVHRVcnh3RmNjbk0?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 25,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.02,
+      "sentiment_7d_avg": null
+    },
+    "shipbuilding_orders": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "container_freight": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "cosco",
+      "to": "cssc",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general",
+        "shipbuilding_orders"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 25,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 22,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "cosco",
+        "count": 8
+      },
+      {
+        "id": "star_bulk",
+        "count": 3
+      },
+      {
+        "id": "cssc",
+        "count": 2
+      },
+      {
+        "id": "hanwha_ocean",
+        "count": 1
+      },
+      {
+        "id": "yang_ming",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 25
+      },
+      {
+        "id": "shipbuilding_orders",
+        "count": 4
+      },
+      {
+        "id": "container_freight",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 349,
+    "dup_title": 195,
+    "too_old": 67,
+    "gate1_blocked": 9,
+    "gate2_blocked": 12,
+    "passed": 66,
+    "pass_rate": "42.9%",
+    "gate2_block_rate": "7.8%",
+    "gate2_samples": [
+      "Samsung Heavy Industries shares rise 0.25% on the 30th to close at 15,910 won - 재경일보",
+      "Samsung Heavy Industries shares rise 4.61% to close at 15,870 won - 재경일보",
+      "Worker Dies in Hanwha Ocean Geoje Accident - Businesskorea",
+      "Hanwha Ocean Raided: 3 Staff, 1 FLNG Leak Probe - shattered.io",
+      "Hanwha Ocean Brightens Dark School Route in Geoje - Seoul Economic Daily"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 25 則事件，焦點為中遠海控、Star Bulk Carriers、中國船舶相關動態：「COSCO Shipping Holdings Orders 12 6,000 TEU Containership...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "COSCO Shipping Holdings Orders 12 6,000 TEU Containerships from CSSC Huangpu ...（航運產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "COSCO rounds off year with $1bn boxship order（造船訂單、航運產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

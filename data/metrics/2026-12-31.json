@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-31",
+  "total_events": 25,
+  "by_company": {
+    "hanwha_ocean": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "yang_ming": {
+      "count": 1,
+      "sentiment_avg": 0.5
+    },
+    "cosco": {
+      "count": 8,
+      "sentiment_avg": 0.0
+    },
+    "cssc": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "star_bulk": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "maersk": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "hapag": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 25,
+      "sentiment_avg": -0.02
+    },
+    "shipbuilding_orders": {
+      "count": 4,
+      "sentiment_avg": 0.0
+    },
+    "container_freight": {
+      "count": 1,
+      "sentiment_avg": -0.5
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": [
+    {
+      "from": "cosco",
+      "to": "cssc",
+      "relation": "supplier_customer",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general",
+        "shipbuilding_orders"
+      ]
+    }
+  ]
+}

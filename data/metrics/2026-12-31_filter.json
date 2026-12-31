@@ -1,0 +1,16 @@
+{
+  "total_raw": 349,
+  "dup_title": 195,
+  "no_date": 0,
+  "too_old": 67,
+  "gate1_fail": 9,
+  "gate2_fail": 12,
+  "passed": 66,
+  "gate2_samples": [
+    "Samsung Heavy Industries shares rise 0.25% on the 30th to close at 15,910 won - 재경일보",
+    "Samsung Heavy Industries shares rise 4.61% to close at 15,870 won - 재경일보",
+    "Worker Dies in Hanwha Ocean Geoje Accident - Businesskorea",
+    "Hanwha Ocean Raided: 3 Staff, 1 FLNG Leak Probe - shattered.io",
+    "Hanwha Ocean Brightens Dark School Route in Geoje - Seoul Economic Daily"
+  ]
+}
