@@ -1,0 +1,154 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:30:25.091372Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2027-01-01-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "How to Turn Allied-Built Hulls into U.S. Warships | Proceedings Proceedings - January 2027 Vol. 153/1/1,487 - U.S. Naval Institute",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQXy0wdVJkQzVJMUhBSVpnUHBwWkhIVTUwWjMtMnlhOWVFNkFtUjZhNEo1QnVNUl9OejhSSEVIa1N2QS1RWjZXZ2tCZTRVU2pEb3FuS1hTRzFkSmlJNFVMZndRRVZZM0VRazY1WE04c2V2UTZyZW41aWVZdmZQVXJOOG0xN0h1RkZoRVVhaFlTWmVKTllJbmpNNE40Zw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "star_bulk-2027-01-01-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Here is What to Know Beyond Why Star Bulk Carriers Corp. (SBLK) is a Trending Stock - Yahoo! Finance Canada",
+      "companies": [
+        "star_bulk"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RdVVtOHdSc1QtWlAzWm1Uc1FRVG9JVHBzWFZObUotZlY5Vk9jekloTkFJQ2hHN19faVd3X1VkUEVTM1dVMTctLTliOElBTU42bDNrTjlFbzFXUHA5WE1yUWFWX0ozQ005c0hfenZTNDlNMkR4WTc4RVN1QmIzY0U?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2027-01-01-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "The Middle East freight premium: A new reality for container shipping in 2027? - Container News",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ0pqamJfQWhJaGJhQmNjcU54dGpQUVprSUpjWVhDNDFsdHZVc3JqRjhFZnlDaEM4SWJCR18yUVlSMndLUUd1cTlIRzRxTjBnZnRmM09QV3gwcXlic2VEY3VLQ3NzaUNzOTI4alhERU1KMm9RbWxWQkl3QzBwZUJ3MGZDRk9SSmZ4anJFYm5GMU52YUFKa2hMbG1rUHY2a3MtRjJ4Z0RmWQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2027-01-01-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Dirty Tanker Freight Volatility and Route Shifts Entering 2027 - Global Trade Magazine",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM0RycFFYcG1qOUtXdzBLa0U3WUdEcDgyREViRjhuNW5yelpjR01kWXVtT0F6c2VtQTBVUHJwM0ZkZGVFb1Btd3dadVZuekRadVJjcTNzUHZBaEM5RGFva1FzQjJkTi1RT1hSWVRzYWRqNFg1ZE9NdHI3aDlVYS1pM2tDQmJJV1dJUDA2bEhnQ3RQRDMxRUVMcUt3?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "star_bulk",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 4
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 351,
+    "dup_title": 245,
+    "too_old": 64,
+    "gate1_blocked": 12,
+    "gate2_blocked": 9,
+    "passed": 21,
+    "pass_rate": "19.8%",
+    "gate2_block_rate": "8.5%",
+    "gate2_samples": [
+      "Samsung Heavy Industries shares rise 0.25% on the 30th to close at 15,910 won - 재경일보",
+      "Samsung Heavy Industries shares rise 4.61% to close at 15,870 won - 재경일보",
+      "Worker Dies in Hanwha Ocean Geoje Accident - Businesskorea",
+      "Korea to fast-track nuclear sub design, construction, pick Hanwha Ocean or HD Hyundai - The Korea Ti",
+      "Evergreen promotes company veteran to president - Splash247"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為Star Bulk Carriers相關動態：「How to Turn Allied-Built Hulls into U.S. Warships | Proce...」。主要關注主題為航運產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "How to Turn Allied-Built Hulls into U.S. Warships | Proceedings Proceedings -...（航運產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Here is What to Know Beyond Why Star Bulk Carriers Corp. (SBLK) is a Trending...（航運產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,16 @@
+{
+  "total_raw": 351,
+  "dup_title": 245,
+  "no_date": 0,
+  "too_old": 64,
+  "gate1_fail": 12,
+  "gate2_fail": 9,
+  "passed": 21,
+  "gate2_samples": [
+    "Samsung Heavy Industries shares rise 0.25% on the 30th to close at 15,910 won - 재경일보",
+    "Samsung Heavy Industries shares rise 4.61% to close at 15,870 won - 재경일보",
+    "Worker Dies in Hanwha Ocean Geoje Accident - Businesskorea",
+    "Korea to fast-track nuclear sub design, construction, pick Hanwha Ocean or HD Hyundai - The Korea Ti",
+    "Evergreen promotes company veteran to president - Splash247"
+  ]
+}

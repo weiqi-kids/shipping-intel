@@ -1,5 +1,79 @@
 [
   {
+    "id": "unknown-2027-01-01-001",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "How to Turn Allied-Built Hulls into U.S. Warships | Proceedings Proceedings - January 2027 Vol. 153/1/1,487 - U.S. Naval Institute",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQXy0wdVJkQzVJMUhBSVpnUHBwWkhIVTUwWjMtMnlhOWVFNkFtUjZhNEo1QnVNUl9OejhSSEVIa1N2QS1RWjZXZ2tCZTRVU2pEb3FuS1hTRzFkSmlJNFVMZndRRVZZM0VRazY1WE04c2",
+    "sources": [
+      {
+        "name": "hanwha_ocean",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQXy0wdVJkQzVJMUhBSVpnUHBwWkhIVTUwWjMtMnlhOWVFNkFtUjZhNEo1QnVNUl9OejhSSEVIa1N2QS1RWjZXZ2tCZTRVU2pEb3FuS1hTRzFkSmlJNFVMZndRRVZZM0VRazY1WE04c2V2UTZyZW41aWVZdmZQVXJOOG0xN0h1RkZoRVVhaFlTWmVKTllJbmpNNE40Zw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "star_bulk-2027-01-01-002",
+    "date": "2027-01-01",
+    "companies": [
+      "star_bulk"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Here is What to Know Beyond Why Star Bulk Carriers Corp. (SBLK) is a Trending Stock - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9RdVVtOHdSc1QtWlAzWm1Uc1FRVG9JVHBzWFZObUotZlY5Vk9jekloTkFJQ2hHN19faVd3X1VkUEVTM1dVMTctLTliOElBTU42bDNrTjlFbzFXUHA5WE1yUWFWX0ozQ005c0hfenZTND",
+    "sources": [
+      {
+        "name": "star_bulk",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RdVVtOHdSc1QtWlAzWm1Uc1FRVG9JVHBzWFZObUotZlY5Vk9jekloTkFJQ2hHN19faVd3X1VkUEVTM1dVMTctLTliOElBTU42bDNrTjlFbzFXUHA5WE1yUWFWX0ozQ005c0hfenZTNDlNMkR4WTc4RVN1QmIzY0U?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-003",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "The Middle East freight premium: A new reality for container shipping in 2027? - Container News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ0pqamJfQWhJaGJhQmNjcU54dGpQUVprSUpjWVhDNDFsdHZVc3JqRjhFZnlDaEM4SWJCR18yUVlSMndLUUd1cTlIRzRxTjBnZnRmM09QV3gwcXlic2VEY3VLQ3NzaUNzOTI4alhERU",
+    "sources": [
+      {
+        "name": "google_container_shipping",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ0pqamJfQWhJaGJhQmNjcU54dGpQUVprSUpjWVhDNDFsdHZVc3JqRjhFZnlDaEM4SWJCR18yUVlSMndLUUd1cTlIRzRxTjBnZnRmM09QV3gwcXlic2VEY3VLQ3NzaUNzOTI4alhERU1KMm9RbWxWQkl3QzBwZUJ3MGZDRk9SSmZ4anJFYm5GMU52YUFKa2hMbG1rUHY2a3MtRjJ4Z0RmWQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-004",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Dirty Tanker Freight Volatility and Route Shifts Entering 2027 - Global Trade Magazine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNM0RycFFYcG1qOUtXdzBLa0U3WUdEcDgyREViRjhuNW5yelpjR01kWXVtT0F6c2VtQTBVUHJwM0ZkZGVFb1Btd3dadVZuekRadVJjcTNzUHZBaEM5RGFva1FzQjJkTi1RT1hSWVRzYW",
+    "sources": [
+      {
+        "name": "google_container_shipping",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM0RycFFYcG1qOUtXdzBLa0U3WUdEcDgyREViRjhuNW5yelpjR01kWXVtT0F6c2VtQTBVUHJwM0ZkZGVFb1Btd3dadVZuekRadVJjcTNzUHZBaEM5RGFva1FzQjJkTi1RT1hSWVRzYWRqNFg1ZE9NdHI3aDlVYS1pM2tDQmJJV1dJUDA2bEhnQ3RQRDMxRUVMcUt3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-31-001",
     "date": "2026-12-31",
     "companies": [],
@@ -481,6 +555,268 @@
       {
         "name": "loadstar",
         "url": "https://theloadstar.com/forwarders-warned-over-customs-liability-as-us-enforcement-bites/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cosco-2026-12-31-026",
+    "date": "2026-12-31",
+    "companies": [
+      "cosco"
+    ],
+    "topics": [
+      "shipbuilding_orders",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "COSCO Makes Final $1B Addition to Already Record Containership Orderbook - The Maritime Executive",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOVHhsbFdJSDBKTXJpNFZkN2VkcUZ4VWpkRmN4X3F3Zzlidjc4VGlLeWdKMnI3Z0N6VXBDTlVsNHcxVE5FRkoxRjFYdGFEUDFVUzhGYUI3ZWRxa2syWnVCa2tIYlNRaE5zSTBYWlhYZn",
+    "sources": [
+      {
+        "name": "cosco",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVHhsbFdJSDBKTXJpNFZkN2VkcUZ4VWpkRmN4X3F3Zzlidjc4VGlLeWdKMnI3Z0N6VXBDTlVsNHcxVE5FRkoxRjFYdGFEUDFVUzhGYUI3ZWRxa2syWnVCa2tIYlNRaE5zSTBYWlhYZnpxOC1ZbDBoaHI2WUtqV3FicU9XdWd2Q3haS3dQeTUyMXhLWHRBSFAyMGQxaDJJZGx0cTZ6WlBmTEl2aXJKUWhN?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cosco-2026-12-31-027",
+    "date": "2026-12-31",
+    "companies": [
+      "cosco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "COSCO Shipping Subsidiary Orders 12 Container Vessels for More Than $1 Billion - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPc2FJWlNJS1FmSXlXeHNiN3BIYngyaUpMZDV4TjAxNjNmN21CYjlzTk1ZQkxSTXhxeTNkaGs0Z25TSWJoWldOTkoyWmRrLUdYRXFuclFROG5yVVVKSEdqSlpGMDlqeVdEQzhDMi0taV",
+    "sources": [
+      {
+        "name": "cosco",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc2FJWlNJS1FmSXlXeHNiN3BIYngyaUpMZDV4TjAxNjNmN21CYjlzTk1ZQkxSTXhxeTNkaGs0Z25TSWJoWldOTkoyWmRrLUdYRXFuclFROG5yVVVKSEdqSlpGMDlqeVdEQzhDMi0taVQ0R000R19nN0lEaDZYSjVUTFhKZUE0cDZQN05nX1lmMG9YTFRWRlk3NGhTemNoYUdlekQ3bmpYZUZ3cEdFMEJWa1VWcG1CRVdyTHp6MVN1aFNRWDgzUWNOMTJ3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "star_bulk-2026-12-31-028",
+    "date": "2026-12-31",
+    "companies": [
+      "star_bulk"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Star Bulk Carriers (SBLK) CFO Christos Begleris Sells 30000 - GuruFocus",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOejBPcWNYMDcyWVA0eXlHdHF6ZzVUcTkwakJPWEZBc0RyVTQ3eE0tTmRqamExTDgwWG9RRDRlS3ZLRU9JRWFEOGR0aWs1TjZRbWVwc2FNRHBmS2xSS3o4S2tuSWMyQ2czNTU3U0RRWE",
+    "sources": [
+      {
+        "name": "star_bulk",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOejBPcWNYMDcyWVA0eXlHdHF6ZzVUcTkwakJPWEZBc0RyVTQ3eE0tTmRqamExTDgwWG9RRDRlS3ZLRU9JRWFEOGR0aWs1TjZRbWVwc2FNRHBmS2xSS3o4S2tuSWMyQ2czNTU3U0RRWEszdXhJaWNBM3F2ZXVRNEFYTmlXMTR1Q21JQzhSRm1XS0Z5V2VlbFgzN25hYWg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cosco-2026-12-31-029",
+    "date": "2026-12-31",
+    "companies": [
+      "cosco"
+    ],
+    "topics": [
+      "shipbuilding_orders",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "COSCO Makes Final $1B Addition to Already Record Containership Orderbook",
+    "summary": "\n                On the next-to-last day of the year, COSCO Shipping announced it has placed yet another order for containerships, adding to the sector’s already recor...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/cosco-makes-final-1b-addition-to-already-record-containership-orderbook",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-030",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Historic Great Lakes Steamer Needs to Find a New Berth",
+    "summary": "\n                One of the Great Lakes’ most famous vessels is facing an uncertain future after the owner of the berth where she has been since 1979 asked the non-pro...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/historic-great-lakes-steamer-needs-to-find-a-new-berth",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-031",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Suez Canal to Increase Transit Surcharges in 2027 as Ship Volumes Rise",
+    "summary": "\n                After three years of challenging operations as carriers diverted due to security concerns, the Suez Canal Authority announced increases in the surchar...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/suez-canal-to-increase-transit-surcharges-in-2027-as-ship-volumes-rise",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-032",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Novorossiysk Port Gives Owner One Full Year to Refloat Grounded Freighter",
+    "summary": "\n                The grounded cargo ship Shelekhov appears set for an extended stay just off the shores of a beachside resort in Kabardinka, Russia. The ship drifted a...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/novorossiysk-port-gives-owner-one-full-year-to-refloat-grounded-freighter",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-033",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ukraine Continues Efforts to Sell Ragtag Fleet of Seized Ships",
+    "summary": "\n                Ukraine’s National Agency for Asset Recovery and Management (ARMA) has released a tender for an independent appraisal of one of the vessels the countr...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/ukraine-continues-efforts-to-sell-ragtag-fleet-of-seized-ships",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-034",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Port of Troon Set to Welcome More Cruise Ships in 2027",
+    "summary": "\n                Associated British Ports (ABP), the UK's largest port operator, is preparing to welcome an increased number of cruise ships to the Port of Troon in 20...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/port-of-troon-set-to-welcome-more-cruise-ships-in-2027",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-035",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Spanish Authorities Seize Cocaine Hidden in Banana Boxes at Málaga Port",
+    "summary": "\n                Authorities in Spain are intensifying the fight against narcotics originating from Latin America after seizing over a ton of cocaine that was conceale...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/spanish-authorities-seize-cocaine-hidden-in-banana-boxes-at-malaga-port",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-036",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tug Capsizes at Uruguayan Ferry Terminal, Killing Skipper",
+    "summary": "\n                On Wednesday, a tugboat capsized at the Port of Colonia, Uruguay, killing the skipper and blocking one of the entrances to the port. The tug Alcion be...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/tug-capsizes-at-uruguayan-ferry-terminal-killing-skipper",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-037",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "France Rescues Stranded Ship That Was Drifting Toward Offshore Wind Farm",
+    "summary": "\n                French authorities reported they completed a challenging rescue of a small cargo ship that had blacked out on Wednesday morning, December 30, and was...\n            ",
+    "sources": [
+      {
+        "name": "maritime_executive",
+        "url": "https://maritime-executive.com/article/france-rescues-stranded-ship-that-was-drifting-toward-offshore-wind-farm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-038",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "C.H. Robinson: 2027 insurance increases limited despite courtroom setbacks",
+    "summary": "<p>True to what C.H. Robinson executives have been saying for months–that the double whammy of Montgomery vs. Caribe Transport II and the Lipe vs. Lupus Superior verdict was not going to have a major ",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/c-h-robinson-2027-insurance-increases-limited-despite-courtroom-setbacks",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-039",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Gofo redelivers 50% of abandoned UniUni packages requested by retailers",
+    "summary": "<p>Gofo says it is doing a good job clearing out undelivered packages on behalf of bankrupt UniUni and restoring its own network performance.</p>\n<p>The post <a href=\"https://www.freightwaves.com/news",
+    "sources": [
+      {
+        "name": "freightwaves",
+        "url": "https://www.freightwaves.com/news/gofo-redelivers-50-of-abandoned-uniuni-packages-requested-by-retailers",
         "type": "rss"
       }
     ]
@@ -1554,6 +1890,65 @@
       {
         "name": "google_container_shipping",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON09mbS1neU1ka18tT2J5ZkIwQzFOVUdjbGIydllNYlppN1lvdnJfa3laN2J0Y0pERmdMZWtVRUl1R09GaXhnWUJGbmVvZkEyUDVIXzBxM3VBQzJxYlBfQmp0bHZIclQyVlNKb21YeGM4Mk5yY05Ga3JHckpHZ3JoNm1BWDBFbjdRTDB6TXZXbml3NUFoeDdGNHI1N2twNUl1N0FkLWZLVnpSTk1Xckk0RFB1X1F4dw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cosco-2026-12-30-059",
+    "date": "2026-12-30",
+    "companies": [
+      "cosco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "COSCO SHIPPING Holdings (601919.SH): Vice Chairman Zhang Feng Resigns - 富途牛牛",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQWFd4OUxQdUxhZDFvblRUc0JqVzB3ejdlZ3VZN2lydXVOMFVMX2VxaVVWUzV5RHMyZGpmLTZQbHRERk9hSDVWdVp6dGszMGhfQ04yQmVMZnBlNnk4bUxxcWhaU195RUw2YU5pZXRjb3",
+    "sources": [
+      {
+        "name": "cosco",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWFd4OUxQdUxhZDFvblRUc0JqVzB3ejdlZ3VZN2lydXVOMFVMX2VxaVVWUzV5RHMyZGpmLTZQbHRERk9hSDVWdVp6dGszMGhfQ04yQmVMZnBlNnk4bUxxcWhaU195RUw2YU5pZXRjb3pWMHJ1b0hCTmlPcmlnQnY0ak9UZEU1RzMtaGRaSF8zUno4Y05wRDNVS0xyX1V0TlBuVFVmR2V5QlF3WmQzbUE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cosco-2026-12-30-060",
+    "date": "2026-12-30",
+    "companies": [
+      "cosco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "U.S. Airstrike on Cuba Affects Gulf of Mexico Shipping Lanes; JPMorgan Reiterates COSCO Shipping Energy \"Overweight\" with HK$26 Target Price - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBfWGEtLU5OWVJLVGVhVHVES3BsQTZQTEJPYTRIdi1wUUlhTDhwbkRwdk1rajBjT0RoZFVXR0Fzc3JPUlhzN094bVlFNTRvX1J6eFlQUXZVRVoxM0MtMGNPb0FxcTlCREs0Q3dYblUxdC",
+    "sources": [
+      {
+        "name": "cosco",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfWGEtLU5OWVJLVGVhVHVES3BsQTZQTEJPYTRIdi1wUUlhTDhwbkRwdk1rajBjT0RoZFVXR0Fzc3JPUlhzN094bVlFNTRvX1J6eFlQUXZVRVoxM0MtMGNPb0FxcTlCREs0Q3dYblUxdC1PeF9Lamc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-061",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "container_freight",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Container Freight Rates Rise as Oversupply Risks Grow - Global Trade Magazine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNWURQd1ZVTHVaeVFCLWV1TTBTTnNBS1V2ME1LOG1iMkRHMUdsejVoS05HalByMTRCenJxVjlNS1F1MUx5NWZIQ2cyYzZOVlJyMS1QLUc1WWtyaWRDZk1Zd0hIOVZ0ZVZLMG9ZM01QbD",
+    "sources": [
+      {
+        "name": "google_container_shipping",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWURQd1ZVTHVaeVFCLWV1TTBTTnNBS1V2ME1LOG1iMkRHMUdsejVoS05HalByMTRCenJxVjlNS1F1MUx5NWZIQ2cyYzZOVlJyMS1QLUc1WWtyaWRDZk1Zd0hIOVZ0ZVZLMG9ZM01QbDJzbGk0amhFZHhYaGpTOUZYVVpWWVFuZkM2TlVneGdB?oc=5",
         "type": "rss"
       }
     ]
